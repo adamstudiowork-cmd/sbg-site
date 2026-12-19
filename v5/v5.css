@@ -252,6 +252,12 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
   .pgrid { grid-template-columns: repeat(4, 1fr); }
   .footer__top { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
 }
+@media (max-width: 1440px) { .top__phone { display: none; } }
+@media (min-width: 1281px) and (max-width: 1600px) {
+  .hero__adv { grid-template-columns: repeat(2, 260px); }
+  .hero__adv li { height: 136px; padding: 18px 20px; }
+  .hero__body { max-width: calc(100% - 2 * 260px - 16px - 2 * clamp(20px, 3.4vw, 64px)); }
+}
 @media (max-width: 1280px) {
   .top__nav, .top__phone, .top__lang { display: none; }
   .burger { display: block; }
