@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SBG — Shirin Business Group · вариант 2</title>
+  <meta name="claude:search" content="Вариант 2 главной SBG: светлая швейцарская сетка с тонкими линиями, огромные цифры, оранжевые соты, видео на первом экране с оранжевым шестигранником, слайдер своей базы, портфолио, партнёры, новости, заявка.">
+  <meta name="description" content="Shirin Business Group — многопрофильная строительно-инжиниринговая компания из Оша. Проектируем, строим и сдаём объекты по всему Кыргызстану.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/video/sbg-hero-v4-poster.jpg">
+  <link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="chev" viewBox="0 0 16 16"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="down" viewBox="0 0 16 16"><path d="M3.5 6 L8 10.5 L12.5 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- 01 Первый экран -->
+<section class="hero" id="top">
+  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="../assets/video/sbg-hero-v4-poster.jpg" aria-hidden="true">
+    <source src="../assets/video/sbg-hero-v4-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../assets/video/sbg-hero-v4-1080p.webm" type="video/webm">
+    <source src="../assets/video/sbg-hero-v4-1080p.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <svg class="hero__hex" viewBox="0 0 1158 1000" preserveAspectRatio="none" aria-hidden="true"><polygon points="289.5,0 868.5,0 1158,500 868.5,1000 289.5,1000 0,500"/></svg>
+
+  <header class="top">
+    <div class="top__bar">
+      <a class="top__logo" href="#top" aria-label="SBG — на главную"><img src="../assets/logos/sbg-logo.svg" alt="SBG" width="166" height="46"></a>
+      <a class="top__phone" href="tel:+996772000017">+996 772 000 017</a>
+      <a class="pill pill--cta" href="#request">Оставить заявку <svg><use href="#down"/></svg></a>
+      <span class="pill pill--lang"><b>RU</b> <span>EN</span></span>
+      <a class="circle circle--orange" href="https://wa.me/996772000017" aria-label="WhatsApp">WA</a>
+      <a class="circle circle--line" href="https://t.me/+996772000017" aria-label="Telegram">TG</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <nav class="top__nav" aria-label="Основное меню">
+      <a href="#about">О компании <svg><use href="#down"/></svg></a>
+      <a href="#products">Продукты <svg><use href="#down"/></svg></a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#partners">Партнёры и качество</a>
+      <a href="#news">Новости</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <div class="hero__body wrap">
+    <p class="hero__kicker">Генподрядчик полного цикла с 2018 года</p>
+    <h1 class="hero__title">Инженерные системы<br>и стройка под ключ</h1>
+    <p class="hero__sub">для промышленности и городов <br>по всему Кыргызстану</p>
+    <div class="hero__cards">
+      <a class="hcard" href="#products"><span class="hcard__t">Строительство</span><span class="hcard__n">01</span><span class="btn-round"><svg><use href="#chev"/></svg></span><img src="../assets/img/civil.jpg" alt="" loading="lazy"></a>
+      <a class="hcard" href="#strategy"><span class="hcard__t">Вода и КОС</span><span class="hcard__n">02</span><span class="btn-round"><svg><use href="#chev"/></svg></span><img src="../assets/img/kos-wide.jpg" alt="" loading="lazy"></a>
+      <a class="hcard" href="#products"><span class="hcard__t">Проектирование</span><span class="hcard__n">03</span><span class="btn-round"><svg><use href="#chev"/></svg></span><img src="../assets/img/design.jpg" alt="" loading="lazy"></a>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#stats" aria-label="Листать вниз"><svg><use href="#down"/></svg></a>
+</section>
+
+<!-- Показатели -->
+<section class="stats wrap" id="stats">
+  <div><p class="stats__v">с 2018</p><p class="stats__c">года работаем в Кыргызстане</p></div>
+  <div><p class="stats__v">14</p><p class="stats__c">инженеров в проектном отделе</p></div>
+  <div><p class="stats__v">7</p><p class="stats__c">областей Кыргызстана</p></div>
+  <div><p class="stats__v">4</p><p class="stats__c">строительные бригады</p></div>
+</section>
+
+<!-- 02 О компании -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="sec__label">О компании</div>
+    <div class="about__grid">
+      <div class="about__year">
+        <p class="about__big">2018</p>
+        <p class="about__cap">год основания — с тех пор<br>проектируем и строим сами</p>
+      </div>
+      <div class="about__text">
+        <p class="about__lead">Shirin Business Group — многопрофильная строительно-инжиниринговая компания из Оша. Проектируем, строим и сдаём объекты по всему Кыргызстану.</p>
+        <p class="about__p">Всё, что нужно для объекта, есть у нас: проектный отдел, строительные бригады, тяжёлая техника и завод стройматериалов. Мы за зелёную экономику, энергоэффективность и новые технологии — и внедряем их на каждом объекте.</p>
+      </div>
+      <ul class="about__list">
+        <li><b>Головной офис</b><span>г. Ош, ул. Ленина 318/205</span></li>
+        <li><b>Своя база</b><span>4 бригады, 23 ед. техники, завод</span></li>
+        <li><b>Команда</b><span>14 инженеров в штате</span></li>
+        <li class="about__more"><a class="link-round" href="#request"><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span>Подробнее о компании</a></li>
+      </ul>
+      <div class="about__hex">
+        <svg viewBox="0 0 480 416" aria-hidden="true"><polygon points="120,0 360,0 480,208 360,416 120,416 0,208"/></svg>
+        <p class="about__hexnum">7</p>
+        <p class="about__hexcap">областей Кыргызстана —<br>от Оша до Таласа</p>
+      </div>
+      <figure class="about__photo">
+        <img src="../assets/img/team.jpg" alt="Команда SBG на объекте" loading="lazy">
+        <figcaption><b>Команда SBG на объекте</b><span>Проектный отдел, бригады, техника</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Продукты -->
+<section class="sec sec--grey" id="products">
+  <div class="wrap">
+    <div class="sec__label">Продукты и услуги</div>
+    <div class="sec__head">
+      <h2 class="h88">Восемь направлений<br>полного цикла</h2>
+      <div>
+        <p class="sec__text">Проектируем, строим и сдаём объект своими силами — от гражданских зданий до гидротехники и энергетики.</p>
+        <a class="link-round" href="#request"><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span>Все продукты</a>
+      </div>
+    </div>
+    <div class="products">
+      <a class="prod" href="#request"><span class="prod__n">01</span><h3>Гражданское строительство</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/civil.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">02</span><h3>Промышленное строительство</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/industrial.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">03</span><h3>Водоснабжение и очистка стоков</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/kos-wide.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">04</span><h3>Гидротехника и защита территорий</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/hydro.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">05</span><h3>Энергетическая инфраструктура</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/energy.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">06</span><h3>Дороги и благоустройство</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/roads.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">07</span><h3>Проектирование</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/design.jpg" alt="" loading="lazy"></a>
+      <a class="prod" href="#request"><span class="prod__n">08</span><h3>Производство стройматериалов</h3><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span><img src="../assets/img/quarry.jpg" alt="" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Стратегия -->
+<section class="strategy" id="strategy">
+  <div class="strategy__band" aria-hidden="true"></div>
+  <div class="wrap strategy__grid">
+    <div class="strategy__photo"><img src="../assets/img/modules.jpg" alt="Модульные очистные сооружения" loading="lazy"></div>
+    <div class="strategy__panel">
+      <svg class="strategy__hexline" viewBox="0 0 240 208" aria-hidden="true"><polygon points="60,1 180,1 239,104 180,207 60,207 1,104"/></svg>
+      <p class="strategy__label">Стратегическое направление</p>
+      <p class="strategy__quote" aria-hidden="true">“</p>
+      <p class="strategy__text">Вода и очистка стоков — наше стратегическое направление. Строим системы водоснабжения, канализацию и КОС на оборудовании HUBER, GRAF и Xylem — от проекта до запуска.</p>
+      <a class="link-round link-round--white" href="#request"><span class="btn-round btn-round--white"><svg><use href="#chev"/></svg></span>Узнать больше</a>
+      <p class="strategy__fact">2 400 м³/сутки — КОС в Узгене</p>
+    </div>
+    <p class="strategy__giant">Вода<br>и очистка</p>
+  </div>
+</section>
+
+<!-- 05 Цифры -->
+<section class="sec numbers">
+  <div class="wrap">
+    <div class="sec__label">Цифры</div>
+    <div class="numbers__top">
+      <div>
+        <p class="numbers__k">Объектов сдано</p>
+        <p class="numbers__big">30+</p>
+        <p class="sec__text">Растём каждый год: больше объектов,<br>сложнее задачи, шире география.</p>
+      </div>
+      <svg class="numbers__hexes" viewBox="0 0 650 486" aria-hidden="true">
+        <g fill="rgba(238,125,62,.08)" stroke="#ee7d3e" stroke-opacity=".45" stroke-width="1.5">
+          <polygon points="65,0 195,0 260,113 195,226 65,226 0,113" transform="translate(0,0)"/>
+          <polygon points="65,0 195,0 260,113 195,226 65,226 0,113" transform="translate(260,0)"/>
+          <polygon points="65,0 195,0 260,113 195,226 65,226 0,113" transform="translate(130,226)"/>
+          <polygon points="65,0 195,0 260,113 195,226 65,226 0,113" transform="translate(390,226)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="numbers__row">
+      <div><p class="numbers__l">КОС в Узгене, м³/сутки</p><p class="numbers__v">2 400</p></div>
+      <div><p class="numbers__l">млн сом — контракты</p><p class="numbers__v">430</p></div>
+      <div><p class="numbers__l">областей Кыргызстана</p><p class="numbers__v">7</p></div>
+      <div><p class="numbers__l">инженеров в штате</p><p class="numbers__v">14</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Своя база -->
+<section class="sec sec--grey base">
+  <div class="wrap base__grid">
+    <div class="sec__label base__label">Полный цикл своими силами</div>
+    <div class="base__left">
+      <h2 class="h80">Своя техника<br>и производство</h2>
+      <p class="sec__text">4 бригады, 23 единицы техники и собственный завод нерудных материалов. Не зависим от субподрядчиков — поэтому держим сроки и цену.</p>
+      <div class="base__ctrl">
+        <p class="base__count"><b data-cur>01</b> <span>/ 03</span></p>
+        <button class="circle-btn" type="button" data-prev aria-label="Назад"><svg style="transform:scaleX(-1)"><use href="#chev"/></svg></button>
+        <button class="circle-btn circle-btn--orange" type="button" data-next aria-label="Вперёд"><svg><use href="#chev"/></svg></button>
+      </div>
+    </div>
+    <div class="base__slider">
+      <div class="base__imgs">
+        <img class="is-on" src="../assets/img/machinery.jpg" alt="Техника SBG">
+        <img src="../assets/img/quarry.jpg" alt="Завод стройматериалов" loading="lazy">
+        <img src="../assets/img/design.jpg" alt="Проектный отдел" loading="lazy">
+      </div>
+      <div class="base__tabs">
+        <button type="button" class="is-on">Техника</button>
+        <button type="button">Завод стройматериалов</button>
+        <button type="button">Проектный отдел</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Портфолио -->
+<section class="sec" id="portfolio">
+  <div class="wrap">
+    <div class="sec__label">Портфолио</div>
+    <div class="sec__head">
+      <h2 class="h88">Объекты,<br>которые работают</h2>
+      <div>
+        <p class="sec__text">От КОС в Узгене до аэропорта Баткен — объекты в 7 областях Кыргызстана.</p>
+        <a class="link-round" href="#request"><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span>Всё портфолио</a>
+      </div>
+    </div>
+    <div class="portfolio">
+      <a class="obj" href="#request"><div class="obj__img"><img src="../assets/img/kos-portrait.jpg" alt="" loading="lazy"><span class="tag">2024–2025 · Узген</span></div><div class="obj__foot"><h3>КОС на 2 400 м³/сутки</h3><span class="btn-round btn-round--md"><svg><use href="#chev"/></svg></span></div></a>
+      <a class="obj" href="#request"><div class="obj__img"><img src="../assets/img/kant.jpg" alt="" loading="lazy"><span class="tag">Чуйская область</span></div><div class="obj__foot"><h3>Площадка на СВХ «Кант»</h3><span class="btn-round btn-round--md"><svg><use href="#chev"/></svg></span></div></a>
+      <a class="obj" href="#request"><div class="obj__img"><img src="../assets/img/talas-plant.jpg" alt="" loading="lazy"><span class="tag">Талас</span></div><div class="obj__foot"><h3>Цех железобетонных опор</h3><span class="btn-round btn-round--md"><svg><use href="#chev"/></svg></span></div></a>
+      <a class="obj" href="#request"><div class="obj__img"><img src="../assets/img/airport.jpg" alt="" loading="lazy"><span class="tag">2023 · Баткен</span></div><div class="obj__foot"><h3>Аэропорт: дорога и благоустройство</h3><span class="btn-round btn-round--md"><svg><use href="#chev"/></svg></span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 08 Партнёры -->
+<section class="sec sec--grey" id="partners">
+  <div class="wrap">
+    <div class="sec__label">Партнёры и качество</div>
+    <div class="sec__head">
+      <h2 class="h72">Работаем<br>с лидерами отрасли</h2>
+      <p class="sec__text">Основные технологические партнёры — Xylem, GRAF и HUBER: оборудование для водоснабжения и очистки стоков. Финансирование и заказчики — международные и государственные институты.</p>
+    </div>
+    <div class="partners">
+      <div class="partner"><img src="../assets/logos/huber.svg" alt="HUBER" style="width:200px"></div>
+      <div class="partner"><img src="../assets/logos/graf.svg" alt="GRAF" style="height:64px"></div>
+      <div class="partner"><img src="../assets/logos/xylem.svg" alt="Xylem" style="width:150px"></div>
+      <div class="partner"><img src="../assets/logos/adb.svg" alt="Азиатский банк развития" style="height:64px"></div>
+      <div class="partner"><img src="../assets/logos/abank.svg" alt="АБанк" style="height:64px"></div>
+      <div class="partner"><img src="../assets/logos/airport_mono.png" alt="Аэропорты Кыргызстана" style="width:200px"></div>
+      <div class="partner"><span class="partner__txt">Стабфонд КР</span></div>
+      <a class="partner partner--cta" href="#request"><span>Стать партнёром</span><span class="btn-round btn-round--lg btn-round--white"><svg><use href="#chev"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 09 Пресс-центр -->
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec__label">Пресс-центр</div>
+    <div class="news__head">
+      <h2 class="h72">Новости компании</h2>
+      <a class="link-round" href="#news"><span class="btn-round btn-round--lg"><svg><use href="#chev"/></svg></span>Все новости</a>
+      <div class="news__tabs" role="tablist">
+        <button type="button" class="is-on">Новости</button><button type="button">Проекты</button><button type="button">СМИ о нас</button>
+      </div>
+    </div>
+    <div class="news">
+      <article class="post"><img src="../assets/img/germany.jpg" alt="" loading="lazy"><p class="post__d">Дата</p><h3>Руководство SBG посетило Германию</h3><p class="post__t">Изучили технологии HUBER SE и Otto Graf GmbH.</p><a class="post__more" href="#news">Читать <span class="btn-round btn-round--sm"><svg><use href="#chev"/></svg></span></a></article>
+      <article class="post"><img src="../assets/img/kant-aerial.jpg" alt="" loading="lazy"><p class="post__d">Дата</p><h3>Завершён проект на СВХ «Кант»</h3><p class="post__t">Бетонная площадка для большегрузного транспорта.</p><a class="post__more" href="#news">Читать <span class="btn-round btn-round--sm"><svg><use href="#chev"/></svg></span></a></article>
+      <article class="post"><img src="../assets/img/talas-poles.jpg" alt="" loading="lazy"><p class="post__d">Дата</p><h3>В Таласе сдан цех ж/б опор</h3><p class="post__t">Вклад в энергетическую инфраструктуру страны.</p><a class="post__more" href="#news">Читать <span class="btn-round btn-round--sm"><svg><use href="#chev"/></svg></span></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- 10 Заявка и подвал -->
+<section class="request wrap" id="request">
+  <svg class="request__hex" viewBox="0 0 360 312" aria-hidden="true"><polygon points="90,1 270,1 359,156 270,311 90,311 1,156"/></svg>
+  <h2 class="h72">Обсудим ваш объект</h2>
+  <p class="request__text">Инженер выезжает на площадку, собирает исходные данные <br>и готовит предложение — от проекта до сдачи.</p>
+  <div class="request__row">
+    <a class="request__btn" href="tel:+996772000017">Получить консультацию</a>
+    <div class="request__c"><a href="tel:+996772000017">+996 772 000 017</a><span>Обратный звонок</span></div>
+    <div class="request__c"><a href="mailto:shirinbg@mail.ru">shirinbg@mail.ru</a><span>Предложения и сотрудничество</span></div>
+  </div>
+</section>
+
+<footer class="footer" id="contacts">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="../assets/logos/sbg-logo.svg" alt="SBG" width="190" height="53">
+      <p>ОсОО «Ширин Бизнес Групп»<br>г. Ош, ул. Ленина 318/205</p>
+      <span class="pill pill--light"><b>RU</b> <span>EN</span></span>
+    </div>
+    <div class="footer__col"><p>Продукты</p><a href="#products">Гражданское строительство</a><a href="#products">Промышленное строительство</a><a href="#strategy">Вода и очистка стоков</a><a href="#products">Гидротехника</a><a href="#products">Энергетика</a><a href="#products">Дороги и благоустройство</a></div>
+    <div class="footer__col"><p>Компания</p><a href="#about">О компании</a><a href="#portfolio">Портфолио</a><a href="#partners">Партнёры и качество</a><a href="#news">Новости</a><a href="#contacts">Контакты</a></div>
+    <div class="footer__col"><p>Контакты</p><a href="tel:+996772000017">+996 772 000 017</a><a href="mailto:shirinbg@mail.ru">shirinbg@mail.ru</a><span>г. Ош, ул. Ленина 318/205</span></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2026 ОсОО «Ширин Бизнес Групп»</span><span>Разработка сайта — Adam Studio</span></div>
+</footer>
+
+<script src="v2.js" defer></script>
+</body>
+</html>
