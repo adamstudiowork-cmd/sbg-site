@@ -251,8 +251,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Адаптив */
 @media (max-width: 1600px) {
   .header__nav a { width: auto; margin-right: clamp(16px, 2.4vw, 48px); }
-  .header__nav { padding-left: clamp(40px, 7vw, 136px); }
+  .header__nav { padding-left: calc(154px + clamp(32px, 3vw, 56px)); } /* логотип 154px + отступ */
   .header__tz { display: none; }
+}
+@media (max-width: 1440px) {
+  .header__nav a { white-space: nowrap; font-size: 12px; margin-right: 20px; }
 }
 @media (max-width: 1280px) {
   :root { --split: 60%; }
