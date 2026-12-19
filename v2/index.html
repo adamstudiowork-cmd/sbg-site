@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="../assets/video/sbg-hero-v4-poster.jpg">
+  <link rel="preload" as="image" href="../assets/img/hero-v2.jpg">
   <link rel="stylesheet" href="v2.css">
 </head>
 <body>
@@ -23,13 +23,10 @@
 
 <!-- 01 Первый экран -->
 <section class="hero" id="top">
-  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="../assets/video/sbg-hero-v4-poster.jpg" aria-hidden="true">
-    <source src="../assets/video/sbg-hero-v4-720p.mp4" type="video/mp4" media="(max-width: 900px)">
-    <source src="../assets/video/sbg-hero-v4-1080p.webm" type="video/webm">
-    <source src="../assets/video/sbg-hero-v4-1080p.mp4" type="video/mp4">
-  </video>
+  <img class="hero__video" src="../assets/img/hero-v2.jpg" alt="" aria-hidden="true" width="1920" height="1000" fetchpriority="high">
   <div class="hero__shade" aria-hidden="true"></div>
   <svg class="hero__hex" viewBox="0 0 1158 1000" preserveAspectRatio="none" aria-hidden="true"><polygon points="289.5,0 868.5,0 1158,500 868.5,1000 289.5,1000 0,500"/></svg>
+  <picture class="hero__cut" aria-hidden="true"><source srcset="../assets/img/hero-v2-crane.webp" type="image/webp"><img src="../assets/img/hero-v2-crane.png" alt="" width="1920" height="1000"></picture>
 
   <header class="top">
     <div class="top__bar">

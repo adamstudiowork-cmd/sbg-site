@@ -49,7 +49,9 @@ a:hover .btn-round, .link-round:hover .btn-round { transform: translateX(3px); }
 
 /* ===== 01 Первый экран ===== */
 .hero { position: relative; min-height: 760px; max-height: 1080px; height: 52.08vw; color: #fff; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; }
-.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; background: #4a6378 url("../assets/video/sbg-hero-v4-poster.jpg") center/cover; }
+.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; background: #6d8fb0; }
+.hero__cut { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.hero__cut img { width: 100%; height: 100%; object-fit: cover; }
 .hero__shade { position: absolute; inset: 0; z-index: -2;
   background: linear-gradient(180deg, rgba(30,47,63,.45) 0, rgba(30,47,63,0) 260px),
               linear-gradient(90deg, rgba(30,47,63,.55) 0, rgba(30,47,63,.15) 55%, rgba(30,47,63,0) 100%); }

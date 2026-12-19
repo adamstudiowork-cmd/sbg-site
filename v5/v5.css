@@ -99,10 +99,11 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 .burger[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg); }
 .burger[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg); }
 
-.hero__body { margin-top: auto; max-width: 1000px; padding-bottom: clamp(0px, 3vw, 60px); }
+.hero__body { margin-top: auto; max-width: 1200px; padding-bottom: clamp(0px, 3vw, 60px); }
 .tag { display: inline-flex; align-items: center; gap: 14px; height: 44px; padding: 0 20px 0 16px; border-radius: 22px; font-size: 15px; font-weight: 500; }
-.hero__title { font-size: clamp(40px, 4.0625vw, 78px); font-weight: 500; line-height: 1.02; letter-spacing: -0.03em; margin-top: 24px; }
-.hero__title span { color: rgba(255,255,255,.62); }
+.hero__title { font-size: clamp(40px, 3.75vw, 72px); font-weight: 500; line-height: 1.02; letter-spacing: -0.03em; margin-top: 24px; }
+.hero__title span { color: rgba(255,255,255,.62); display: block; white-space: nowrap; }
+.hero__lead { max-width: 640px; }
 .hero__lead { font-size: clamp(17px, 1.0417vw, 20px); line-height: 1.45; color: rgba(255,255,255,.85); max-width: 640px; margin-top: 32px; }
 .hero__btns { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 44px; }
 .hero__adv { position: absolute; right: clamp(20px, 3.4vw, 64px); bottom: clamp(20px, 2.3vw, 44px); display: grid; grid-template-columns: repeat(2, 306px); gap: 16px; }
@@ -253,9 +254,10 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
   .footer__top { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
 }
 @media (max-width: 1440px) { .top__phone { display: none; } }
-@media (min-width: 1281px) and (max-width: 1600px) {
+@media (max-width: 1600px) {
   .hero__adv { grid-template-columns: repeat(2, 260px); }
   .hero__adv li { height: 136px; padding: 18px 20px; }
+  .hero__title { font-size: clamp(40px, calc(6.9vw - 50px), 72px); }
   .hero__body { max-width: calc(100% - 2 * 260px - 16px - 2 * clamp(20px, 3.4vw, 64px)); }
 }
 @media (max-width: 1280px) {
@@ -266,6 +268,9 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
   .top { position: relative; }
   .hero { height: auto; min-height: 860px; }
   .hero__body { padding-bottom: 24px; }
+  .hero__title span { white-space: normal; }
+  .hero__body { max-width: 1000px; }
+  .hero__title { font-size: clamp(36px, 6vw, 64px); }
   .hero__adv { position: static; grid-template-columns: repeat(4, 1fr); margin-top: 24px; }
   .dirs { grid-template-columns: repeat(2, 1fr); }
   .duo, .duo--form { grid-template-columns: 1fr; }

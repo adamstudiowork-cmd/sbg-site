@@ -1,20 +1,4 @@
 (function () {
-  // Фоновое видео первого экрана
-  var video = document.querySelector('.hero__video');
-  if (video) {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      video.removeAttribute('autoplay'); video.pause();
-    } else {
-      video.muted = true;
-      var play = function () { var p = video.play(); if (p && p.catch) p.catch(function () {}); };
-      play();
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? play() : video.pause(); }); }, { threshold: 0.05 }).observe(video);
-      }
-      document.addEventListener('visibilitychange', function () { if (!document.hidden) play(); });
-    }
-  }
-
   // Меню на планшете и телефоне
   var top = document.querySelector('.top'), burger = document.querySelector('.burger');
   if (burger) {

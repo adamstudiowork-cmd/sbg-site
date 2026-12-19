@@ -256,6 +256,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (max-width: 1440px) {
   .header__nav a { white-space: nowrap; font-size: 12px; margin-right: 20px; }
+  .header__side { padding-left: 20px; }
+  .header__cta { padding: 0 22px; font-size: 13px; }
+  .header__lang { margin: 0 12px; }
+  .footer__bottom { grid-template-columns: auto auto auto minmax(0, 1fr) auto; gap: 32px; }
 }
 @media (max-width: 1280px) {
   :root { --split: 60%; }
