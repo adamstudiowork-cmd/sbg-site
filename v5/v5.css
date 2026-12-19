@@ -53,13 +53,13 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 /* Кнопки-пилюли с сотой */
 .btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; padding: 0 9px 0 30px; border-radius: 32px; font-size: 17px; font-weight: 600; white-space: nowrap; min-width: 250px; transition: transform .2s; }
 .btn:hover { transform: translateY(-2px); }
-.btn__hex { position: relative; width: 45px; height: 52px; display: grid; place-items: center; }
-.btn__hex svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.btn__hex { position: relative; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.btn__hex svg { display: none; }
 .btn__hex b { position: relative; font-size: 20px; }
-.btn--white { background: #fff; color: var(--ink); } .btn--white .btn__hex svg { fill: var(--orange); } .btn--white .btn__hex b { color: #fff; }
-.btn--line { border: 1.5px solid rgba(255,255,255,.6); color: #fff; } .btn--line .btn__hex svg { fill: #fff; } .btn--line .btn__hex b { color: var(--orange); }
-.btn--line-dark { border: 1.5px solid rgba(20,35,46,.25); } .btn--line-dark .btn__hex svg { fill: var(--orange); } .btn--line-dark .btn__hex b { color: #fff; }
-.btn--orange { background: var(--orange); color: #fff; } .btn--orange .btn__hex svg { fill: #fff; } .btn--orange .btn__hex b { color: var(--orange); }
+.btn--white { background: #fff; color: var(--ink); } .btn--white .btn__hex { background: var(--orange); } .btn--white .btn__hex b { color: #fff; }
+.btn--line { border: 1.5px solid rgba(255,255,255,.6); color: #fff; } .btn--line .btn__hex { background: #fff; } .btn--line .btn__hex b { color: var(--orange); }
+.btn--line-dark { border: 1.5px solid rgba(20,35,46,.25); } .btn--line-dark .btn__hex { background: var(--orange); } .btn--line-dark .btn__hex b { color: #fff; }
+.btn--orange { background: var(--orange); color: #fff; } .btn--orange .btn__hex { background: #fff; } .btn--orange .btn__hex b { color: var(--orange); }
 
 /* Типографика секций */
 .kicker { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; letter-spacing: .02em; color: rgba(20,35,46,.7); }
@@ -137,7 +137,7 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 .numbers__list dd { font-size: clamp(32px, 2.2917vw, 44px); font-weight: 500; letter-spacing: -0.02em; white-space: nowrap; }
 .geo { padding: clamp(40px, 3.8vw, 72px) clamp(24px, 3.3333vw, 64px) 64px; display: flex; flex-direction: column; }
 .geo .h56 { margin-top: 30px; }
-.geo__map { width: 100%; max-width: 790px; margin: clamp(32px, 6vw, 110px) auto 0 22px; overflow: visible; }
+.geo__map { width: 100%; max-width: 790px; margin: clamp(32px, 4vw, 72px) auto 0; overflow: visible; }
 .geo__cities text { fill: #fff; font: 500 13px Inter, sans-serif; }
 .geo__foot { display: flex; justify-content: space-between; gap: 32px; margin-top: auto; padding-top: 48px; }
 .geo__legend { display: grid; gap: 20px; }
