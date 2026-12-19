@@ -48,7 +48,7 @@ a:hover .btn-round, .link-round:hover .btn-round { transform: translateX(3px); }
 .sec__text { font-size: clamp(17px, 1.0417vw, 20px); line-height: 1.45; color: var(--muted); }
 
 /* ===== 01 Первый экран ===== */
-.hero { position: relative; min-height: 760px; max-height: 1080px; height: 52.08vw; color: #fff; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; }
+.hero { position: relative; min-height: clamp(760px, 52.08vw, 1000px); color: #fff; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; }
 .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; background: #6d8fb0; }
 .hero__cut { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .hero__cut img { width: 100%; height: 100%; object-fit: cover; }
@@ -84,7 +84,7 @@ a:hover .btn-round, .link-round:hover .btn-round { transform: translateX(3px); }
 .hero__kicker { font-size: 16px; opacity: .85; }
 .hero__title { font-size: clamp(40px, 4.5833vw, 88px); font-weight: 500; line-height: .96; letter-spacing: -0.03em; margin: 26px 0 0 -0.05em; }
 .hero__sub { font-size: clamp(20px, 1.6667vw, 32px); font-weight: 600; line-height: 1.2; margin-top: 20px; }
-.hero__cards { display: grid; grid-template-columns: repeat(3, 300px); gap: 32px; margin-top: auto; }
+.hero__cards { display: grid; grid-template-columns: repeat(3, 300px); gap: 32px; margin-top: auto; padding-top: 48px; margin-bottom: 56px; }
 .hcard { position: relative; display: block; background: #fff; color: var(--dark); height: 200px; overflow: hidden; }
 .hcard__t { position: absolute; left: 32px; top: 32px; font-size: 20px; font-weight: 500; }
 .hcard__n { position: absolute; left: 32px; top: 60px; font-size: 20px; color: rgba(110,122,138,.7); }
