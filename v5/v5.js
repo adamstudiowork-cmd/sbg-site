@@ -66,6 +66,11 @@
   // карусель новостей: карточки за краем экрана появляются вместе со всем блоком
   var newsEl = document.querySelector('.news');
   if (newsEl) { newsEl.querySelectorAll('.rv').forEach(function (el) { el.classList.remove('rv'); }); newsEl.classList.add('rv'); }
+  // метки городов на мобилке увеличиваются вокруг своей соты
+  document.querySelectorAll('.geo__city').forEach(function (g) {
+    var b = g.querySelector('polygon').getBBox();
+    g.style.transformBox = 'view-box'; g.style.transformOrigin = (b.x + b.width / 2) + 'px ' + (b.y + b.height / 2) + 'px';
+  });
   var targets = [].slice.call(document.querySelectorAll('.rv, .stages'));
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (es) {
@@ -166,7 +171,7 @@
       ns = Math.max(1, Math.min(MAX, ns));
       X = cx - (cx - X) * ns / S; Y = cy - (cy - Y) * ns / S; S = ns; apply(anim);
     };
-    var local = function (e) { var r = box.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    var local = function (e) { var r = box.getBoundingClientRect(), cs = getComputedStyle(box); return [e.clientX - r.left - parseFloat(cs.paddingLeft), e.clientY - r.top - parseFloat(cs.paddingTop)]; };
     box.querySelectorAll('.geo__zoom button').forEach(function (b) {
       b.addEventListener('click', function () { zoomAt(S * (b.dataset.z === '1' ? 1.6 : 1 / 1.6), map.clientWidth / 2, map.clientHeight / 2, true); });
       b.addEventListener('pointerdown', function (e) { e.stopPropagation(); });

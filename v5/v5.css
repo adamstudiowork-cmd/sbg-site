@@ -45,7 +45,7 @@ svg { flex: none; }
 .ic:hover { transform: scale(1.08); }
 .ic--wa { background: #25d366; } .ic--tg { background: #229ed9; }
 .ic--tg svg { width: 21px; height: 21px; transform: translateX(1px); }
-.ic--menu { background: var(--tile); } .ic--menu svg { fill: var(--ink); width: 24px; height: 24px; }
+.ic--menu { background: var(--orange); } .ic--menu svg { fill: #fff; width: 24px; height: 24px; }
 .ic--s { width: 32px; height: 32px; } .ic--s svg { width: 19px; height: 19px; }
 
 /* Кнопки */
@@ -69,7 +69,7 @@ svg { flex: none; }
 .sec__head .sec__text { margin-top: 16px; }
 
 /* ---------- Шапка ---------- */
-.hdr { position: sticky; top: 12px; z-index: 50; padding: 12px 12px 0; margin-bottom: -12px; pointer-events: none; }
+.hdr { position: sticky; top: 12px; z-index: 50; padding: 12px 12px 0; margin-bottom: 0; pointer-events: none; }
 .hdr__in { pointer-events: auto; max-width: 1872px; margin: 0 auto; height: 60px; background: #fff; border-radius: 20px; box-shadow: 0 8px 24px rgba(20,36,46,.06); display: flex; align-items: center; gap: 10px; padding: 0 14px; transition: box-shadow .3s; }
 .hdr.is-scrolled .hdr__in { box-shadow: 0 10px 30px rgba(20,36,46,.12); }
 .hdr { top: 0; }
@@ -609,4 +609,36 @@ body.menu-open { overflow: hidden; }
   .news { cursor: grab; }
   .news.is-drag { cursor: grabbing; scroll-snap-type: none; }
   .news.is-drag a { pointer-events: none; }
+}
+
+/* Мобилка «Как мы работаем» — сетка правильных сот 240×277, как в Figma 1516:2025 */
+@media (max-width: 639px) {
+  .steps { display: block; width: 366px; height: 901px; margin: 30px 0 0 calc(50% - 183px); }
+  .steps::before { content: ""; position: absolute; left: 0; top: 0; width: 366px; height: 901px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 366 901' width='366' height='901'%3E%3Cg fill='none' stroke='rgba(255,255,255,0.16)' stroke-width='1.5'%3E%3Cpolygon points='123.00,0.75 242.25,69.66 242.25,207.47 123.00,276.38 3.75,207.47 3.75,69.66'/%3E%3Cpolygon points='363.00,0.75 482.25,69.66 482.25,207.47 363.00,276.38 243.75,207.47 243.75,69.66'/%3E%3Cpolygon points='3.00,208.60 122.25,277.51 122.25,415.32 3.00,484.23 -116.25,415.32 -116.25,277.51'/%3E%3Cpolygon points='243.00,208.60 362.25,277.51 362.25,415.32 243.00,484.23 123.75,415.32 123.75,277.51'/%3E%3Cpolygon points='123.00,416.45 242.25,485.36 242.25,623.17 123.00,692.08 3.75,623.17 3.75,485.36'/%3E%3Cpolygon points='363.00,416.45 482.25,485.36 482.25,623.17 363.00,692.08 243.75,623.17 243.75,485.36'/%3E%3Cpolygon points='3.00,624.29 122.25,693.20 122.25,831.01 3.00,899.92 -116.25,831.01 -116.25,693.20'/%3E%3Cpolygon points='243.00,624.29 362.25,693.20 362.25,831.01 243.00,899.92 123.75,831.01 123.75,693.20'/%3E%3C/g%3E%3C/svg%3E") no-repeat; }
+  .step, .step:first-child, .step:nth-child(odd), .step:nth-child(even) { position: absolute; margin: 0; width: 240px; height: 277px; }
+  .step::before { display: none; }
+  .step:nth-child(1) { left: 3px; top: 0; }
+  .step:nth-child(2) { left: 123px; top: 207.85px; }
+  .step:nth-child(3) { left: 3px; top: 415.7px; }
+  .step:nth-child(4) { left: 123px; top: 623.54px; }
+  .step__t { min-height: 0; padding: 9px 10px; }
+  .step__s { max-width: 184px; }
+  .cta-card { margin-top: 24px; }
+}
+
+/* Сверка мобилки с Figma 1516:1510 */
+@media (max-width: 1100px) {
+  .adv .numhex--w svg { fill: #dde2e7; } .adv .numhex--w b { color: var(--ink); }
+  .geo__pts polygon { transform-box: fill-box; transform-origin: center; scale: 1.8; }
+  .geo__city { scale: 1.55; }
+  .geo__mapbox { margin: 8px -20px 0; padding: 22px 20px 12px; border-radius: 0; }
+  .geo__zoom { right: 20px; bottom: 12px; }
+}
+@media (max-width: 639px) {
+  .news-sec { background: none; padding: 0 0 28px; }
+  .post { border: 0; }
+  .form__agree { font-size: 12px; }
+  .footer__top { grid-template-columns: 160px 1fr; }
+  .footer__col { font-size: 14px; gap: 11px; }
+  .footer__brand p { font-size: 14px; line-height: 1.45; }
 }
