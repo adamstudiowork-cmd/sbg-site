@@ -8,7 +8,7 @@ from v5_parts import *
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "v5")
 HOME = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-VER = "20261220-23"
+VER = "20261220-24"
 
 def cut(start, end_marker, incl_end=True):
     i = HOME.index(start); j = HOME.index(end_marker, i)
@@ -477,7 +477,7 @@ def post(R, A):
 
 # =================== Контакты ===================
 def contacts(R, A):
-    maps = "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%88%2C+%D1%83%D0%BB.+%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0+318"
+    maps = "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%88%2C+%D1%83%D0%BB.+%D0%A3%D0%B7%D0%B3%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F+48"
     steps = ["Инженер свяжется с вами и уточнит задачу.", "Обсудим, какие документы и данные уже есть.", "Определим следующий шаг и необходимость выезда на объект."]
     st = "".join(f'<li class="rv" style="--d:{i*.1:.1f}s"><span>{i+1:02d}</span><p>{t}</p></li>' for i, t in enumerate(steps))
     return f'''<section class="panel ihead ihead--short">
@@ -494,7 +494,7 @@ def contacts(R, A):
     <dl class="cpanel__list">
       <div class="rv"><dt>Телефон</dt><dd><a class="cpanel__phone" href="tel:+996880722722">+996 880 722 722</a><span class="cpanel__ic"><a class="ic ic--wa" href="https://wa.me/996880722722" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a><a class="ic ic--tg" href="https://t.me/+996880722722" target="_blank" rel="noopener" aria-label="Telegram"><svg><use href="#i-send"/></svg></a><span>WhatsApp и Telegram</span></span></dd></div>
       <div class="rv"><dt>Почта</dt><dd><a href="mailto:shirinbg@mail.ru">shirinbg@mail.ru</a></dd></div>
-      <div class="rv"><dt>Адрес</dt><dd>Кыргызстан, г. Ош, ул. Ленина, 318/205</dd></div>
+      <div class="rv"><dt>Адрес</dt><dd>Кыргызстан, г. Ош, ул. Узгенская, 48</dd></div>
       <div class="rv"><dt>Генеральный директор</dt><dd>Бектаева Ырыс Жамгырчыевна</dd></div>
       <div class="rv"><dt>Компания</dt><dd>ОсОО «Ширин Бизнес Групп»</dd></div>
     </dl>
@@ -549,7 +549,7 @@ PAGES = [
  ("partners/", "Партнёры", "Партнёры SBG: HUBER SE, GRAF и Xylem — оборудование для очистки стоков, сбора и перекачки воды. Документы для тендеров по запросу.", "partners/", partners),
  ("news/", "Новости", "Новости Shirin Business Group: строительство, сдача объектов и международное сотрудничество.", "news/", news),
  ("news/germany/", "Команда SBG изучила технологии очистки воды в Германии", "Руководство Shirin Business Group посетило Германию, чтобы изучить решения HUBER SE и Otto Graf GmbH.", "news/", post),
- ("contacts/", "Контакты", "Контакты Shirin Business Group: +996 880 722 722, shirinbg@mail.ru, г. Ош, ул. Ленина 318/205. Заявка инженеру.", "contacts/", contacts),
+ ("contacts/", "Контакты", "Контакты Shirin Business Group: +996 880 722 722, shirinbg@mail.ru, г. Ош, ул. Узгенская, 48. Заявка инженеру.", "contacts/", contacts),
  ("thanks/", "Заявка принята", "Спасибо, заявка принята — инженер SBG свяжется с вами в ближайшее рабочее время.", None, thanks),
 ]
 if __name__ == "__main__":
