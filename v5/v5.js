@@ -63,6 +63,9 @@
     }
     el.textContent = from; requestAnimationFrame(step);
   }
+  // карусель новостей: карточки за краем экрана появляются вместе со всем блоком
+  var newsEl = document.querySelector('.news');
+  if (newsEl) { newsEl.querySelectorAll('.rv').forEach(function (el) { el.classList.remove('rv'); }); newsEl.classList.add('rv'); }
   var targets = [].slice.call(document.querySelectorAll('.rv, .stages'));
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (es) {
@@ -113,5 +116,94 @@
       note.textContent = 'Спасибо! Перезвоним в течение рабочего дня.'; note.className = 'form__note is-ok'; form.reset();
       if (sel) sel.classList.remove('has-val');
     });
+  }
+
+  var mqM = window.matchMedia('(max-width: 1100px)');
+
+  // Новости: перетаскивание мышью (на телефоне листается пальцем само)
+  if (newsEl) {
+    var dx0 = 0, sl0 = 0, dragging = false, moved = false;
+    newsEl.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || !mqM.matches) return;
+      dragging = true; moved = false; dx0 = e.clientX; sl0 = newsEl.scrollLeft;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      var d = e.clientX - dx0;
+      if (Math.abs(d) > 4) { moved = true; newsEl.classList.add('is-drag'); }
+      newsEl.scrollLeft = sl0 - d;
+    });
+    window.addEventListener('pointerup', function () {
+      if (!dragging) return; dragging = false;
+      if (moved) {
+        var cards = newsEl.children, best = 0, bd = 1e9, base = newsEl.getBoundingClientRect().left;
+        var pad = parseFloat(getComputedStyle(newsEl).paddingLeft) || 0;
+        for (var i = 0; i < cards.length; i++) { var dd = Math.abs(cards[i].getBoundingClientRect().left - base - pad); if (dd < bd) { bd = dd; best = i; } }
+        newsEl.classList.remove('is-drag');
+        newsEl.scrollTo({ left: cards[best].offsetLeft - pad, behavior: 'smooth' });
+      }
+    });
+    newsEl.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  }
+
+  // Карта на мобилке: зум щипком, колёсиком и кнопками, перетаскивание
+  var box = document.querySelector('.geo__mapbox'), map = box && box.querySelector('.geo__map');
+  if (box && map) {
+    var S = 1, X = 0, Y = 0, MAX = 4, pts = {}, start = null;
+    var btnIn = box.querySelector('[data-z="1"]'), btnOut = box.querySelector('[data-z="-1"]');
+    var clamp = function () {
+      var w = map.clientWidth, h = map.clientHeight;
+      X = Math.min(0, Math.max(w - w * S, X)); Y = Math.min(0, Math.max(h - h * S, Y));
+    };
+    var apply = function (anim) {
+      clamp();
+      box.classList.toggle('is-anim', !!anim);
+      map.style.transform = S === 1 ? '' : 'translate(' + X + 'px,' + Y + 'px) scale(' + S + ')';
+      box.classList.toggle('is-zoomed', S > 1.01);
+      if (btnIn) btnIn.disabled = S >= MAX - 0.01; if (btnOut) btnOut.disabled = S <= 1.01;
+    };
+    var zoomAt = function (ns, cx, cy, anim) {
+      ns = Math.max(1, Math.min(MAX, ns));
+      X = cx - (cx - X) * ns / S; Y = cy - (cy - Y) * ns / S; S = ns; apply(anim);
+    };
+    var local = function (e) { var r = box.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    box.querySelectorAll('.geo__zoom button').forEach(function (b) {
+      b.addEventListener('click', function () { zoomAt(S * (b.dataset.z === '1' ? 1.6 : 1 / 1.6), map.clientWidth / 2, map.clientHeight / 2, true); });
+      b.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+    });
+    box.addEventListener('pointerdown', function (e) {
+      if (!mqM.matches) return;
+      pts[e.pointerId] = local(e);
+      var ids = Object.keys(pts);
+      if (ids.length === 2) {
+        var a = pts[ids[0]], c = pts[ids[1]];
+        start = { d: Math.hypot(a[0] - c[0], a[1] - c[1]), s: S };
+      } else start = { p: pts[e.pointerId], x: X, y: Y };
+      if (S > 1.01 || ids.length === 2) box.setPointerCapture(e.pointerId);
+    });
+    box.addEventListener('pointermove', function (e) {
+      if (!(e.pointerId in pts) || !start) return;
+      pts[e.pointerId] = local(e);
+      var ids = Object.keys(pts);
+      if (ids.length === 2 && start.d) {
+        var a = pts[ids[0]], c = pts[ids[1]], d = Math.hypot(a[0] - c[0], a[1] - c[1]);
+        zoomAt(start.s * d / start.d, (a[0] + c[0]) / 2, (a[1] + c[1]) / 2, false);
+      } else if (ids.length === 1 && start.p && S > 1.01) {
+        X = start.x + pts[e.pointerId][0] - start.p[0]; Y = start.y + pts[e.pointerId][1] - start.p[1]; apply(false);
+      }
+    });
+    var end = function (e) {
+      delete pts[e.pointerId];
+      var ids = Object.keys(pts);
+      start = ids.length === 1 ? { p: pts[ids[0]], x: X, y: Y } : null;
+    };
+    box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+    box.addEventListener('wheel', function (e) {
+      if (!mqM.matches || (!e.ctrlKey && S <= 1.01 && e.deltaY > 0)) return;
+      if (!e.ctrlKey && S <= 1.01) return;
+      e.preventDefault(); var p = local(e); zoomAt(S * Math.exp(-e.deltaY * 0.01), p[0], p[1], false);
+    }, { passive: false });
+    mqM.addEventListener && mqM.addEventListener('change', function () { S = 1; X = Y = 0; apply(false); });
+    apply(false);
   }
 })();

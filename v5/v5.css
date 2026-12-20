@@ -574,7 +574,8 @@ body.menu-open { overflow: hidden; }
 .btn--line:hover { border-color: var(--orange); }
 .btn--glass:hover, .btn--orange:hover { color: var(--ink); }
 
-.arr, .proj__go, .hdr__cta { position: relative; overflow: hidden; isolation: isolate; }
+.arr, .hdr__cta { position: relative; overflow: hidden; isolation: isolate; }
+.proj__go { overflow: hidden; isolation: isolate; }
 .arr::before, .proj__go::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--ink); z-index: -1; transform: scale(0); transition: transform .5s cubic-bezier(.65,0,.35,1); }
 .arr:hover::before, .proj:hover .proj__go::before { transform: scale(1); }
 .arr svg, .proj__go svg { transition: transform .5s cubic-bezier(.65,0,.35,1), fill .3s; }
@@ -593,3 +594,19 @@ body.menu-open { overflow: hidden; }
 .hero__btns .btn--white .btn__c::before { background: var(--orange); }
 .btn--orange .btn__c { transition: background-color .3s .1s; }
 .btn--orange:hover .btn__c { background: var(--orange); }
+
+/* Мобильная карта с зумом */
+.geo__zoom { display: none; }
+@media (max-width: 1100px) {
+  .geo__mapbox { position: relative; overflow: hidden; border-radius: 16px; touch-action: pan-y; cursor: grab; }
+  .geo__mapbox.is-zoomed { touch-action: none; }
+  .geo__map { transform-origin: 0 0; will-change: transform; }
+  .geo__mapbox.is-anim .geo__map { transition: transform .3s var(--ease); }
+  .geo__zoom { display: flex; gap: 8px; position: absolute; right: 0; bottom: 0; z-index: 2; }
+  .geo__zoom button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; box-shadow: 0 4px 14px rgba(20,35,46,.16); display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .geo__zoom button:disabled { opacity: .4; cursor: default; }
+  .geo__zoom svg { width: 22px; height: 22px; fill: var(--ink); }
+  .news { cursor: grab; }
+  .news.is-drag { cursor: grabbing; scroll-snap-type: none; }
+  .news.is-drag a { pointer-events: none; }
+}
