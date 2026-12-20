@@ -464,7 +464,7 @@ a.photo:hover img { transform: scale(1.04); }
   .bignum__s { font-size: max(13px, calc(17 * var(--k))); line-height: 1.55; margin-top: calc(40 * var(--k)); max-width: calc(580 * var(--k)); }
   .bignum .btn { margin-top: auto; min-width: calc(232 * var(--k)); }
   .bignum--b .bignum__h { font-size: calc(46 * var(--k)); margin-top: calc(40 * var(--k)); max-width: calc(600 * var(--k)); }
-  .duo2--case > .bignum--b { height: calc(628 * var(--k)); }
+  /* панель кейса тянется на всю высоту фото */
   .pgrid--eq { grid-template-columns: repeat(3, 1fr); margin-top: calc(130 * var(--k)); }
   .pcell--eq { padding: calc(30 * var(--k)) calc(36 * var(--k)) calc(36 * var(--k)); }
   .pcell--eq span { margin-top: calc(20 * var(--k)); margin-bottom: 0; }
@@ -622,3 +622,6 @@ a.photo:hover img { transform: scale(1.04); }
 @media (min-width: 640px) and (max-width: 1100px) { .works__rest > .proj:first-child { grid-column: auto; height: 300px; } }
 @media (min-width: 1101px) { .works__rest > .proj:first-child { grid-row: auto; } }
 @media (min-width: 1101px) { .ihero-wrap .adv li { background: rgba(23,63,90,.34); border-color: rgba(255,255,255,.3); } .ihero-wrap .adv li:hover { background: rgba(23,63,90,.46); } }
+
+/* синие панели — без сетки сот на фоне (Дастан, 20.12) */
+.cpanel .hexgrid, .bignum--b .hexgrid, .mv--b .hexgrid, .ctaband--blue .hexgrid { display: none; }
