@@ -584,3 +584,12 @@ body.menu-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .ax svg, .btn__c::before, .arr::before, .proj__go::before, .hdr__cta::before { transition: none; }
 }
+/* Заливка при наведении всегда контрастна фону вокруг */
+.btn--orange .btn__c::before { background: var(--ink); }
+.btn--orange:hover { color: #fff; }
+.btn--orange .btn__c svg { transition: fill .3s .1s; }
+.btn--orange:hover .btn__c svg { fill: #fff; }
+.btn--white .btn__c::before { background: var(--ink); }
+.hero__btns .btn--white .btn__c::before { background: var(--orange); }
+.btn--orange .btn__c { transition: background-color .3s .1s; }
+.btn--orange:hover .btn__c { background: var(--orange); }
