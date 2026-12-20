@@ -22,7 +22,7 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 svg { flex: none; }
 
 /* ============ База (телефон, по Figma 390) ============ */
-.page { padding: 12px; display: grid; gap: 12px; max-width: 1920px; margin: 0 auto; }
+.page { padding: 12px; display: grid; gap: 12px; max-width: 2560px; margin: 0 auto; }
 .panel { position: relative; border-radius: 28px; overflow: hidden; background: #fff; }
 .glass { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 
@@ -313,7 +313,7 @@ body.menu-open { overflow: hidden; }
 
 /* ============ ПК: всё масштабируется от макета 1920 ============ */
 @media (min-width: 1101px) {
-  :root { --k: calc(min(100vw, 1920px) / 1920); }
+  :root { --k: calc(min(100vw, 2560px) / 1920); }
   html { scroll-padding-top: calc(140 * var(--k)); }
   .page { padding: calc(16 * var(--k)) calc(24 * var(--k)) calc(24 * var(--k)); gap: calc(24 * var(--k)); }
   .panel { border-radius: calc(40 * var(--k)); }
@@ -343,7 +343,7 @@ body.menu-open { overflow: hidden; }
 
   /* Шапка */
   .hdr { top: 0; padding: calc(24 * var(--k)) calc(24 * var(--k)) 0; margin-bottom: 0; }
-  .hdr__in { height: calc(96 * var(--k)); border-radius: calc(28 * var(--k)); padding: 0 calc(32 * var(--k)); gap: 0; }
+  .hdr__in { max-width: calc(1872 * var(--k)); height: calc(96 * var(--k)); border-radius: calc(28 * var(--k)); padding: 0 calc(32 * var(--k)); gap: 0; }
   .hdr__logo { margin-right: 0; flex: none; } .hdr__logo img { width: calc(220 * var(--k)); }
   .hdr__nav { display: flex; align-items: center; height: calc(56 * var(--k)); padding: 0 calc(14 * var(--k)); margin-left: calc(38 * var(--k)); }
   .hdr__nav a { padding: 0 calc(14 * var(--k)); font-size: max(12px, calc(16 * var(--k))); font-weight: 500; white-space: nowrap; line-height: calc(56 * var(--k)); position: relative; transition: color .2s; }

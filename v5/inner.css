@@ -617,3 +617,8 @@ a.photo:hover img { transform: scale(1.04); }
   .nums--res .nums__list div { height: 50px; }
 }
 @media (max-width: 1100px) { .news-sec--inner .kicker, .news-sec--inner .h2 { padding-left: 20px; } }
+/* правила главной для .proj:first-child не должны задевать карточки портфолио */
+.works__rest > .proj:first-child .proj__t { max-width: none; }
+@media (min-width: 640px) and (max-width: 1100px) { .works__rest > .proj:first-child { grid-column: auto; height: 300px; } }
+@media (min-width: 1101px) { .works__rest > .proj:first-child { grid-row: auto; } }
+@media (min-width: 1101px) { .ihero-wrap .adv li { background: rgba(23,63,90,.34); border-color: rgba(255,255,255,.3); } .ihero-wrap .adv li:hover { background: rgba(23,63,90,.46); } }
