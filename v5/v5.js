@@ -165,6 +165,7 @@
       var w = W0 / S, h = H0 / S;
       X = Math.min(W0 - w, Math.max(0, X)); Y = Math.min(H0 - h, Math.max(0, Y));
       map.setAttribute('viewBox', X + ' ' + Y + ' ' + w + ' ' + h);
+      map.style.setProperty('--zs', (1 / S).toFixed(4));
       box.classList.toggle('is-zoomed', S > 1.01);
       if (btnIn) btnIn.disabled = S >= MAX - 0.01; if (btnOut) btnOut.disabled = S <= 1.01;
       placeTip();

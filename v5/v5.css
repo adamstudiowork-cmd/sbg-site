@@ -643,8 +643,7 @@ body.menu-open { overflow: hidden; }
 /* Сверка мобилки с Figma 1516:1510 */
 @media (max-width: 1100px) {
   .adv .numhex--w svg { fill: #dde2e7; } .adv .numhex--w b { color: var(--ink); }
-  .geo__pts polygon { transform-box: fill-box; transform-origin: center; scale: 1.8; }
-  .geo__city { scale: 1.55; }
+  .geo__map { --pm: 1.8; --cm: 1.55; }
   .geo__mapbox { margin: 8px -20px 0; padding: 22px 20px 12px; border-radius: 0; }
   .geo__zoom { right: 20px; bottom: 12px; }
 }
@@ -659,3 +658,10 @@ body.menu-open { overflow: hidden; }
 .geo__pts polygon:focus { outline: none; }
 .geo__pts polygon:focus-visible { stroke: #14232e; stroke-width: 2; }
 @media (max-width: 1100px) { .geo__tip { width: 250px; } }
+
+/* Зум как в картах: контур растёт, соты и подписи держат экранный размер */
+.geo__map { --zs: 1; --pm: 1; --cm: 1; }
+.geo__pts polygon { transform-box: fill-box; transform-origin: center; scale: calc(var(--pm) * var(--zs)); }
+.geo__city { scale: calc(var(--cm) * var(--zs)); }
+.geo__land { vector-effect: non-scaling-stroke; }
+.geo__pts polygon.is-on, .geo__pts polygon:focus-visible { vector-effect: non-scaling-stroke; }
