@@ -64,7 +64,7 @@ svg { flex: none; }
 .h2 { font-size: 28px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.05; margin-top: 25px; }
 .h2 span { color: var(--soft); }
 .h2--light { color: #fff; } .h2--light span { color: rgba(255,255,255,.62); }
-.sec { padding: 40px 20px; }
+.sec { padding: 20px; }
 .sec__text { font-size: 14px; line-height: 20px; color: rgba(20,35,46,.7); }
 .sec__head .sec__text { margin-top: 16px; }
 
@@ -116,7 +116,7 @@ body.menu-open { overflow: hidden; }
 .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; z-index: -3; background: var(--navy) url("../assets/video/sbg-hero-v4-poster.jpg") center/cover; }
 .hero__shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(180deg, rgba(23,63,90,.3) 0%, rgba(23,63,90,.05) 30%, rgba(23,63,90,.5) 47%, rgba(23,63,90,.85) 62%, rgba(23,63,90,.95) 100%); }
 .hero__glow { position: absolute; z-index: -1; left: 40%; top: 74%; width: 100%; height: 40%; background: radial-gradient(closest-side, rgba(253,92,1,.7), rgba(253,92,1,.22) 55%, rgba(253,92,1,0)); pointer-events: none; mix-blend-mode: screen; }
-.hero__body { position: relative; display: flex; flex-direction: column; width: 100%; padding: 24px 20px; }
+.hero__body { position: relative; display: flex; flex-direction: column; width: 100%; padding: 20px; }
 .tag { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; height: 36px; padding: 0 13px; border-radius: 18px; font-size: 12px; font-weight: 500; margin-bottom: auto; }
 .hero__title { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; line-height: 1; }
 .hl { display: block; overflow: hidden; padding-bottom: .14em; margin-bottom: -.14em; }
@@ -146,7 +146,7 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- 03 Цифры + география ---------- */
 .duo { display: grid; gap: 12px; }
-.nums { background: linear-gradient(135deg, #fd5c01 14%, #ff9a4d 86%); color: #fff; padding: 40px 20px; }
+.nums { background: linear-gradient(135deg, #fd5c01 14%, #ff9a4d 86%); color: #fff; padding: 20px; }
 .nums__deco { position: absolute; right: -124px; top: -127px; width: 248px; height: 286px; fill: none; stroke: rgba(255,255,255,.22); stroke-width: 1.5; }
 .nums__list { margin-top: 30px; border-top: 1px solid rgba(255,255,255,.4); }
 .nums__list div { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 63px; border-bottom: 1px solid rgba(255,255,255,.4); }
@@ -154,7 +154,7 @@ body.menu-open { overflow: hidden; }
 .nums__list dd { font-size: 26px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .nums .btn { width: 100%; margin-top: 30px; }
 
-.geo { padding: 40px 20px; }
+.geo { padding: 20px; }
 .geo__mapbox { margin-top: 24px; }
 .geo__map { width: 100%; height: auto; overflow: visible; }
 .geo__cities text { font-size: 14px; font-weight: 600; fill: #fff; font-family: Inter, sans-serif; }
@@ -164,7 +164,7 @@ body.menu-open { overflow: hidden; }
 .geo__foot .sec__text { margin-top: 20px; }
 
 /* ---------- 04 Этапы ---------- */
-.stages { background: linear-gradient(154deg, #21577b 14%, #173f5a 86%); color: #fff; padding: 40px 20px 20px; }
+.stages { background: linear-gradient(154deg, #21577b 14%, #173f5a 86%); color: #fff; padding: 20px; }
 .stages__grid { display: none; }
 .steps { position: relative; margin-top: 30px; display: grid; gap: 0; }
 .step { position: relative; width: 240px; height: 277px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; margin-top: -69px; }
@@ -208,7 +208,7 @@ body.menu-open { overflow: hidden; }
 .pcell span { margin-top: auto; margin-bottom: 15px; font-size: 13px; font-weight: 500; color: rgba(20,35,46,.55); }
 
 /* ---------- 07 Новости ---------- */
-.news-sec { background: #fff; border-radius: 28px; padding: 40px 0; overflow: hidden; }
+.news-sec { background: #fff; border-radius: 28px; padding: 20px 0; overflow: hidden; }
 .news-sec > .kicker, .news-sec > .sec__head { padding: 0 20px; }
 .news-sec .sec__head .news__all { display: none; }
 .news { display: grid; grid-auto-flow: column; grid-auto-columns: 280px; gap: 10px; margin-top: 30px; padding: 0 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; scrollbar-width: none; }
@@ -223,7 +223,7 @@ body.menu-open { overflow: hidden; }
 .news__all--m { display: flex; margin: 24px 20px 0; }
 
 /* ---------- 08 Заявка ---------- */
-.form-panel { padding: 40px 20px; }
+.form-panel { padding: 20px; }
 .form { display: grid; gap: 10px; margin-top: 30px; }
 .form input:not([type=checkbox]), .form select, .form textarea { width: 100%; height: 50px; border: 0; border-radius: 12px; background: var(--tile); padding: 0 16px; font-size: 14px; outline: none; transition: box-shadow .2s, background-color .2s; }
 .form textarea { height: 110px; padding: 15px 16px; resize: vertical; }
@@ -259,7 +259,7 @@ body.menu-open { overflow: hidden; }
 .contact__lang { font-weight: 500; font-size: 11px; color: rgba(255,255,255,.85); }
 
 /* ---------- 09 Подвал ---------- */
-.footer { color: #fff; padding: 36px 20px 24px; background: var(--blue); isolation: isolate; }
+.footer { color: #fff; padding: 20px; background: var(--blue); isolation: isolate; }
 .footer::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("../assets/img/hero-crane.jpg") 66% 50% / cover no-repeat; }
 .footer::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(23,63,90,.15) 0%, #21577b 100%); }
 .footer__top { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 16px; }
@@ -701,3 +701,6 @@ body.menu-open { overflow: hidden; }
   .js .geo__mapbox:not(.is-in) .geo__ct { translate: 0 8px; }
 }
 @media (max-width: 639px) { .steps__grid { overflow: visible; } .stages { overflow: hidden; } }
+
+/* Активный пункт меню (внутренние страницы) */
+.hdr__nav a.is-on, .menu__nav a.is-on { color: var(--orange); }

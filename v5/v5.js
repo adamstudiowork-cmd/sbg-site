@@ -58,14 +58,15 @@
     function step(t) {
       if (!t0) t0 = t;
       var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(from + (to - from) * e);
+      var v = Math.round(from + (to - from) * e); el.textContent = el.dataset.fmt === 'sp' ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') : v;
       if (p < 1) requestAnimationFrame(step);
     }
     el.textContent = from; requestAnimationFrame(step);
   }
   // карусель новостей: карточки за краем экрана появляются вместе со всем блоком
-  var newsEl = document.querySelector('.news');
-  if (newsEl) { newsEl.querySelectorAll('.rv').forEach(function (el) { el.classList.remove('rv'); }); newsEl.classList.add('rv'); }
+  var scrollers = [].slice.call(document.querySelectorAll('.news, .hscroll'));
+  var mqS = window.matchMedia('(max-width: 1100px)');
+  if (mqS.matches) scrollers.forEach(function (sc) { sc.querySelectorAll('.rv').forEach(function (el) { el.classList.remove('rv'); }); sc.classList.add('rv'); });
   var targets = [].slice.call(document.querySelectorAll('.rv, .stages'));
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (es) {
@@ -85,7 +86,7 @@
 
   // Портфолио: стрелки меняют главный объект
   var projs = document.querySelector('.projs');
-  document.querySelectorAll('.arr').forEach(function (b) {
+  if (projs) document.querySelectorAll('.arr').forEach(function (b) {
     b.addEventListener('click', function () {
       var items = projs.children;
       if (+b.dataset.dir > 0) projs.appendChild(items[0]); else projs.insertBefore(items[items.length - 1], items[0]);
@@ -94,32 +95,33 @@
   });
 
   // Выпадающий список: цвет текста после выбора
-  var sel = document.querySelector('.form__sel select');
-  if (sel) sel.addEventListener('change', function () { sel.classList.toggle('has-val', !!sel.value); });
+  document.querySelectorAll('.form__sel select').forEach(function (sel) {
+    sel.addEventListener('change', function () { sel.classList.toggle('has-val', !!sel.value); });
+  });
 
-  // Форма заявки: проверка обязательных полей
-  var form = document.querySelector('.form');
-  if (form) {
+  // Формы заявки: проверка обязательных полей, затем страница «Спасибо»
+  document.querySelectorAll('form.form').forEach(function (form) {
     var note = form.querySelector('.form__note');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var ok = true;
-      ['name', 'phone'].forEach(function (n) {
-        var f = form.elements[n], bad = !f.value.trim() || (n === 'phone' && f.value.replace(/\D/g, '').length < 9);
+      [].forEach.call(form.querySelectorAll('[required]:not([type=checkbox])'), function (f) {
+        var bad = !f.value.trim() || (f.name === 'phone' && f.value.replace(/\D/g, '').length < 9);
         f.classList.toggle('is-err', bad); if (bad) ok = false;
       });
       var agree = form.querySelector('.form__agree input');
-      if (!agree.checked) ok = false;
-      if (!ok) { note.textContent = 'Заполните имя, телефон и отметьте согласие'; note.className = 'form__note is-bad'; return; }
+      if (agree && !agree.checked) ok = false;
+      if (!ok) { note.textContent = 'Заполните обязательные поля и отметьте согласие'; note.className = 'form__note is-bad'; return; }
+      if (form.dataset.thanks) { window.location.href = form.dataset.thanks; return; }
       note.textContent = 'Спасибо! Перезвоним в течение рабочего дня.'; note.className = 'form__note is-ok'; form.reset();
-      if (sel) sel.classList.remove('has-val');
     });
-  }
+    form.addEventListener('input', function (e) { if (e.target.classList.contains('is-err') && e.target.value.trim()) e.target.classList.remove('is-err'); });
+  });
 
   var mqM = window.matchMedia('(max-width: 1100px)');
 
-  // Новости: перетаскивание мышью (на телефоне листается пальцем само)
-  if (newsEl) {
+  // Карусели (новости и др.): перетаскивание мышью (на телефоне листается пальцем само)
+  scrollers.forEach(function (newsEl) {
     var dx0 = 0, sl0 = 0, dragging = false, moved = false;
     newsEl.addEventListener('pointerdown', function (e) {
       if (e.pointerType !== 'mouse' || !mqM.matches) return;
@@ -142,7 +144,48 @@
       }
     });
     newsEl.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  });
+
+  // Фильтры (портфолио, новости): чипы с data-f, карточки с data-cat
+  document.querySelectorAll('[data-filter]').forEach(function (bar) {
+    var scope = document.querySelector(bar.dataset.filter);
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-f]'); if (!b || !scope) return;
+      bar.querySelectorAll('[data-f]').forEach(function (x) { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var f = b.dataset.f;
+      scope.querySelectorAll('[data-cat]').forEach(function (c) {
+        var show = f === 'all' || (' ' + c.dataset.cat + ' ').indexOf(' ' + f + ' ') > -1;
+        c.hidden = !show;
+        if (show) { c.classList.remove('is-pop'); void c.offsetWidth; c.classList.add('is-pop'); }
+      });
+      scope.classList.toggle('is-filtered', f !== 'all');
+      scope.classList.toggle('is-empty', ![].some.call(scope.querySelectorAll('[data-cat]'), function (c) { return !c.hidden; }));
+    });
+  });
+
+  // Продукты: навигация-чипы подсвечивают видимый продукт
+  var pnav = document.querySelector('.pnav');
+  if (pnav) {
+    var links = [].slice.call(pnav.querySelectorAll('a')), cur = null;
+    var tg = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    var setOn = function (id) { if (id === cur) return; cur = id; links.forEach(function (a) { var on = a.getAttribute('href') === '#' + id; a.classList.toggle('is-on', on); if (on && mqM.matches) pnav.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' }); }); };
+    var pick = function () {
+      var lim = innerHeight * 0.4, best = null, row = [];
+      tg.forEach(function (t) { var y = t.getBoundingClientRect().top; if (y > lim) return; if (best === null || y > best + 4) { best = y; row = [t]; } else if (Math.abs(y - best) <= 4) row.push(t); });
+      if (!row.length) row = [tg[0]];
+      var h = location.hash.slice(1), hit = row.filter(function (t) { return t.id === h; })[0];
+      setOn((hit || row[0]).id);
+    };
+    var tk = false;
+    addEventListener('scroll', function () { if (!tk) { tk = true; requestAnimationFrame(function () { tk = false; pick(); }); } }, { passive: true });
+    addEventListener('hashchange', pick); pick();
   }
+
+  // Поле «Прикрепить файл»: показываем имя выбранного файла
+  document.querySelectorAll('.attach input[type=file]').forEach(function (inp) {
+    var lab = inp.closest('.attach').querySelector('.attach__s'), def = lab.textContent;
+    inp.addEventListener('change', function () { lab.textContent = inp.files.length ? [].map.call(inp.files, function (f) { return f.name; }).join(', ') : def; });
+  });
 
   // Карта: контур — SVG (зум через viewBox, всегда чёткий), соты и города — HTML-слой постоянного экранного размера
   var box = document.querySelector('.geo__mapbox'), map = box && box.querySelector('.geo__map');
