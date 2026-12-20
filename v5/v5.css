@@ -700,3 +700,4 @@ body.menu-open { overflow: hidden; }
   .js .geo__mapbox .geo__ct { transition: opacity .5s var(--ease), translate .6s var(--ease); }
   .js .geo__mapbox:not(.is-in) .geo__ct { translate: 0 8px; }
 }
+@media (max-width: 639px) { .steps__grid { overflow: visible; } .stages { overflow: hidden; } }
