@@ -50,10 +50,8 @@ svg { flex: none; }
 
 /* Кнопки */
 .btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 20px; height: 50px; padding: 0 5px 0 24px; border-radius: 25px; font-size: 14px; font-weight: 600; white-space: nowrap; transition: transform .3s var(--ease), box-shadow .3s var(--ease), background-color .3s; }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(20,35,46,.14); }
 .btn__c { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; flex: none; transition: transform .35s var(--ease); }
 .btn__c svg { width: 20px; height: 20px; }
-.btn:hover .btn__c { transform: translateX(3px); }
 .btn--white { background: #fff; color: var(--ink); } .btn--white .btn__c { background: var(--orange); } .btn--white .btn__c svg { fill: #fff; }
 .btn--glass { background: rgba(255,255,255,.14); border: 1.5px solid rgba(255,255,255,.6); color: #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); padding-left: 22px; }
 .btn--glass .btn__c { background: #fff; } .btn--glass .btn__c svg { fill: var(--ink); }
@@ -200,7 +198,6 @@ body.menu-open { overflow: hidden; }
 .proj__go { position: absolute; right: 20px; top: 20px; width: 40px; height: 40px; border-radius: 50%; background: var(--orange); display: grid; place-items: center; transition: transform .4s var(--ease); }
 .proj__go svg { width: 22px; height: 22px; fill: #fff; }
 .proj:hover img { transform: scale(1.05); }
-.proj:hover .proj__go { transform: rotate(45deg); }
 
 /* ---------- 06 Партнёры ---------- */
 .h2--46 { font-size: 28px; }
@@ -346,19 +343,20 @@ body.menu-open { overflow: hidden; }
 
   /* Шапка */
   .hdr { top: 0; padding: calc(24 * var(--k)) calc(24 * var(--k)) 0; margin-bottom: 0; }
-  .hdr__in { height: calc(96 * var(--k)); border-radius: calc(28 * var(--k)); padding: 0 calc(20 * var(--k)) 0 calc(32 * var(--k)); gap: calc(14 * var(--k)); }
-  .hdr__logo { margin-right: auto; } .hdr__logo img { width: calc(220 * var(--k)); }
-  .hdr__nav { display: flex; align-items: center; height: calc(56 * var(--k)); padding: 0 calc(8 * var(--k)); border-radius: calc(28 * var(--k)); background: var(--tile); margin-right: auto; }
-  .hdr__nav a { padding: 0 calc(16 * var(--k)); font-size: max(12px, calc(16 * var(--k))); font-weight: 500; white-space: nowrap; line-height: calc(56 * var(--k)); position: relative; transition: color .2s; }
-  .hdr__nav a::after { content: ""; position: absolute; left: calc(16 * var(--k)); right: calc(16 * var(--k)); bottom: calc(14 * var(--k)); height: 1.5px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
+  .hdr__in { height: calc(96 * var(--k)); border-radius: calc(28 * var(--k)); padding: 0 calc(32 * var(--k)); gap: 0; }
+  .hdr__logo { margin-right: 0; flex: none; } .hdr__logo img { width: calc(220 * var(--k)); }
+  .hdr__nav { display: flex; align-items: center; height: calc(56 * var(--k)); padding: 0 calc(14 * var(--k)); margin-left: calc(38 * var(--k)); }
+  .hdr__nav a { padding: 0 calc(14 * var(--k)); font-size: max(12px, calc(16 * var(--k))); font-weight: 500; white-space: nowrap; line-height: calc(56 * var(--k)); position: relative; transition: color .2s; }
+  .hdr__nav a::after { content: ""; position: absolute; left: calc(14 * var(--k)); right: calc(14 * var(--k)); bottom: calc(14 * var(--k)); height: 1.5px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
   .hdr__nav a:hover { color: var(--orange); } .hdr__nav a:hover::after { transform: scaleX(1); }
-  .hdr .lang { display: inline-flex; }
+  .hdr .lang { display: inline-flex; margin-left: calc(24 * var(--k)); border: 0; padding: 0 calc(6 * var(--k)); gap: calc(2 * var(--k)); height: calc(56 * var(--k)); align-items: center; }
+  .hdr .lang a { font-weight: 600; }
   .lang { padding: calc(4 * var(--k)); border-radius: calc(28 * var(--k)); }
   .lang a { width: calc(48 * var(--k)); height: calc(44 * var(--k)); border-radius: calc(22 * var(--k)); font-size: max(11px, calc(15 * var(--k))); }
-  .hdr__phone { display: block; font-size: max(13px, calc(18 * var(--k))); font-weight: 600; white-space: nowrap; margin-left: calc(10 * var(--k)); }
-  .hdr__tg { display: grid; }
-  .hdr__cta { display: grid; place-items: center; height: calc(56 * var(--k)); padding: 0 calc(28 * var(--k)); border-radius: calc(28 * var(--k)); background: var(--orange); color: #fff; font-size: max(12px, calc(16 * var(--k))); font-weight: 600; white-space: nowrap; margin-left: calc(6 * var(--k)); transition: background-color .25s, transform .3s var(--ease); }
-  .hdr__cta:hover { background: #e85300; transform: translateY(-1px); }
+  .hdr__phone { display: block; font-size: max(13px, calc(18 * var(--k))); font-weight: 600; white-space: nowrap; margin-left: calc(28 * var(--k)); }
+  .hdr .ic--wa { margin-left: calc(28 * var(--k)); } .hdr__tg { margin-left: calc(8 * var(--k)); }
+  .hdr .hdr__tg { display: grid; }
+  .hdr__cta { display: grid; place-items: center; height: calc(56 * var(--k)); min-width: calc(200 * var(--k)); padding: 0 calc(28 * var(--k)); border-radius: calc(28 * var(--k)); background: var(--orange); color: #fff; font-size: max(12px, calc(16 * var(--k))); font-weight: 600; white-space: nowrap; margin-left: auto; }
   .hdr .ic--menu { display: none; }
   .menu { display: none; }
 
@@ -435,7 +433,6 @@ body.menu-open { overflow: hidden; }
   .arr { width: calc(64 * var(--k)); height: calc(64 * var(--k)); border-radius: 50%; display: grid; place-items: center; background: var(--orange); transition: transform .3s var(--ease), background-color .25s; }
   .arr svg { width: calc(26 * var(--k)); height: calc(26 * var(--k)); fill: #fff; }
   .arr--line { background: none; box-shadow: inset 0 0 0 1.5px rgba(20,35,46,.25); } .arr--line svg { fill: var(--ink); }
-  .arr:hover { transform: scale(1.06); }
   .projs { grid-template-columns: calc(900 * var(--k)) minmax(0, 1fr); grid-template-rows: repeat(2, calc(269 * var(--k))); gap: calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
   .proj { height: auto; border-radius: calc(28 * var(--k)); padding: calc(40 * var(--k)); }
   .proj:first-child { grid-row: 1 / 3; }
@@ -555,4 +552,35 @@ body.menu-open { overflow: hidden; }
 }
 @media (min-width: 1101px) {
   #portfolio .sec__head .h2 { max-width: calc(690 * var(--k)); }
+}
+
+/* Анимация кнопок (как у naftagaz): круг заливает кнопку, стрелка «проезжает» насквозь */
+.ax { position: relative; display: block; overflow: hidden; line-height: 0; }
+.ax svg { display: block; transition: transform .5s cubic-bezier(.65,0,.35,1); }
+.ax svg + svg { position: absolute; left: 0; top: 0; transform: translateX(-130%); }
+.ax--l svg + svg { transform: translateX(130%); }
+.ax--d svg + svg { transform: translate(-130%, 130%); }
+.btn:hover .ax svg:first-child, .arr:hover .ax svg:first-child, .proj:hover .ax svg:first-child { transform: translateX(130%); }
+.btn:hover .ax--l svg:first-child, .arr:hover .ax--l svg:first-child { transform: translateX(-130%); }
+.proj:hover .ax--d svg:first-child { transform: translate(130%, -130%); }
+.btn:hover .ax svg + svg, .arr:hover .ax svg + svg, .proj:hover .ax svg + svg { transform: none; }
+
+.btn { position: relative; overflow: hidden; isolation: isolate; transition: color .2s, border-color .3s; }
+.btn:hover { transition: color .25s .18s, border-color .3s .18s; }
+.btn__c { position: relative; }
+.btn__c::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: inherit; z-index: -1; transition: transform .6s cubic-bezier(.65,0,.35,1); }
+.btn:hover .btn__c::before, .btn:focus-visible .btn__c::before { transform: scale(18); }
+.btn--white:hover, .btn--line:hover { color: #fff; }
+.btn--line:hover { border-color: var(--orange); }
+.btn--glass:hover, .btn--orange:hover { color: var(--ink); }
+
+.arr, .proj__go, .hdr__cta { position: relative; overflow: hidden; isolation: isolate; }
+.arr::before, .proj__go::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--ink); z-index: -1; transform: scale(0); transition: transform .5s cubic-bezier(.65,0,.35,1); }
+.arr:hover::before, .proj:hover .proj__go::before { transform: scale(1); }
+.arr svg, .proj__go svg { transition: transform .5s cubic-bezier(.65,0,.35,1), fill .3s; }
+.arr--line:hover svg { fill: #fff; }
+.hdr__cta::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--ink); z-index: -1; transform: translateY(101%); transition: transform .5s cubic-bezier(.65,0,.35,1); }
+.hdr__cta:hover::before { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .ax svg, .btn__c::before, .arr::before, .proj__go::before, .hdr__cta::before { transition: none; }
 }

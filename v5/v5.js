@@ -1,4 +1,14 @@
 (function () {
+  // Стрелки в кнопках: две копии, чтобы при наведении стрелка «проезжала» насквозь
+  document.querySelectorAll('.btn__c > svg, .arr > svg, .proj__go > svg').forEach(function (svg) {
+    var box = document.createElement('span');
+    var href = (svg.querySelector('use') || {}).getAttribute ? svg.querySelector('use').getAttribute('href') : '';
+    box.className = 'ax' + (href === '#i-al' ? ' ax--l' : href === '#i-atr' ? ' ax--d' : '');
+    box.setAttribute('aria-hidden', 'true');
+    svg.parentNode.insertBefore(box, svg);
+    box.appendChild(svg);
+    box.appendChild(svg.cloneNode(true));
+  });
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Фоновое видео первого экрана
