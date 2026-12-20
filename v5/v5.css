@@ -704,3 +704,11 @@ body.menu-open { overflow: hidden; }
 
 /* Активный пункт меню (внутренние страницы) */
 .hdr__nav a.is-on, .menu__nav a.is-on { color: var(--orange); }
+/* подложка за закреплённой шапкой: контент уходит под цвет страницы, а не торчит над шапкой */
+.hdr::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: var(--bg); z-index: -1; pointer-events: none; transition: bottom .2s; }
+.hdr.is-scrolled::before { bottom: -12px; }
+html { scroll-padding-top: 96px; }
+@media (min-width: 1101px) {
+  .hdr.is-scrolled::before { bottom: calc(-16 * var(--k)); }
+  html { scroll-padding-top: calc(150 * var(--k)); }
+}

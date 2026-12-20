@@ -8,7 +8,7 @@ from v5_parts import *
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "v5")
 HOME = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-VER = "20261220-21"
+VER = "20261220-22"
 
 def cut(start, end_marker, incl_end=True):
     i = HOME.index(start); j = HOME.index(end_marker, i)

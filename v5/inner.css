@@ -156,7 +156,7 @@ a.photo:hover img { transform: scale(1.04); }
 /* ---------- Продукты ---------- */
 .pnav-wrap { overflow: hidden; }
 .pcards { display: grid; gap: 12px; }
-.pcard { padding: 8px; scroll-margin-top: 170px; }
+.pcard { padding: 8px; scroll-margin-top: 80px; }
 .pcard__img { position: relative; height: 220px; border-radius: 20px; overflow: hidden; isolation: isolate; }
 .pcard__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1s var(--ease); }
 .pcard__img::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(var(--c),0) 40%, rgba(var(--c),.85) 100%); }
@@ -447,7 +447,7 @@ a.photo:hover img { transform: scale(1.04); }
 
   /* Продукты */
   .pcards { grid-template-columns: 1fr 1fr; gap: calc(24 * var(--k)); }
-  .pcard { display: grid; grid-template-columns: calc(400 * var(--k)) 1fr; height: calc(460 * var(--k)); padding: calc(12 * var(--k)); border-radius: calc(40 * var(--k)); scroll-margin-top: calc(300 * var(--k)); }
+  .pcard { display: grid; grid-template-columns: calc(400 * var(--k)) 1fr; height: calc(460 * var(--k)); padding: calc(12 * var(--k)); border-radius: calc(40 * var(--k)); scroll-margin-top: calc(150 * var(--k)); }
   .pcard__img { height: auto; border-radius: calc(30 * var(--k)); }
   .pcard__img .numhex { left: calc(36 * var(--k)); top: calc(36 * var(--k)); }
   .pcard__body { padding: calc(36 * var(--k)) calc(36 * var(--k)) calc(36 * var(--k)) calc(44 * var(--k)); }
