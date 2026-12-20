@@ -151,64 +151,99 @@
     newsEl.addEventListener('dragstart', function (e) { e.preventDefault(); });
   }
 
-  // Карта на мобилке: зум щипком, колёсиком и кнопками, перетаскивание
+  // Карта: векторный зум через viewBox (щипок, ctrl+колесо, кнопки), перетаскивание, карточка объекта по тапу
   var box = document.querySelector('.geo__mapbox'), map = box && box.querySelector('.geo__map');
   if (box && map) {
-    var S = 1, X = 0, Y = 0, MAX = 4, pts = {}, start = null;
+    var VB = map.viewBox.baseVal, W0 = VB.width, H0 = VB.height, S = 1, X = 0, Y = 0, MAX = 5, pts = {}, start = null, moved = 0;
     var btnIn = box.querySelector('[data-z="1"]'), btnOut = box.querySelector('[data-z="-1"]');
-    var clamp = function () {
-      var w = map.clientWidth, h = map.clientHeight;
-      X = Math.min(0, Math.max(w - w * S, X)); Y = Math.min(0, Math.max(h - h * S, Y));
-    };
-    var apply = function (anim) {
-      clamp();
-      box.classList.toggle('is-anim', !!anim);
-      map.style.transform = S === 1 ? '' : 'translate(' + X + 'px,' + Y + 'px) scale(' + S + ')';
+    var DIRS = { '#fd5c01': 'Очистные сооружения и вода', '#21577b': 'Строительство и проектирование', '#326b50': 'Энергетика и дороги' };
+    var REG = { 'Бишкек': 'Чуйская область', 'Талас': 'Таласская область', 'Каракол': 'Иссык-Кульская область', 'Нарын': 'Нарынская область', 'Джалал-Абад': 'Джалал-Абадская область', 'Ош': 'Ошская область', 'Баткен': 'Баткенская область' };
+    var cities = [].map.call(map.querySelectorAll('.geo__city'), function (g) { var b = g.querySelector('polygon').getBBox(); return { n: g.querySelector('text').textContent, x: b.x + b.width / 2, y: b.y + b.height / 2 }; });
+    var tip = document.createElement('div'); tip.className = 'geo__tip'; tip.hidden = true; tip.setAttribute('role', 'status'); box.appendChild(tip);
+    var cur = null;
+    var apply = function () {
+      var w = W0 / S, h = H0 / S;
+      X = Math.min(W0 - w, Math.max(0, X)); Y = Math.min(H0 - h, Math.max(0, Y));
+      map.setAttribute('viewBox', X + ' ' + Y + ' ' + w + ' ' + h);
       box.classList.toggle('is-zoomed', S > 1.01);
       if (btnIn) btnIn.disabled = S >= MAX - 0.01; if (btnOut) btnOut.disabled = S <= 1.01;
+      placeTip();
     };
-    var zoomAt = function (ns, cx, cy, anim) {
+    var toSvg = function (px, py) { var r = map.getBoundingClientRect(); return [X + (px - r.left) / r.width * W0 / S, Y + (py - r.top) / r.height * H0 / S]; };
+    var zoomAt = function (ns, px, py) {
       ns = Math.max(1, Math.min(MAX, ns));
-      X = cx - (cx - X) * ns / S; Y = cy - (cy - Y) * ns / S; S = ns; apply(anim);
+      var p = toSvg(px, py), r = map.getBoundingClientRect();
+      S = ns; X = p[0] - (px - r.left) / r.width * W0 / S; Y = p[1] - (py - r.top) / r.height * H0 / S; apply();
     };
-    var local = function (e) { var r = box.getBoundingClientRect(), cs = getComputedStyle(box); return [e.clientX - r.left - parseFloat(cs.paddingLeft), e.clientY - r.top - parseFloat(cs.paddingTop)]; };
+    var anim = function (target) {
+      var r = map.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, s0 = S, t0 = performance.now();
+      (function step(t) { var k = Math.min(1, (t - t0) / 280), e = 1 - Math.pow(1 - k, 3); zoomAt(s0 + (target - s0) * e, cx, cy); if (k < 1) requestAnimationFrame(step); })(t0);
+    };
     box.querySelectorAll('.geo__zoom button').forEach(function (b) {
-      b.addEventListener('click', function () { zoomAt(S * (b.dataset.z === '1' ? 1.6 : 1 / 1.6), map.clientWidth / 2, map.clientHeight / 2, true); });
+      b.addEventListener('click', function () { anim(Math.max(1, Math.min(MAX, S * (b.dataset.z === '1' ? 1.7 : 1 / 1.7)))); });
       b.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
     });
+    function placeTip() {
+      if (!cur || tip.hidden) return;
+      var bb = cur.getBBox(), cx = bb.x + bb.width / 2, cy = bb.y;
+      var r = map.getBoundingClientRect(), br = box.getBoundingClientRect();
+      var px = r.left - br.left + (cx - X) / (W0 / S) * r.width, py = r.top - br.top + (cy - Y) / (H0 / S) * r.height;
+      var half = tip.offsetWidth / 2, lim = box.clientWidth;
+      tip.style.left = Math.max(half, Math.min(lim - half, px)) + 'px'; tip.style.top = py + 'px';
+      tip.style.setProperty('--ax', '0px');
+      var vis = px >= 0 && px <= lim && py >= 0 && py <= box.clientHeight;
+      tip.style.visibility = vis ? '' : 'hidden';
+    }
+    var show = function (p) {
+      if (cur) cur.classList.remove('is-on');
+      cur = p; p.classList.add('is-on');
+      var bb = p.getBBox(), cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2, best = cities[0], bd = 1e9;
+      cities.forEach(function (c) { var d = Math.hypot(c.x - cx, c.y - cy); if (d < bd) { bd = d; best = c; } });
+      var col = (p.getAttribute('fill') || '').toLowerCase();
+      tip.innerHTML = '';
+      var b = document.createElement('b'); b.textContent = REG[best.n] || best.n;
+      var sp = document.createElement('span'), i = document.createElement('i'); i.style.background = col;
+      sp.appendChild(i); sp.appendChild(document.createTextNode(DIRS[col] || 'Объект SBG'));
+      tip.appendChild(b); tip.appendChild(sp); tip.hidden = false; placeTip();
+    };
+    var hide = function () { tip.hidden = true; if (cur) cur.classList.remove('is-on'); cur = null; };
+    map.querySelectorAll('.geo__pts polygon').forEach(function (p) { p.setAttribute('tabindex', '0'); p.setAttribute('role', 'button'); p.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(p); } }); });
     box.addEventListener('pointerdown', function (e) {
-      if (!mqM.matches) return;
-      pts[e.pointerId] = local(e);
+      pts[e.pointerId] = [e.clientX, e.clientY]; moved = 0;
       var ids = Object.keys(pts);
-      if (ids.length === 2) {
-        var a = pts[ids[0]], c = pts[ids[1]];
-        start = { d: Math.hypot(a[0] - c[0], a[1] - c[1]), s: S };
-      } else start = { p: pts[e.pointerId], x: X, y: Y };
-      if (S > 1.01 || ids.length === 2) box.setPointerCapture(e.pointerId);
+      if (ids.length === 2) { var a = pts[ids[0]], c = pts[ids[1]]; start = { d: Math.hypot(a[0] - c[0], a[1] - c[1]), s: S }; }
+      else start = { p: [e.clientX, e.clientY], x: X, y: Y };
+      if (S > 1.01 || ids.length === 2) { try { box.setPointerCapture(e.pointerId); } catch (er) {} }
     });
     box.addEventListener('pointermove', function (e) {
       if (!(e.pointerId in pts) || !start) return;
-      pts[e.pointerId] = local(e);
+      pts[e.pointerId] = [e.clientX, e.clientY];
       var ids = Object.keys(pts);
       if (ids.length === 2 && start.d) {
-        var a = pts[ids[0]], c = pts[ids[1]], d = Math.hypot(a[0] - c[0], a[1] - c[1]);
-        zoomAt(start.s * d / start.d, (a[0] + c[0]) / 2, (a[1] + c[1]) / 2, false);
-      } else if (ids.length === 1 && start.p && S > 1.01) {
-        X = start.x + pts[e.pointerId][0] - start.p[0]; Y = start.y + pts[e.pointerId][1] - start.p[1]; apply(false);
+        var a = pts[ids[0]], c = pts[ids[1]], d = Math.hypot(a[0] - c[0], a[1] - c[1]); moved = 99;
+        zoomAt(start.s * d / start.d, (a[0] + c[0]) / 2, (a[1] + c[1]) / 2);
+      } else if (ids.length === 1 && start.p) {
+        var dx = e.clientX - start.p[0], dy = e.clientY - start.p[1]; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy));
+        if (S > 1.01) { var r = map.getBoundingClientRect(); X = start.x - dx / r.width * W0 / S; Y = start.y - dy / r.height * H0 / S; apply(); }
       }
     });
     var end = function (e) {
+      var wasTap = moved < 6 && Object.keys(pts).length === 1;
       delete pts[e.pointerId];
       var ids = Object.keys(pts);
       start = ids.length === 1 ? { p: pts[ids[0]], x: X, y: Y } : null;
+      if (e.type === 'pointerup' && wasTap) {
+        var t = e.target.closest ? e.target.closest('.geo__pts polygon') : null;
+        if (t) show(t); else if (!tip.contains(e.target)) hide();
+      }
     };
     box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+    document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) hide(); });
     box.addEventListener('wheel', function (e) {
-      if (!mqM.matches || (!e.ctrlKey && S <= 1.01 && e.deltaY > 0)) return;
-      if (!e.ctrlKey && S <= 1.01) return;
-      e.preventDefault(); var p = local(e); zoomAt(S * Math.exp(-e.deltaY * 0.01), p[0], p[1], false);
+      if (!e.ctrlKey) return;
+      e.preventDefault(); zoomAt(S * Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
     }, { passive: false });
-    mqM.addEventListener && mqM.addEventListener('change', function () { S = 1; X = Y = 0; apply(false); });
-    apply(false);
+    window.addEventListener('resize', placeTip);
+    apply();
   }
 })();

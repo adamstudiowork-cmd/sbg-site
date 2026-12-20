@@ -595,17 +595,31 @@ body.menu-open { overflow: hidden; }
 .btn--orange .btn__c { transition: background-color .3s .1s; }
 .btn--orange:hover .btn__c { background: var(--orange); }
 
-/* Мобильная карта с зумом */
-.geo__zoom { display: none; }
+/* Карта: векторный зум (viewBox), кликабельные соты */
+.geo__mapbox { position: relative; touch-action: pan-y; }
+.geo__mapbox.is-zoomed { touch-action: none; cursor: grab; }
+.geo__mapbox.is-zoomed .geo__map { overflow: hidden; }
+.geo__zoom { display: flex; gap: 8px; position: absolute; right: 0; bottom: 0; z-index: 2; }
+.geo__zoom button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; box-shadow: 0 4px 14px rgba(20,35,46,.16); display: grid; place-items: center; cursor: pointer; padding: 0; transition: transform .25s var(--ease); }
+.geo__zoom button:hover:not(:disabled) { transform: scale(1.08); }
+.geo__zoom button:disabled { opacity: .4; cursor: default; }
+.geo__zoom svg { width: 22px; height: 22px; fill: var(--ink); }
+.geo__pts polygon { cursor: pointer; }
+.geo__pts polygon.is-on { stroke: #14232e; stroke-width: 2; paint-order: stroke; }
+.geo__tip { position: absolute; z-index: 3; width: 220px; padding: 14px 16px; border-radius: 16px; background: #14232e; color: #fff; box-shadow: 0 12px 30px rgba(20,35,46,.25); transform: translate(-50%, calc(-100% - 14px)); pointer-events: auto; }
+.geo__tip[hidden] { display: none; }
+.geo__tip::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 12px; height: 12px; background: #14232e; transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
+.geo__tip b { display: block; font-size: 15px; font-weight: 600; line-height: 1.25; }
+.geo__tip span { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; line-height: 1.3; color: rgba(255,255,255,.8); }
+.geo__tip i { width: 10.4px; height: 12px; flex: none; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+@media (min-width: 1101px) {
+  .geo__zoom button { width: calc(48 * var(--k)); height: calc(48 * var(--k)); }
+  .geo__zoom svg { width: calc(24 * var(--k)); height: calc(24 * var(--k)); }
+  .geo__tip { width: calc(260 * var(--k)); padding: calc(16 * var(--k)) calc(20 * var(--k)); border-radius: calc(18 * var(--k)); }
+  .geo__tip b { font-size: max(14px, calc(17 * var(--k))); }
+  .geo__tip span { font-size: max(12px, calc(15 * var(--k))); }
+}
 @media (max-width: 1100px) {
-  .geo__mapbox { position: relative; overflow: hidden; border-radius: 16px; touch-action: pan-y; cursor: grab; }
-  .geo__mapbox.is-zoomed { touch-action: none; }
-  .geo__map { transform-origin: 0 0; will-change: transform; }
-  .geo__mapbox.is-anim .geo__map { transition: transform .3s var(--ease); }
-  .geo__zoom { display: flex; gap: 8px; position: absolute; right: 0; bottom: 0; z-index: 2; }
-  .geo__zoom button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; box-shadow: 0 4px 14px rgba(20,35,46,.16); display: grid; place-items: center; cursor: pointer; padding: 0; }
-  .geo__zoom button:disabled { opacity: .4; cursor: default; }
-  .geo__zoom svg { width: 22px; height: 22px; fill: var(--ink); }
   .news { cursor: grab; }
   .news.is-drag { cursor: grabbing; scroll-snap-type: none; }
   .news.is-drag a { pointer-events: none; }
@@ -642,3 +656,6 @@ body.menu-open { overflow: hidden; }
   .footer__col { font-size: 14px; gap: 11px; }
   .footer__brand p { font-size: 14px; line-height: 1.45; }
 }
+.geo__pts polygon:focus { outline: none; }
+.geo__pts polygon:focus-visible { stroke: #14232e; stroke-width: 2; }
+@media (max-width: 1100px) { .geo__tip { width: 250px; } }
