@@ -615,7 +615,7 @@ body.menu-open { overflow: hidden; }
 @media (min-width: 1101px) {
   .geo__zoom button { width: calc(48 * var(--k)); height: calc(48 * var(--k)); }
   .geo__zoom svg { width: calc(24 * var(--k)); height: calc(24 * var(--k)); }
-  .geo__tip { width: calc(260 * var(--k)); padding: calc(16 * var(--k)) calc(20 * var(--k)); border-radius: calc(18 * var(--k)); }
+  .geo__tip { width: max(250px, calc(300 * var(--k))); padding: calc(16 * var(--k)) calc(20 * var(--k)); border-radius: calc(18 * var(--k)); }
   .geo__tip b { font-size: max(14px, calc(17 * var(--k))); }
   .geo__tip span { font-size: max(12px, calc(15 * var(--k))); }
 }
@@ -665,3 +665,27 @@ body.menu-open { overflow: hidden; }
 .geo__city { scale: calc(var(--cm) * var(--zs)); }
 .geo__land { vector-effect: non-scaling-stroke; }
 .geo__pts polygon.is-on, .geo__pts polygon:focus-visible { vector-effect: non-scaling-stroke; }
+
+/* HTML-слой карты: соты и города постоянного размера, зона нажатия 40 px */
+.geo__layer { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.geo__pt, .geo__ct { position: absolute; left: 0; top: 0; pointer-events: auto; will-change: transform; }
+.geo__pt { width: 40px; height: 40px; margin: -20px 0 0 -20px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; -webkit-tap-highlight-color: transparent; }
+.geo__pt::before { content: ""; width: 13.9px; height: 16px; background: var(--c); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); transition: scale .2s var(--ease); }
+.geo__pt:hover::before, .geo__pt.is-on::before, .geo__pt:focus-visible::before { scale: 1.35; }
+.geo__pt:focus { outline: none; }
+.geo__pt.is-on { z-index: 2; }
+.geo__ct { pointer-events: none; width: 0; height: 0; }
+.geo__ct i { position: absolute; left: -8px; top: -9.2px; width: 16px; height: 18.4px; background: #14232e; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.geo__ct i::after { content: ""; position: absolute; left: 4.5px; top: 5.2px; width: 7px; height: 8px; background: #fff; clip-path: inherit; }
+.geo__ct em { position: absolute; left: 12px; bottom: 4px; font-style: normal; white-space: nowrap; font-size: 12px; font-weight: 600; line-height: 22px; padding: 0 9px; border-radius: 11px; background: #14232e; color: #fff; }
+.geo__ct.is-b em { bottom: auto; top: 4px; }
+.geo__ct.is-l em { left: auto; right: 12px; }
+.geo__pt.is-out, .geo__ct.is-out { visibility: hidden; }
+.js .geo__mapbox .geo__pt::before, .js .geo__mapbox .geo__ct { transition: opacity .5s var(--ease); }
+.js .geo__mapbox:not(.is-in) .geo__pt::before, .js .geo__mapbox:not(.is-in) .geo__ct { opacity: 0; }
+.js .geo__mapbox.is-in .geo__pt::before { transition-delay: calc(.5s + var(--i) * .05s); }
+.js .geo__mapbox.is-in .geo__ct { transition-delay: calc(.9s + var(--i) * .09s); }
+@media (min-width: 1101px) {
+  .geo__ct em { font-size: max(12px, calc(14 * var(--k))); line-height: calc(28 * var(--k)); padding: 0 calc(12 * var(--k)); border-radius: calc(14 * var(--k)); }
+  .geo__pt::before { width: max(13.9px, calc(17.3 * var(--k))); height: max(16px, calc(20 * var(--k))); }
+}
