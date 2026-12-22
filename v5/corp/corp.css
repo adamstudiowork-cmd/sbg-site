@@ -1,0 +1,137 @@
+/* Превью корпоративных страниц v5 (Figma 1669:2646). Подключается поверх v5.css + inner.css */
+.is-tbd { color: var(--soft) !important; }
+
+/* Компания в цифрах */
+.cstats { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+.cstats li { display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 1px solid rgba(20,35,46,.12); }
+.cstats b { font-size: 40px; font-weight: 300; letter-spacing: -0.04em; line-height: 1; }
+.cstats li:first-child b { color: var(--orange); }
+.cstats span { font-size: 13px; line-height: 18px; color: rgba(20,35,46,.7); }
+
+/* История */
+.chist { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 20px; }
+.chist li { display: grid; grid-template-columns: 17.32px 1fr; column-gap: 14px; row-gap: 4px; }
+.chist em { grid-column: 2; font-style: normal; font-size: 24px; font-weight: 500; letter-spacing: -0.03em; }
+.chist i { grid-column: 1; grid-row: 1; align-self: center; width: 17.32px; height: 20px; }
+.chist i svg { width: 100%; height: 100%; fill: var(--ink); display: block; }
+.chist li:last-child em { color: var(--orange); } .chist li:last-child i svg { fill: var(--orange); }
+.chist b { grid-column: 2; font-size: 16px; font-weight: 600; line-height: 1.25; }
+.chist span { grid-column: 2; font-size: 14px; line-height: 20px; color: rgba(20,35,46,.7); }
+
+/* Руководство */
+.clead { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 8px; }
+.clead li { display: flex; flex-direction: column; }
+.clead__ph { aspect-ratio: 416 / 480; border-radius: 20px; background: var(--tile); display: grid; place-items: center; }
+.clead__ph svg { width: 30%; height: 30%; fill: rgba(20,35,46,.18); }
+.clead b { font-size: 15px; font-weight: 600; line-height: 1.2; margin-top: 12px; }
+.clead li > span:last-child { font-size: 13px; color: rgba(20,35,46,.7); margin-top: 6px; }
+.clead .is-tbd b, .clead .is-tbd > span:last-child { color: var(--soft); }
+
+/* Реквизиты + PDF */
+.creq__list { margin: 24px 0 0; }
+.creq__list div { padding: 14px 0; border-top: 1px solid rgba(20,35,46,.12); display: grid; gap: 4px; }
+.creq__list dt { font-size: 13px; color: rgba(20,35,46,.6); }
+.creq__list dd { margin: 0; font-size: 15px; font-weight: 500; line-height: 1.4; }
+.cpdf { padding: 20px; color: #fff; background: linear-gradient(135deg, #fd5c01 10%, #ff9a4d 100%); display: flex; flex-direction: column; align-items: flex-start; }
+.cpdf__grid { stroke: rgba(255,255,255,.16); -webkit-mask-image: linear-gradient(90deg, transparent 30%, #000 90%); mask-image: linear-gradient(90deg, transparent 30%, #000 90%); }
+.cpdf .kicker, .cpdf .h2, .cpdf__s, .cpdf .btn { position: relative; }
+.cpdf__s { font-size: 14px; line-height: 20px; color: rgba(255,255,255,.88); margin: 12px 0 24px; }
+
+/* Лицензии и сертификаты */
+.cdocs { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 8px; }
+.cdoc { display: flex; flex-direction: column; }
+.cdoc__pv { position: relative; aspect-ratio: 416 / 300; border-radius: 20px; background: var(--tile); display: grid; place-items: center; }
+.cdoc__chip { position: absolute; left: 10px; top: 10px; height: 22px; padding: 0 9px; border-radius: 11px; background: #fff; color: var(--orange); font-size: 11px; font-weight: 600; display: grid; place-items: center; }
+.cdoc__sheet { width: 41%; aspect-ratio: 170 / 220; background: #fff; border-radius: 6px; box-shadow: 0 8px 24px rgba(20,35,46,.08); display: grid; place-items: center; }
+.cdoc__sheet svg { width: 42%; height: 42%; }
+.cdoc > b { font-size: 15px; font-weight: 600; line-height: 1.25; margin-top: 12px; }
+.cdoc__m { font-size: 13px; color: rgba(20,35,46,.6); margin-top: 6px; }
+.cdoc__dl { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--orange); font-size: 14px; font-weight: 600; text-decoration: none; }
+.cdoc__dl svg { width: 20px; height: 20px; fill: currentColor; }
+.cdoc__dl:hover { color: var(--ink); }
+
+/* Международное сотрудничество */
+.cintl { width: 100%; margin-top: 24px; border-collapse: collapse; }
+.cintl thead { display: none; }
+.cintl tr { display: grid; gap: 4px; padding: 14px 0; border-top: 1px solid rgba(20,35,46,.12); }
+.cintl td { font-size: 14px; line-height: 1.4; }
+.cintl td:first-child { font-size: 16px; font-weight: 600; }
+.cintl td:nth-child(n+3)::before { content: attr(data-h) ": "; color: rgba(20,35,46,.6); }
+
+/* Паспорт объекта */
+.cfacts { margin: 24px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cfacts div { padding-top: 14px; border-top: 1px solid rgba(20,35,46,.12); }
+.cfacts dt { font-size: 12px; font-weight: 500; letter-spacing: .02em; color: rgba(20,35,46,.6); }
+.cfacts dd { margin: 8px 0 0; font-size: 16px; font-weight: 600; line-height: 1.25; }
+
+/* ============ Планшет ============ */
+@media (min-width: 640px) and (max-width: 1100px) {
+  .cstats { grid-template-columns: repeat(3, 1fr); }
+  .chist { grid-template-columns: 1fr 1fr; gap: 28px 32px; }
+  .clead, .cdocs, .cfacts { grid-template-columns: repeat(4, 1fr); }
+  .duo2--req { grid-template-columns: 1fr; }
+  .cpdf { padding: 40px; }
+  .cintl thead { display: table-header-group; }
+  .cintl tr { display: table-row; }
+  .cintl th { text-align: left; font-size: 13px; font-weight: 500; color: rgba(20,35,46,.6); padding: 0 12px 12px 0; }
+  .cintl td { padding: 14px 12px 14px 0; border-top: 1px solid rgba(20,35,46,.12); }
+  .cintl td::before { display: none; }
+}
+
+/* ============ ПК (масштаб от 1920) ============ */
+@media (min-width: 1101px) {
+  .cstats { grid-template-columns: repeat(6, 1fr); gap: calc(24 * var(--k)); margin-top: calc(80 * var(--k)); }
+  .cstats li { border-top: 0; border-left: 1px solid rgba(20,35,46,.12); padding: 0 0 0 calc(24 * var(--k)); gap: calc(18 * var(--k)); min-height: calc(200 * var(--k)); }
+  .cstats li:first-child { border-left: 0; padding-left: 0; }
+  .cstats b { font-size: calc(72 * var(--k)); }
+  .cstats span { font-size: max(12px, calc(17 * var(--k))); line-height: 1.45; max-width: calc(250 * var(--k)); }
+
+  .chist { position: relative; grid-template-columns: repeat(7, 1fr); gap: calc(24 * var(--k)); margin-top: calc(90 * var(--k)); }
+  .chist::before { content: ""; position: absolute; left: 0; right: 0; top: calc(80 * var(--k)); height: 2px; background: rgba(20,35,46,.12); }
+  .chist li { display: flex; flex-direction: column; position: relative; }
+  .chist em { font-size: calc(34 * var(--k)); line-height: 1.2; }
+  .chist i { width: calc(17.32 * var(--k)); height: calc(20 * var(--k)); margin-top: calc(20 * var(--k)); position: relative; }
+  .chist b { font-size: max(13px, calc(21 * var(--k))); margin-top: calc(42 * var(--k)); min-height: calc(52 * var(--k)); }
+  .chist span { font-size: max(12px, calc(17 * var(--k))); line-height: 1.45; margin-top: calc(8 * var(--k)); }
+
+  .clead { grid-template-columns: repeat(4, 1fr); gap: calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
+  .clead__ph { border-radius: calc(28 * var(--k)); }
+  .clead__ph svg { width: calc(96 * var(--k)); height: calc(96 * var(--k)); }
+  .clead b { font-size: calc(26 * var(--k)); margin-top: calc(24 * var(--k)); }
+  .clead li > span:last-child { font-size: max(12px, calc(17 * var(--k))); margin-top: calc(8 * var(--k)); }
+
+  .duo2--req { grid-template-columns: minmax(0, 1fr) calc(748 * var(--k)); }
+  .creq { padding: calc(72 * var(--k)) calc(64 * var(--k)); }
+  .creq__list { margin-top: calc(56 * var(--k)); }
+  .creq__list div { grid-template-columns: calc(336 * var(--k)) 1fr; padding: calc(24 * var(--k)) 0; gap: calc(24 * var(--k)); }
+  .creq__list dt, .creq__list dd { font-size: max(13px, calc(17 * var(--k))); }
+  .cpdf { padding: calc(72 * var(--k)) calc(64 * var(--k)); }
+  .cpdf .h2 { font-size: calc(44 * var(--k)); max-width: calc(600 * var(--k)); }
+  .cpdf__s { font-size: max(14px, calc(19 * var(--k))); line-height: 1.5; max-width: calc(560 * var(--k)); margin: calc(40 * var(--k)) 0 0; }
+  .cpdf .btn { margin-top: auto; }
+
+  .cdocs { grid-template-columns: repeat(4, 1fr); gap: calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
+  .cdoc__pv { border-radius: calc(28 * var(--k)); }
+  .cdoc__chip { left: calc(16 * var(--k)); top: calc(16 * var(--k)); height: calc(26 * var(--k)); padding: 0 calc(13 * var(--k)); border-radius: calc(13 * var(--k)); font-size: calc(13 * var(--k)); }
+  .cdoc__sheet { border-radius: calc(8 * var(--k)); }
+  .cdoc__sheet svg { width: calc(72 * var(--k)); height: calc(72 * var(--k)); }
+  .cdoc > b { font-size: calc(21 * var(--k)); margin-top: calc(28 * var(--k)); min-height: calc(52 * var(--k)); }
+  .cdoc__m { font-size: max(12px, calc(17 * var(--k))); margin-top: calc(6 * var(--k)); }
+  .cdoc__dl { font-size: max(12px, calc(17 * var(--k))); gap: calc(8 * var(--k)); margin-top: calc(24 * var(--k)); }
+  .cdoc__dl svg { width: calc(24 * var(--k)); height: calc(24 * var(--k)); }
+
+  .cintl { margin-top: calc(56 * var(--k)); table-layout: fixed; }
+  .cintl thead { display: table-header-group; }
+  .cintl tr { display: table-row; }
+  .cintl th { text-align: left; font-size: max(12px, calc(15 * var(--k))); font-weight: 500; letter-spacing: .02em; color: rgba(20,35,46,.6); padding: 0 calc(24 * var(--k)) calc(24 * var(--k)) 0; }
+  .cintl th:nth-child(1) { width: calc(480 * var(--k)); } .cintl th:nth-child(2) { width: calc(680 * var(--k)); } .cintl th:nth-child(3) { width: calc(240 * var(--k)); }
+  .cintl td { padding: calc(30 * var(--k)) calc(24 * var(--k)) calc(30 * var(--k)) 0; border-top: 1px solid rgba(20,35,46,.12); font-size: max(13px, calc(19 * var(--k))); }
+  .cintl td:first-child { font-size: max(14px, calc(21 * var(--k))); }
+  .cintl tr:last-child td { border-bottom: 1px solid rgba(20,35,46,.12); }
+  .cintl td::before { display: none; }
+
+  .cfacts { grid-template-columns: repeat(4, 1fr); gap: calc(40 * var(--k)) calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
+  .cfacts div { padding-top: calc(28 * var(--k)); }
+  .cfacts dt { font-size: max(12px, calc(15 * var(--k))); }
+  .cfacts dd { font-size: calc(26 * var(--k)); margin-top: calc(14 * var(--k)); }
+}
