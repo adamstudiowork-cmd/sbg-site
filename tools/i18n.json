@@ -1,0 +1,3117 @@
+{
+ "SBG — Shirin Business Group — генподрядчик полного цикла": {
+  "en": "SBG — Shirin Business Group — full-cycle general contractor",
+  "de": "SBG — Shirin Business Group — Generalunternehmer für alle Bauphasen",
+  "ky": "SBG — Shirin Business Group — толук циклдеги башкы подрядчик"
+ },
+ "Главная SBG: белая закреплённая шапка, видео на первом экране, продукты, оранжевая панель цифр, карта Кыргызстана из сот, этапы на синем, портфолио, партнёры HUBER/GRAF/Xylem, новости, заявка, подвал. Анимации появления блоков, мобильная версия с меню.": {
+  "en": "SBG home page",
+  "de": "SBG Startseite",
+  "ky": "SBG башкы бети"
+ },
+ "Shirin Business Group — строим и оснащаем инфраструктуру Кыргызстана: КОС, гражданское и промышленное строительство, гидротехника, энергетика, дороги, проектирование, стройматериалы.": {
+  "en": "Shirin Business Group builds and equips Kyrgyzstan's infrastructure: wastewater treatment, civil and industrial construction, hydraulic engineering, energy, roads, design and building materials.",
+  "de": "Shirin Business Group baut und rüstet die Infrastruktur Kirgisistans aus: Kläranlagen, Hoch- und Industriebau, Wasserbau, Energie, Straßen, Planung und Baustoffe.",
+  "ky": "Shirin Business Group Кыргызстандын инфраструктурасын куруп, жабдыйт: тазалоочу курулмалар, жарандык жана өнөр жай курулушу, гидротехника, энергетика, жолдор, долбоорлоо, курулуш материалдары."
+ },
+ "SBG — на главную": {
+  "en": "SBG home",
+  "de": "SBG Startseite",
+  "ky": "SBG — башкы бетке"
+ },
+ "Основное меню": {
+  "en": "Main menu",
+  "de": "Hauptmenü",
+  "ky": "Негизги меню"
+ },
+ "О компании": {
+  "en": "About",
+  "de": "Über uns",
+  "ky": "Компания"
+ },
+ "Продукты": {
+  "en": "Products",
+  "de": "Leistungen",
+  "ky": "Продукттар"
+ },
+ "Портфолио": {
+  "en": "Portfolio",
+  "de": "Referenzen",
+  "ky": "Портфолио"
+ },
+ "Партнёры": {
+  "en": "Partners",
+  "de": "Partner",
+  "ky": "Өнөктөштөр"
+ },
+ "Новости": {
+  "en": "News",
+  "de": "Aktuelles",
+  "ky": "Жаңылыктар"
+ },
+ "Контакты": {
+  "en": "Contacts",
+  "de": "Kontakt",
+  "ky": "Байланыш"
+ },
+ "Язык": {
+  "en": "Language",
+  "de": "Sprache",
+  "ky": "Тил"
+ },
+ "Обсудить проект": {
+  "en": "Discuss a project",
+  "de": "Projekt anfragen",
+  "ky": "Долбоорду талкуулоо"
+ },
+ "Открыть меню": {
+  "en": "Open menu",
+  "de": "Menü öffnen",
+  "ky": "Менюну ачуу"
+ },
+ "Закрыть меню": {
+  "en": "Close menu",
+  "de": "Menü schließen",
+  "ky": "Менюну жабуу"
+ },
+ "Меню": {
+  "en": "Menu",
+  "de": "Menü",
+  "ky": "Меню"
+ },
+ "Позвоните или напишите": {
+  "en": "Call or write to us",
+  "de": "Rufen Sie an oder schreiben Sie uns",
+  "ky": "Чалыңыз же жазыңыз"
+ },
+ "ОсОО «Ширин Бизнес Групп» с 2018 года": {
+  "en": "Shirin Business Group LLC, since 2018",
+  "de": "Shirin Business Group LLC, seit 2018",
+  "ky": "«Ширин Бизнес Групп» ЖЧК, 2018-жылдан"
+ },
+ "Строим и оснащаем": {
+  "en": "We build and equip",
+  "de": "Bau und Ausrüstung",
+  "ky": "Кыргызстандын"
+ },
+ "инфраструктуру Кыргызстана": {
+  "en": "Kyrgyzstan's infrastructure",
+  "de": "für Kirgisistans Infrastruktur",
+  "ky": "инфраструктурасын курабыз"
+ },
+ "Восемь направлений — от очистных сооружений и дорог до энергетики и стройматериалов. Проектируем, поставляем, строим и обслуживаем.": {
+  "en": "Eight areas of work, from treatment plants and roads to energy and building materials. We design, supply, build and maintain.",
+  "de": "Acht Bereiche: von Kläranlagen und Straßen bis zu Energie und Baustoffen. Wir planen, liefern, bauen und warten.",
+  "ky": "Сегиз багыт: тазалоочу курулмалар менен жолдордон энергетика жана курулуш материалдарына чейин. Долбоорлойбуз, жеткиребиз, курабыз жана тейлейбиз."
+ },
+ "Оставить заявку": {
+  "en": "Send a request",
+  "de": "Anfrage senden",
+  "ky": "Арыз калтыруу"
+ },
+ "Смотреть портфолио": {
+  "en": "View portfolio",
+  "de": "Referenzen ansehen",
+  "ky": "Портфолиону көрүү"
+ },
+ "Преимущества": {
+  "en": "Advantages",
+  "de": "Vorteile",
+  "ky": "Артыкчылыктар"
+ },
+ "Полный цикл": {
+  "en": "Full cycle",
+  "de": "Alles aus einer Hand",
+  "ky": "Толук цикл"
+ },
+ "от проекта до сервиса": {
+  "en": "from design to service",
+  "de": "von der Planung bis zum Service",
+  "ky": "долбоордон сервиске чейин"
+ },
+ "Свои ресурсы": {
+  "en": "Own resources",
+  "de": "Eigene Ressourcen",
+  "ky": "Өз ресурстарыбыз"
+ },
+ "техника, цех, лаборатория": {
+  "en": "machinery, workshop, laboratory",
+  "de": "Maschinen, Werkhalle, Labor",
+  "ky": "техника, цех, лаборатория"
+ },
+ "Партнёры мира": {
+  "en": "Global partners",
+  "de": "Globale Partner",
+  "ky": "Дүйнөлүк өнөктөштөр"
+ },
+ "Вся страна": {
+  "en": "Nationwide",
+  "de": "Landesweit",
+  "ky": "Бүт өлкө боюнча"
+ },
+ "объекты во всех 7 областях": {
+  "en": "projects in all 7 regions",
+  "de": "Projekte in allen 7 Gebieten",
+  "ky": "бардык 7 областа объекттер"
+ },
+ "ПРОДУКТЫ": {
+  "en": "PRODUCTS",
+  "de": "LEISTUNGEN",
+  "ky": "ПРОДУКТТАР"
+ },
+ "Восемь продуктов —": {
+  "en": "Eight products,",
+  "de": "Acht Leistungen,",
+  "ky": "Сегиз продукт —"
+ },
+ "один подрядчик": {
+  "en": "one contractor",
+  "de": "ein Auftragnehmer",
+  "ky": "бир подрядчик"
+ },
+ "Работаем как единый подрядчик: проектирование, поставка оборудования, строительство и сервис — в одной команде и по одному договору.": {
+  "en": "We work as a single contractor: design, equipment supply, construction and service by one team under one contract.",
+  "de": "Wir arbeiten als ein Auftragnehmer: Planung, Lieferung der Anlagen, Bau und Service aus einem Team und in einem Vertrag.",
+  "ky": "Биз бирдиктүү подрядчик катары иштейбиз: долбоорлоо, жабдуу жеткирүү, курулуш жана сервис бир командада жана бир келишим боюнча."
+ },
+ "Очистные сооружения (КОС)": {
+  "en": "Wastewater treatment plants",
+  "de": "Kläranlagen",
+  "ky": "Тазалоочу курулмалар (КОС)"
+ },
+ "Поставка и монтаж промышленных КОС": {
+  "en": "Supply and installation of industrial plants",
+  "de": "Lieferung und Montage von Industrieanlagen",
+  "ky": "Өнөр жайлык КОС жеткирүү жана монтаждоо"
+ },
+ "Гражданское строительство": {
+  "en": "Civil construction",
+  "de": "Hochbau",
+  "ky": "Жарандык курулуш"
+ },
+ "Жилые и общественные здания": {
+  "en": "Residential and public buildings",
+  "de": "Wohn- und öffentliche Gebäude",
+  "ky": "Турак жана коомдук имараттар"
+ },
+ "Промышленное строительство": {
+  "en": "Industrial construction",
+  "de": "Industriebau",
+  "ky": "Өнөр жай курулушу"
+ },
+ "Цеха, склады, производства": {
+  "en": "Workshops, warehouses, factories",
+  "de": "Werkhallen, Lager, Produktionsstätten",
+  "ky": "Цехтер, кампалар, өндүрүштөр"
+ },
+ "Гидротехника": {
+  "en": "Hydraulic engineering",
+  "de": "Wasserbau",
+  "ky": "Гидротехника"
+ },
+ "Водоводы, каналы, насосные": {
+  "en": "Pipelines, canals, pumping stations",
+  "de": "Wasserleitungen, Kanäle, Pumpwerke",
+  "ky": "Суу түтүктөрү, каналдар, насостук станциялар"
+ },
+ "Энергетика": {
+  "en": "Energy",
+  "de": "Energie",
+  "ky": "Энергетика"
+ },
+ "Подстанции и электросети": {
+  "en": "Substations and power grids",
+  "de": "Umspannwerke und Stromnetze",
+  "ky": "Подстанциялар жана электр тармактары"
+ },
+ "Дороги и аэродромы": {
+  "en": "Roads and airfields",
+  "de": "Straßen und Flugplätze",
+  "ky": "Жолдор жана аэродромдор"
+ },
+ "Строительство и реконструкция": {
+  "en": "Construction and reconstruction",
+  "de": "Neubau und Sanierung",
+  "ky": "Куруу жана реконструкциялоо"
+ },
+ "Проектирование": {
+  "en": "Design",
+  "de": "Planung",
+  "ky": "Долбоорлоо"
+ },
+ "Изыскания и рабочая документация": {
+  "en": "Surveys and detailed design",
+  "de": "Erkundung und Ausführungsplanung",
+  "ky": "Изилдөөлөр жана жумушчу документтер"
+ },
+ "Стройматериалы": {
+  "en": "Building materials",
+  "de": "Baustoffe",
+  "ky": "Курулуш материалдары"
+ },
+ "Собственное производство": {
+  "en": "Own production",
+  "de": "Eigene Produktion",
+  "ky": "Өз өндүрүшүбүз"
+ },
+ "О КОМПАНИИ": {
+  "en": "ABOUT",
+  "de": "ÜBER UNS",
+  "ky": "КОМПАНИЯ ЖӨНҮНДӨ"
+ },
+ "Цифры, за которые": {
+  "en": "Figures",
+  "de": "Zahlen,",
+  "ky": "Биз жооп берген"
+ },
+ "мы отвечаем": {
+  "en": "we stand behind",
+  "de": "für die wir einstehen",
+  "ky": "сандар"
+ },
+ "На рынке": {
+  "en": "In business",
+  "de": "Am Markt",
+  "ky": "Рынокто"
+ },
+ "с": {
+  "en": "since",
+  "de": "seit",
+  "ky": ""
+ },
+ "года": {
+  "en": "",
+  "de": "",
+  "ky": "-жылдан"
+ },
+ "Сданных объектов": {
+  "en": "Projects delivered",
+  "de": "Übergebene Objekte",
+  "ky": "Тапшырылган объекттер"
+ },
+ "Областей Кыргызстана": {
+  "en": "Regions of Kyrgyzstan",
+  "de": "Gebiete Kirgisistans",
+  "ky": "Кыргызстандын облустары"
+ },
+ "из 7": {
+  "en": "of 7",
+  "de": "von 7",
+  "ky": "/ 7"
+ },
+ "Подробнее о компании": {
+  "en": "More about the company",
+  "de": "Mehr über uns",
+  "ky": "Компания жөнүндө толугураак"
+ },
+ "ГЕОГРАФИЯ": {
+  "en": "GEOGRAPHY",
+  "de": "STANDORTE",
+  "ky": "ГЕОГРАФИЯ"
+ },
+ "Объекты": {
+  "en": "Projects",
+  "de": "Projekte",
+  "ky": "Объекттер"
+ },
+ "по всей стране": {
+  "en": "across the country",
+  "de": "im ganzen Land",
+  "ky": "бүт өлкө боюнча"
+ },
+ "Карта Кыргызстана с объектами SBG во всех семи областях": {
+  "en": "Map of Kyrgyzstan with SBG projects in all seven regions",
+  "de": "Karte Kirgisistans mit SBG-Projekten in allen sieben Gebieten",
+  "ky": "Бардык жети облустагы SBG объекттери менен Кыргызстандын картасы"
+ },
+ "Бишкек": {
+  "en": "Bishkek",
+  "de": "Bischkek",
+  "ky": "Бишкек"
+ },
+ "Талас": {
+  "en": "Talas",
+  "de": "Talas",
+  "ky": "Талас"
+ },
+ "Каракол": {
+  "en": "Karakol",
+  "de": "Karakol",
+  "ky": "Каракол"
+ },
+ "Нарын": {
+  "en": "Naryn",
+  "de": "Naryn",
+  "ky": "Нарын"
+ },
+ "Джалал-Абад": {
+  "en": "Jalal-Abad",
+  "de": "Dschalalabat",
+  "ky": "Жалал-Абад"
+ },
+ "Ош": {
+  "en": "Osh",
+  "de": "Osch",
+  "ky": "Ош"
+ },
+ "Баткен": {
+  "en": "Batken",
+  "de": "Batken",
+  "ky": "Баткен"
+ },
+ "Приблизить карту": {
+  "en": "Zoom in",
+  "de": "Karte vergrößern",
+  "ky": "Картаны чоңойтуу"
+ },
+ "Отдалить карту": {
+  "en": "Zoom out",
+  "de": "Karte verkleinern",
+  "ky": "Картаны кичирейтүү"
+ },
+ "Очистные сооружения и вода": {
+  "en": "Treatment plants and water",
+  "de": "Kläranlagen und Wasser",
+  "ky": "Тазалоочу курулмалар жана суу"
+ },
+ "Строительство и проектирование": {
+  "en": "Construction and design",
+  "de": "Bau und Planung",
+  "ky": "Курулуш жана долбоорлоо"
+ },
+ "Энергетика и дороги": {
+  "en": "Energy and roads",
+  "de": "Energie und Straßen",
+  "ky": "Энергетика жана жолдор"
+ },
+ "Работаем во всех семи областях — от Чуйской долины до Баткена и Иссык-Куля.": {
+  "en": "We work in all seven regions, from the Chuy Valley to Batken and Issyk-Kul.",
+  "de": "Wir arbeiten in allen sieben Gebieten, vom Tschüi-Tal bis Batken und Yssykköl.",
+  "ky": "Чүй өрөөнүнөн Баткен менен Ысык-Көлгө чейин бардык жети облуста иштейбиз."
+ },
+ "КАК МЫ РАБОТАЕМ": {
+  "en": "HOW WE WORK",
+  "de": "SO ARBEITEN WIR",
+  "ky": "БИЗ КАНТИП ИШТЕЙБИЗ"
+ },
+ "От заявки": {
+  "en": "From request",
+  "de": "Von der Anfrage",
+  "ky": "Арыздан баштап"
+ },
+ "до сдачи объекта": {
+  "en": "to handover",
+  "de": "bis zur Übergabe",
+  "ky": "объектти тапшырууга чейин"
+ },
+ "Заявка и выезд инженера": {
+  "en": "Request and site visit",
+  "de": "Anfrage und Ortstermin",
+  "ky": "Арыз жана инженердин барышы"
+ },
+ "Изучаем объект и собираем исходные данные": {
+  "en": "We study the site and collect initial data",
+  "de": "Wir prüfen den Standort und erfassen die Ausgangsdaten",
+  "ky": "Объектти изилдеп, баштапкы маалыматтарды чогултабыз"
+ },
+ "Проект и смета": {
+  "en": "Design and estimate",
+  "de": "Planung und Kalkulation",
+  "ky": "Долбоор жана смета"
+ },
+ "Подбираем решение и оборудование партнёров": {
+  "en": "We select the solution and partner equipment",
+  "de": "Wir wählen die Lösung und Anlagen unserer Partner aus",
+  "ky": "Чечимди жана өнөктөштөрдүн жабдууларын тандайбыз"
+ },
+ "Поставка и строительство": {
+  "en": "Supply and construction",
+  "de": "Lieferung und Bau",
+  "ky": "Жеткирүү жана курулуш"
+ },
+ "Своя техника и бригады, контроль качества": {
+  "en": "Own machinery and crews, quality control",
+  "de": "Eigene Maschinen und Teams, Qualitätskontrolle",
+  "ky": "Өз техникабыз жана бригадаларыбыз, сапатты көзөмөлдөө"
+ },
+ "Пусконаладка и сервис": {
+  "en": "Commissioning and service",
+  "de": "Inbetriebnahme und Service",
+  "ky": "Ишке киргизүү жана сервис"
+ },
+ "Запуск, обучение персонала, гарантия": {
+  "en": "Start-up, staff training, warranty",
+  "de": "Start, Schulung des Personals, Garantie",
+  "ky": "Ишке киргизүү, кызматкерлерди окутуу, кепилдик"
+ },
+ "Обсудим ваш объект": {
+  "en": "Let's discuss your project",
+  "de": "Sprechen wir über Ihr Projekt",
+  "ky": "Объектиңизди талкуулайлы"
+ },
+ "Инженер перезвонит в течение рабочего дня и подскажет решение под ваш бюджет.": {
+  "en": "An engineer will call you back within one business day and suggest a solution for your budget.",
+  "de": "Ein Ingenieur ruft innerhalb eines Arbeitstages zurück und empfiehlt eine Lösung für Ihr Budget.",
+  "ky": "Инженер бир жумуш күнүнүн ичинде чалып, бюджетиңизге ылайык чечимди сунуштайт."
+ },
+ "ПОРТФОЛИО": {
+  "en": "PORTFOLIO",
+  "de": "REFERENZEN",
+  "ky": "ПОРТФОЛИО"
+ },
+ "Объекты, которые": {
+  "en": "Projects that",
+  "de": "Projekte, die",
+  "ky": "Күн сайын"
+ },
+ "работают каждый день": {
+  "en": "work every day",
+  "de": "jeden Tag funktionieren",
+  "ky": "иштеген объекттер"
+ },
+ "Предыдущий объект": {
+  "en": "Previous project",
+  "de": "Vorheriges Projekt",
+  "ky": "Мурунку объект"
+ },
+ "Следующий объект": {
+  "en": "Next project",
+  "de": "Nächstes Projekt",
+  "ky": "Кийинки объект"
+ },
+ "КОС": {
+  "en": "Wastewater",
+  "de": "Kläranlagen",
+  "ky": "КОС"
+ },
+ "Под ключ": {
+  "en": "Turnkey",
+  "de": "Schlüsselfertig",
+  "ky": "Толук бүтүрүп берүү"
+ },
+ "Очистные сооружения для предприятия в г. Кант": {
+  "en": "Treatment plant for an industrial client in Kant",
+  "de": "Kläranlage für einen Betrieb in Kant",
+  "ky": "Кант шаарындагы ишкана үчүн тазалоочу курулмалар"
+ },
+ "Промышленные КОС, Чуйская область, 2023": {
+  "en": "Industrial wastewater treatment, Chuy Region, 2023",
+  "de": "Industriekläranlage, Gebiet Tschüi, 2023",
+  "ky": "Өнөр жайлык КОС, Чүй облусу, 2023"
+ },
+ "Строительство": {
+  "en": "Construction",
+  "de": "Bau",
+  "ky": "Курулуш"
+ },
+ "Производственный цех в Таласе": {
+  "en": "Production workshop in Talas",
+  "de": "Produktionshalle in Talas",
+  "ky": "Таластагы өндүрүш цехи"
+ },
+ "Промышленное строительство, Таласская область": {
+  "en": "Industrial construction, Talas Region",
+  "de": "Industriebau, Gebiet Talas",
+  "ky": "Өнөр жай курулушу, Талас облусу"
+ },
+ "Аэродромы": {
+  "en": "Airfields",
+  "de": "Flugplätze",
+  "ky": "Аэродромдор"
+ },
+ "Строительство аэропорта Баткен": {
+  "en": "Construction of Batken Airport",
+  "de": "Bau des Flughafens Batken",
+  "ky": "Баткен аэропортунун курулушу"
+ },
+ "Дороги и аэродромы, Баткенская область": {
+  "en": "Roads and airfields, Batken Region",
+  "de": "Straßen und Flugplätze, Gebiet Batken",
+  "ky": "Жолдор жана аэродромдор, Баткен облусу"
+ },
+ "ПАРТНЁРЫ": {
+  "en": "PARTNERS",
+  "de": "PARTNER",
+  "ky": "ӨНӨКТӨШТӨР"
+ },
+ "Работаем в сотрудничестве": {
+  "en": "We work together",
+  "de": "Wir arbeiten zusammen",
+  "ky": "Эл аралык деңгээлдеги"
+ },
+ "с топовыми производителями оборудования международного класса": {
+  "en": "with leading international equipment manufacturers",
+  "de": "mit international führenden Anlagenherstellern",
+  "ky": "алдыңкы жабдуу өндүрүүчүлөр менен кызматташабыз"
+ },
+ "Официальные поставки оборудования Xylem, GRAF и HUBER. Сертифицированные материалы и собственная лаборатория контроля качества.": {
+  "en": "Official supply of Xylem, GRAF and HUBER equipment. Certified materials and our own quality control laboratory.",
+  "de": "Offizielle Lieferung von Anlagen von Xylem, GRAF und HUBER. Zertifizierte Materialien und eigenes Labor für die Qualitätskontrolle.",
+  "ky": "Xylem, GRAF жана HUBER жабдууларын расмий жеткирүү. Сертификатталган материалдар жана сапатты көзөмөлдөөчү өз лабораториябыз."
+ },
+ "HUBER SE, Германия": {
+  "en": "HUBER SE, Germany",
+  "de": "HUBER SE, Deutschland",
+  "ky": "HUBER SE, Германия"
+ },
+ "Otto Graf GmbH, Германия": {
+  "en": "Otto Graf GmbH, Germany",
+  "de": "Otto Graf GmbH, Deutschland",
+  "ky": "Otto Graf GmbH, Германия"
+ },
+ "Xylem, США": {
+  "en": "Xylem, USA",
+  "de": "Xylem, USA",
+  "ky": "Xylem, АКШ"
+ },
+ "НОВОСТИ": {
+  "en": "NEWS",
+  "de": "AKTUELLES",
+  "ky": "ЖАҢЫЛЫКТАР"
+ },
+ "События": {
+  "en": "Events",
+  "de": "Ereignisse",
+  "ky": "Окуялар"
+ },
+ "и новости компании": {
+  "en": "and company news",
+  "de": "und Neuigkeiten",
+  "ky": "жана компаниянын жаңылыктары"
+ },
+ "Все новости": {
+  "en": "All news",
+  "de": "Alle Meldungen",
+  "ky": "Бардык жаңылыктар"
+ },
+ "Завершён монтаж КОС для предприятия в Чуйской области": {
+  "en": "Treatment plant installed for an industrial client in Chuy Region",
+  "de": "Kläranlage für einen Betrieb im Gebiet Tschüi fertig montiert",
+  "ky": "Чүй облусундагы ишкана үчүн КОС монтажы аяктады"
+ },
+ "Подписано партнёрское соглашение с GRAF (Германия)": {
+  "en": "Partnership agreement signed with GRAF (Germany)",
+  "de": "Partnerschaftsvertrag mit GRAF (Deutschland) unterzeichnet",
+  "ky": "GRAF (Германия) менен өнөктөштүк келишимине кол коюлду"
+ },
+ "Делегация Минводресурсов КР посетила партнёров: рабочую поездку организовала «Ширин Бизнес Групп»": {
+  "en": "Delegation of the Kyrgyz Ministry of Water Resources visited our partners on a working trip organised by Shirin Business Group",
+  "de": "Delegation des kirgisischen Ministeriums für Wasserressourcen besuchte unsere Partner; die Arbeitsreise organisierte Shirin Business Group",
+  "ky": "КР Суу ресурстары министрлигинин делегациясы өнөктөштөргө барды: иш сапарын «Ширин Бизнес Групп» уюштурду"
+ },
+ "ЗАЯВКА": {
+  "en": "REQUEST",
+  "de": "ANFRAGE",
+  "ky": "АРЫЗ"
+ },
+ "Расскажите о задаче —": {
+  "en": "Tell us what you need,",
+  "de": "Beschreiben Sie Ihr Vorhaben,",
+  "ky": "Маселеңизди айтыңыз —"
+ },
+ "предложим решение": {
+  "en": "we'll propose a solution",
+  "de": "wir finden die Lösung",
+  "ky": "чечимин сунуштайбыз"
+ },
+ "Ваше имя": {
+  "en": "Your name",
+  "de": "Ihr Name",
+  "ky": "Атыңыз"
+ },
+ "Телефон": {
+  "en": "Phone",
+  "de": "Telefon",
+  "ky": "Телефон"
+ },
+ "Компания": {
+  "en": "Company",
+  "de": "Unternehmen",
+  "ky": "Компания"
+ },
+ "Направление": {
+  "en": "Area of work",
+  "de": "Bereich",
+  "ky": "Багыт"
+ },
+ "Кратко опишите объект и задачу": {
+  "en": "Briefly describe the project and what you need",
+  "de": "Beschreiben Sie kurz Objekt und Aufgabe",
+  "ky": "Объектти жана маселени кыскача жазыңыз"
+ },
+ "Согласен на обработку персональных данных": {
+  "en": "I agree to the processing of my personal data",
+  "de": "Ich stimme der Verarbeitung meiner Daten zu",
+  "ky": "Жеке маалыматтарымды иштетүүгө макулмун"
+ },
+ "Отправить заявку": {
+  "en": "Send request",
+  "de": "Anfrage senden",
+  "ky": "Арызды жөнөтүү"
+ },
+ "Ответим в течение 1 рабочего дня": {
+  "en": "We reply within 1 business day",
+  "de": "Antwort innerhalb von 1 Arbeitstag",
+  "ky": "1 жумуш күнүнүн ичинде жооп беребиз"
+ },
+ "Команда SBG на объекте": {
+  "en": "SBG team on site",
+  "de": "SBG-Team auf der Baustelle",
+  "ky": "SBG командасы объектте"
+ },
+ "Или свяжитесь напрямую": {
+  "en": "Or contact us directly",
+  "de": "Oder direkt Kontakt aufnehmen",
+  "ky": "Же түз байланышыңыз"
+ },
+ "г. Ош, ул. Узгенская, 48": {
+  "en": "48 Uzgenskaya St., Osh",
+  "de": "Usgenskaja-Str. 48, Osch",
+  "ky": "Ош ш., Өзгөн көч., 48"
+ },
+ "ОсОО «Ширин Бизнес Групп» — строительство и инженерные системы в Кыргызстане с 2018 года.": {
+  "en": "Shirin Business Group LLC: construction and engineering systems in Kyrgyzstan since 2018.",
+  "de": "Shirin Business Group LLC: Bau und technische Anlagen in Kirgisistan seit 2018.",
+  "ky": "«Ширин Бизнес Групп» ЖЧК: 2018-жылдан бери Кыргызстанда курулуш жана инженердик системалар."
+ },
+ "Брендбук": {
+  "en": "Brand book",
+  "de": "Brandbook",
+  "ky": "Брендбук"
+ },
+ "© 2018–2026 ОсОО «Ширин Бизнес Групп»": {
+  "en": "© 2018–2026 Shirin Business Group LLC",
+  "de": "© 2018–2026 Shirin Business Group LLC",
+  "ky": "© 2018–2026 «Ширин Бизнес Групп» ЖЧК"
+ },
+ "Политика конфиденциальности": {
+  "en": "Privacy policy",
+  "de": "Datenschutz",
+  "ky": "Купуялык саясаты"
+ },
+ "Shirin Business Group — строительно-инжиниринговая компания из Оша: принципы, миссия, стратегия, ресурсы и объекты во всех областях Кыргызстана.": {
+  "en": "Shirin Business Group is a construction and engineering company from Osh: principles, mission, strategy, resources and projects in every region of Kyrgyzstan.",
+  "de": "Shirin Business Group ist ein Bau- und Ingenieurunternehmen aus Osch: Grundsätze, Mission, Strategie, Ressourcen und Projekte in allen Gebieten Kirgisistans.",
+  "ky": "Shirin Business Group — Оштогу курулуш-инжиниринг компаниясы: принциптер, миссия, стратегия, ресурстар жана Кыргызстандын бардык облустарындагы объекттер."
+ },
+ "Навигация": {
+  "en": "Navigation",
+  "de": "Navigation",
+  "ky": "Навигация"
+ },
+ "Главная": {
+  "en": "Home",
+  "de": "Startseite",
+  "ky": "Башкы бет"
+ },
+ "Строительно-инжиниринговая компания из Оша. С 2018 года проектируем и строим объекты по всему Кыргызстану.": {
+  "en": "A construction and engineering company from Osh. We have been designing and building across Kyrgyzstan since 2018.",
+  "de": "Bau- und Ingenieurunternehmen aus Osch. Seit 2018 planen und bauen wir in ganz Kirgisistan.",
+  "ky": "Оштогу курулуш-инжиниринг компаниясы. 2018-жылдан бери бүт Кыргызстан боюнча объекттерди долбоорлоп, куруп келебиз."
+ },
+ "Коротко": {
+  "en": "In brief",
+  "de": "Kurz notiert",
+  "ky": "Кыскача"
+ },
+ "14 инженеров": {
+  "en": "14 engineers",
+  "de": "14 Ingenieure",
+  "ky": "14 инженер"
+ },
+ "проектно-технический отдел": {
+  "en": "design and engineering department",
+  "de": "Planungs- und Technikabteilung",
+  "ky": "долбоордук-техникалык бөлүм"
+ },
+ "4 бригады": {
+  "en": "4 crews",
+  "de": "4 Bauteams",
+  "ky": "4 бригада"
+ },
+ "собственные строительные": {
+  "en": "our own construction teams",
+  "de": "eigene Baukolonnen",
+  "ky": "өз курулуш бригадаларыбыз"
+ },
+ "7 из 7": {
+  "en": "7 of 7",
+  "de": "7 von 7",
+  "ky": "7 / 7"
+ },
+ "областей Кыргызстана": {
+  "en": "regions of Kyrgyzstan",
+  "de": "Gebiete Kirgisistans",
+  "ky": "Кыргызстандын облусу"
+ },
+ "3 партнёра": {
+  "en": "3 partners",
+  "de": "3 Partner",
+  "ky": "3 өнөктөш"
+ },
+ "НАШИ ПРИНЦИПЫ": {
+  "en": "OUR PRINCIPLES",
+  "de": "UNSERE GRUNDSÄTZE",
+  "ky": "БИЗДИН ПРИНЦИПТЕР"
+ },
+ "За что": {
+  "en": "What we",
+  "de": "Wofür",
+  "ky": "Биз эмнени"
+ },
+ "мы выступаем": {
+  "en": "stand for",
+  "de": "wir stehen",
+  "ky": "колдойбуз"
+ },
+ "Зелёная экономика": {
+  "en": "Green economy",
+  "de": "Grüne Wirtschaft",
+  "ky": "Жашыл экономика"
+ },
+ "Поддерживаем повторное использование материалов и бережное расходование воды и сырья.": {
+  "en": "We support the reuse of materials and careful use of water and raw materials.",
+  "de": "Wir fördern die Wiederverwendung von Materialien und den sparsamen Umgang mit Wasser und Rohstoffen.",
+  "ky": "Материалдарды кайра колдонууну, суу менен чийки затты үнөмдүү пайдаланууну колдойбуз."
+ },
+ "Зелёная энергетика": {
+  "en": "Green energy",
+  "de": "Grüne Energie",
+  "ky": "Жашыл энергетика"
+ },
+ "Поддерживаем переход на возобновляемые источники энергии.": {
+  "en": "We support the transition to renewable energy sources.",
+  "de": "Wir unterstützen den Umstieg auf erneuerbare Energien.",
+  "ky": "Кайра жаралуучу энергия булактарына өтүүнү колдойбуз."
+ },
+ "Энергоэффективность": {
+  "en": "Energy efficiency",
+  "de": "Energieeffizienz",
+  "ky": "Энергияны үнөмдөө"
+ },
+ "При проектировании учитываем, сколько энергии понадобится зданию и оборудованию в эксплуатации.": {
+  "en": "At the design stage we consider how much energy the building and equipment will use in operation.",
+  "de": "Schon bei der Planung berücksichtigen wir den Energiebedarf von Gebäude und Anlagen im Betrieb.",
+  "ky": "Долбоорлоодо имарат менен жабдууга пайдалануу учурунда канча энергия керек болорун эске алабыз."
+ },
+ "Новые технологии": {
+  "en": "New technologies",
+  "de": "Neue Technologien",
+  "ky": "Жаңы технологиялар"
+ },
+ "Изучаем, как цифровые инструменты и искусственный интеллект могут помочь инженерам в работе.": {
+  "en": "We explore how digital tools and artificial intelligence can help engineers in their work.",
+  "de": "Wir untersuchen, wie digitale Werkzeuge und künstliche Intelligenz Ingenieure unterstützen können.",
+  "ky": "Санариптик куралдар жана жасалма интеллект инженерлерге кантип жардам берерин изилдейбиз."
+ },
+ "Обучение": {
+  "en": "Training",
+  "de": "Weiterbildung",
+  "ky": "Окутуу"
+ },
+ "Поддерживаем повышение квалификации инженеров и обмен опытом с международными партнёрами.": {
+  "en": "We support professional development for engineers and exchange of experience with international partners.",
+  "de": "Wir fördern die Qualifizierung unserer Ingenieure und den Austausch mit internationalen Partnern.",
+  "ky": "Инженерлердин квалификациясын жогорулатууну жана эл аралык өнөктөштөр менен тажрыйба алмашууну колдойбуз."
+ },
+ "Исследования": {
+  "en": "Research",
+  "de": "Forschung",
+  "ky": "Изилдөөлөр"
+ },
+ "Изучаем свойства строительных материалов и технологии очистки сточных вод.": {
+  "en": "We study the properties of building materials and wastewater treatment technologies.",
+  "de": "Wir untersuchen Eigenschaften von Baustoffen und Verfahren der Abwasserreinigung.",
+  "ky": "Курулуш материалдарынын касиеттерин жана саркынды сууларды тазалоо технологияларын изилдейбиз."
+ },
+ "МИССИЯ": {
+  "en": "MISSION",
+  "de": "MISSION",
+  "ky": "МИССИЯ"
+ },
+ "Создавать современную, надёжную и экологически безопасную инфраструктуру, которая помогает регионам развиваться и улучшает качество жизни людей.": {
+  "en": "To create modern, reliable and environmentally safe infrastructure that helps regions develop and improves people's quality of life.",
+  "de": "Moderne, zuverlässige und umweltverträgliche Infrastruktur schaffen, die den Regionen bei ihrer Entwicklung hilft und die Lebensqualität verbessert.",
+  "ky": "Аймактардын өнүгүшүнө жардам берген жана адамдардын жашоо сапатын жакшырткан заманбап, ишенимдүү, экологиялык жактан коопсуз инфраструктура түзүү."
+ },
+ "ВИДЕНИЕ": {
+  "en": "VISION",
+  "de": "VISION",
+  "ky": "КӨЗ КАРАШ"
+ },
+ "Стать одной из ведущих строительно-инжиниринговых компаний Центральной Азии и выйти на международный уровень по масштабу и сложности проектов.": {
+  "en": "To become one of the leading construction and engineering companies in Central Asia and reach international level in the scale and complexity of our projects.",
+  "de": "Eines der führenden Bau- und Ingenieurunternehmen Zentralasiens werden und in Größe und Komplexität der Projekte internationales Niveau erreichen.",
+  "ky": "Борбордук Азиядагы алдыңкы курулуш-инжиниринг компанияларынын бири болуу жана долбоорлордун масштабы менен татаалдыгы боюнча эл аралык деңгээлге чыгуу."
+ },
+ "СТРАТЕГИЯ РАЗВИТИЯ": {
+  "en": "DEVELOPMENT STRATEGY",
+  "de": "STRATEGIE",
+  "ky": "ӨНҮГҮҮ СТРАТЕГИЯСЫ"
+ },
+ "Куда движется": {
+  "en": "Where the company",
+  "de": "Wohin sich das",
+  "ky": "Компания"
+ },
+ "компания": {
+  "en": "is heading",
+  "de": "Unternehmen entwickelt",
+  "ky": "кайда баратат"
+ },
+ "Технологии": {
+  "en": "Technologies",
+  "de": "Technologien",
+  "ky": "Технологиялар"
+ },
+ "Внедрять международные технологии и новые инженерные решения.": {
+  "en": "Introduce international technologies and new engineering solutions.",
+  "de": "Internationale Technologien und neue technische Lösungen einführen.",
+  "ky": "Эл аралык технологияларды жана жаңы инженердик чечимдерди киргизүү."
+ },
+ "Сложные объекты": {
+  "en": "Complex projects",
+  "de": "Komplexe Projekte",
+  "ky": "Татаал объекттер"
+ },
+ "Расширять перечень работ и строить технически сложные объекты.": {
+  "en": "Expand our range of work and build technically complex facilities.",
+  "de": "Das Leistungsspektrum erweitern und technisch anspruchsvolle Objekte bauen.",
+  "ky": "Иштердин түрүн кеңейтип, техникалык жактан татаал объекттерди куруу."
+ },
+ "Сотрудничество": {
+  "en": "Cooperation",
+  "de": "Zusammenarbeit",
+  "ky": "Кызматташтык"
+ },
+ "Привлекать международных партнёров и расширять географию проектов.": {
+  "en": "Bring in international partners and expand the geography of our projects.",
+  "de": "Internationale Partner gewinnen und in weiteren Regionen bauen.",
+  "ky": "Эл аралык өнөктөштөрдү тартып, долбоорлордун географиясын кеңейтүү."
+ },
+ "Водная инфраструктура": {
+  "en": "Water infrastructure",
+  "de": "Wasserinfrastruktur",
+  "ky": "Суу инфраструктурасы"
+ },
+ "Развивать водоснабжение, водоотведение и очистку стоков.": {
+  "en": "Develop water supply, sewerage and wastewater treatment.",
+  "de": "Wasserversorgung, Kanalisation und Abwasserreinigung ausbauen.",
+  "ky": "Суу менен камсыздоону, саркынды сууну чыгарууну жана тазалоону өнүктүрүү."
+ },
+ "Производство": {
+  "en": "Production",
+  "de": "Produktion",
+  "ky": "Өндүрүш"
+ },
+ "Расширять мощности, осваивать производство и сборку оборудования.": {
+  "en": "Expand capacity and launch equipment production and assembly.",
+  "de": "Kapazitäten erweitern, Fertigung und Montage von Anlagen aufbauen.",
+  "ky": "Кубаттуулукту кеңейтип, жабдууларды өндүрүүнү жана чогултууну өздөштүрүү."
+ },
+ "Специалисты": {
+  "en": "People",
+  "de": "Fachkräfte",
+  "ky": "Адистер"
+ },
+ "Повышать квалификацию команды и развивать проектный отдел.": {
+  "en": "Develop the team's skills and grow the design department.",
+  "de": "Das Team weiterbilden und die Planungsabteilung ausbauen.",
+  "ky": "Команданын квалификациясын жогорулатып, долбоордук бөлүмдү өнүктүрүү."
+ },
+ "Безопасность и экология": {
+  "en": "Safety and environment",
+  "de": "Sicherheit und Umwelt",
+  "ky": "Коопсуздук жана экология"
+ },
+ "Контролировать качество, соблюдать требования безопасности и экологии.": {
+  "en": "Control quality and meet safety and environmental requirements.",
+  "de": "Qualität kontrollieren, Sicherheits- und Umweltanforderungen einhalten.",
+  "ky": "Сапатты көзөмөлдөө, коопсуздук жана экология талаптарын сактоо."
+ },
+ "Собственный завод SBG: дробильные установки в карьере": {
+  "en": "SBG's own plant: crushing units in the quarry",
+  "de": "Eigenes SBG-Werk: Brechanlagen im Steinbruch",
+  "ky": "SBGнин өз заводу: карьердеги майдалоочу жабдуулар"
+ },
+ "На собственном заводе добываем и обрабатываем гранит, мрамор, оникс и травертин. Поставляем камень и нерудные материалы на площадки.": {
+  "en": "At our own plant we quarry and process granite, marble, onyx and travertine. We supply stone and aggregates to construction sites.",
+  "de": "Im eigenen Werk gewinnen und verarbeiten wir Granit, Marmor, Onyx und Travertin. Wir liefern Naturstein und mineralische Rohstoffe auf Baustellen.",
+  "ky": "Өз заводубузда гранит, мрамор, оникс жана травертин казып алып, иштетебиз. Курулуш аянттарына таш жана рудалык эмес материалдарды жеткиребиз."
+ },
+ "РЕСУРСЫ": {
+  "en": "RESOURCES",
+  "de": "RESSOURCEN",
+  "ky": "РЕСУРСТАР"
+ },
+ "Производственная база и масштаб": {
+  "en": "Production base and scale",
+  "de": "Produktionsbasis und Kapazitäten",
+  "ky": "Өндүрүш базасы жана масштаб"
+ },
+ "Инженеров в штате": {
+  "en": "Engineers on staff",
+  "de": "Festangestellte Ingenieure",
+  "ky": "Штаттагы инженерлер"
+ },
+ "Строительных бригад": {
+  "en": "Construction crews",
+  "de": "Bauteams",
+  "ky": "Курулуш бригадалары"
+ },
+ "Единиц своей тяжёлой техники": {
+  "en": "Own heavy machines",
+  "de": "Eigene schwere Baumaschinen",
+  "ky": "Өзүбүздүн оор техника"
+ },
+ "Единиц техники в аренде": {
+  "en": "Rented machines",
+  "de": "Gemietete Baumaschinen",
+  "ky": "Ижарадагы техника"
+ },
+ "ВЫПОЛНЕННЫЕ ОБЪЕКТЫ": {
+  "en": "COMPLETED PROJECTS",
+  "de": "ABGESCHLOSSENE PROJEKTE",
+  "ky": "АТКАРЫЛГАН ОБЪЕКТТЕР"
+ },
+ "Пример работ": {
+  "en": "Sample project",
+  "de": "Projektbeispiele",
+  "ky": "Ар бир облустан"
+ },
+ "в каждой области": {
+  "en": "in every region",
+  "de": "aus jedem Gebiet",
+  "ky": "иштин үлгүсү"
+ },
+ "Ошская область": {
+  "en": "Osh Region",
+  "de": "Gebiet Osch",
+  "ky": "Ош облусу"
+ },
+ "Очистные сооружения в Узгене": {
+  "en": "Treatment plant in Uzgen",
+  "de": "Kläranlage in Usgen",
+  "ky": "Өзгөндөгү тазалоочу курулмалар"
+ },
+ "Иссык-Кульская область": {
+  "en": "Issyk-Kul Region",
+  "de": "Gebiet Yssykköl",
+  "ky": "Ысык-Көл облусу"
+ },
+ "Канализационная сеть в селе Тюп": {
+  "en": "Sewer network in Tyup village",
+  "de": "Kanalnetz im Dorf Tüp",
+  "ky": "Түп айылындагы канализация тармагы"
+ },
+ "Таласская область": {
+  "en": "Talas Region",
+  "de": "Gebiet Talas",
+  "ky": "Талас облусу"
+ },
+ "Цех железобетонных опор": {
+  "en": "Reinforced concrete pole workshop",
+  "de": "Werkhalle für Stahlbetonmasten",
+  "ky": "Темир-бетон мамылар цехи"
+ },
+ "Нарынская область": {
+  "en": "Naryn Region",
+  "de": "Gebiet Naryn",
+  "ky": "Нарын облусу"
+ },
+ "Производственный цех 992 м²": {
+  "en": "992 m² production workshop",
+  "de": "Produktionshalle, 992 m²",
+  "ky": "992 м² өндүрүш цехи"
+ },
+ "Чуйская область": {
+  "en": "Chuy Region",
+  "de": "Gebiet Tschüi",
+  "ky": "Чүй облусу"
+ },
+ "Площадка для большегрузов, СВХ «Кант»": {
+  "en": "Heavy truck yard, Kant customs warehouse",
+  "de": "Lkw-Stellfläche, Zolllager Kant",
+  "ky": "Оор жүк унаалар аянты, «Кант» убактылуу сактоо кампасы"
+ },
+ "Жалал-Абадская область": {
+  "en": "Jalal-Abad Region",
+  "de": "Gebiet Dschalalabat",
+  "ky": "Жалал-Абад облусу"
+ },
+ "Здание Сузакского энергосбыта": {
+  "en": "Suzak electricity supply office building",
+  "de": "Gebäude des Stromversorgers Susak",
+  "ky": "Сузак энергосбытынын имараты"
+ },
+ "Баткенская область": {
+  "en": "Batken Region",
+  "de": "Gebiet Batken",
+  "ky": "Баткен облусу"
+ },
+ "Аэропорт Баткен: спецгараж и асфальт": {
+  "en": "Batken Airport: vehicle garage and asphalt paving",
+  "de": "Flughafen Batken: Fahrzeughalle und Asphaltierung",
+  "ky": "Баткен аэропорту: атайын гараж жана асфальт"
+ },
+ "ДЛЯ ТЕНДЕРОВ И ЗАКУПОК": {
+  "en": "FOR TENDERS AND PROCUREMENT",
+  "de": "FÜR AUSSCHREIBUNGEN UND EINKAUF",
+  "ky": "ТЕНДЕРЛЕР ЖАНА САТЫП АЛУУЛАР ҮЧҮН"
+ },
+ "Нужны документы компании?": {
+  "en": "Need company documents?",
+  "de": "Brauchen Sie Unterlagen?",
+  "ky": "Компаниянын документтери керекпи?"
+ },
+ "Укажите, для какого проекта нужны реквизиты, разрешительные документы или письма партнёров.": {
+  "en": "Tell us which project needs company details, permits or partner letters.",
+  "de": "Nennen Sie uns das Projekt, für das Sie Firmendaten, Genehmigungen oder Partnerschreiben benötigen.",
+  "ky": "Реквизиттер, уруксат документтери же өнөктөштөрдүн каттары кайсы долбоорго керектигин жазыңыз."
+ },
+ "Запросить документы": {
+  "en": "Request documents",
+  "de": "Unterlagen anfordern",
+  "ky": "Документтерди суроо"
+ },
+ "Shirin Business Group: компания в цифрах, история с 2018 года, руководство, принципы, стратегия и ресурсы.": {
+  "en": "Shirin Business Group: the company in figures, history since 2018, management, principles, strategy and resources.",
+  "de": "Shirin Business Group: Unternehmen in Zahlen, Geschichte seit 2018, Führung, Grundsätze, Strategie und Ressourcen.",
+  "ky": "Shirin Business Group: компания сандар менен, 2018-жылдан берки тарых, жетекчилик, принциптер, стратегия жана ресурстар."
+ },
+ "SBG В ЦИФРАХ": {
+  "en": "SBG IN FIGURES",
+  "de": "SBG IN ZAHLEN",
+  "ky": "SBG САНДАР МЕНЕН"
+ },
+ "в цифрах": {
+  "en": "in figures",
+  "de": "in Zahlen",
+  "ky": "сандар менен"
+ },
+ "год основания, г. Ош": {
+  "en": "year founded, Osh",
+  "de": "Gründungsjahr, Osch",
+  "ky": "негизделген жылы, Ош ш."
+ },
+ "объекта сданы в эксплуатацию": {
+  "en": "projects commissioned",
+  "de": "Objekte in Betrieb genommen",
+  "ky": "объект пайдаланууга берилди"
+ },
+ "контрактов за 2025 год": {
+  "en": "contracts in 2025",
+  "de": "Verträge im Jahr 2025",
+  "ky": "келишим 2025-жылы"
+ },
+ "м³/сут — мощность КОС в Узгене": {
+  "en": "m³/day, capacity of the Uzgen treatment plant",
+  "de": "m³/Tag Kapazität der Kläranlage Usgen",
+  "ky": "м³/сутка — Өзгөндөгү КОСтун кубаттуулугу"
+ },
+ "направлений работы": {
+  "en": "areas of work",
+  "de": "Tätigkeitsbereiche",
+  "ky": "иш багыты"
+ },
+ "ИСТОРИЯ": {
+  "en": "HISTORY",
+  "de": "GESCHICHTE",
+  "ky": "ТАРЫХ"
+ },
+ "Путь": {
+  "en": "Our path",
+  "de": "Unser Weg",
+  "ky": "Жолубуз"
+ },
+ "с 2018 года": {
+  "en": "since 2018",
+  "de": "seit 2018",
+  "ky": "2018-жылдан бери"
+ },
+ "Основание": {
+  "en": "Foundation",
+  "de": "Gründung",
+  "ky": "Негизделиши"
+ },
+ "4 апреля в Оше зарегистрирована ОсОО «Ширин Бизнес Групп».": {
+  "en": "Shirin Business Group LLC was registered in Osh on 4 April.",
+  "de": "Am 4. April wurde Shirin Business Group LLC in Osch registriert.",
+  "ky": "4-апрелде Ошто «Ширин Бизнес Групп» ЖЧК катталды."
+ },
+ "Первые объекты": {
+  "en": "First projects",
+  "de": "Erste Projekte",
+  "ky": "Алгачкы объекттер"
+ },
+ "Ресторан «Эльдорадо Гранд» в Оше.": {
+  "en": "Eldorado Grand restaurant in Osh.",
+  "de": "Restaurant Eldorado Grand in Osch.",
+  "ky": "Оштогу «Эльдорадо Гранд» рестораны."
+ },
+ "Аэропорт и соцобъекты": {
+  "en": "Airport and public buildings",
+  "de": "Flughafen und soziale Einrichtungen",
+  "ky": "Аэропорт жана социалдык объекттер"
+ },
+ "Капремонт автовокзала Ош, больница Кара-Суу, ирригация аэропорта Ош.": {
+  "en": "Major repairs at Osh bus station, Kara-Suu hospital, irrigation at Osh Airport.",
+  "de": "Generalsanierung des Busbahnhofs Osch, Krankenhaus Kara-Suu, Bewässerung am Flughafen Osch.",
+  "ky": "Ош автобекетин капиталдык оңдоо, Кара-Суу ооруканасы, Ош аэропортунун ирригациясы."
+ },
+ "Алайский район": {
+  "en": "Alay District",
+  "de": "Rajon Alai",
+  "ky": "Алай району"
+ },
+ "Кровля АВК аэропорта Ош, детсад и футбольное поле в Алайском районе.": {
+  "en": "Terminal roof at Osh Airport, kindergarten and football pitch in Alay District.",
+  "de": "Dach des Terminals am Flughafen Osch, Kindergarten und Fußballplatz im Rajon Alai.",
+  "ky": "Ош аэропортунун аэровокзалынын чатыры, Алай районундагы бала бакча жана футбол талаасы."
+ },
+ "Вода и спорт": {
+  "en": "Water and sports",
+  "de": "Wasser und Sport",
+  "ky": "Суу жана спорт"
+ },
+ "Спорткомплекс Муркут, скважина Кок-Жар, центральный канал Бужум.": {
+  "en": "Murkut sports complex, Kok-Zhar well, Buzhum central canal.",
+  "de": "Sportkomplex Murkut, Brunnen Kök-Dschar, Hauptkanal Budschum.",
+  "ky": "Муркут спорт комплекси, Көк-Жар скважинасы, Бужум борбордук каналы."
+ },
+ "Проект АБР": {
+  "en": "ADB project",
+  "de": "ADB-Projekt",
+  "ky": "АӨБ долбоору"
+ },
+ "Капремонт ЛЭП Кызыл-Кыя и Баткен по проекту Азиатского банка развития, аэропорт Баткен.": {
+  "en": "Major repair of the Kyzyl-Kiya and Batken power lines under an Asian Development Bank project, Batken Airport.",
+  "de": "Generalsanierung der Stromleitungen Kysyl-Kija und Batken in einem Projekt der Asiatischen Entwicklungsbank, Flughafen Batken.",
+  "ky": "Азия өнүктүрүү банкынын долбоору боюнча Кызыл-Кыя жана Баткен электр чубалгыларын капиталдык оңдоо, Баткен аэропорту."
+ },
+ "Очистные сооружения": {
+  "en": "Treatment plants",
+  "de": "Kläranlagen",
+  "ky": "Тазалоочу курулмалар"
+ },
+ "КОС в Узгене на 2 400 м³/сут, производственный цех 992 м² в Нарынской области.": {
+  "en": "2,400 m³/day treatment plant in Uzgen, 992 m² production workshop in Naryn Region.",
+  "de": "Kläranlage in Usgen mit 2.400 m³/Tag, Produktionshalle mit 992 m² im Gebiet Naryn.",
+  "ky": "Өзгөндө суткасына 2 400 м³ КОС, Нарын облусунда 992 м² өндүрүш цехи."
+ },
+ "РУКОВОДСТВО": {
+  "en": "MANAGEMENT",
+  "de": "FÜHRUNG",
+  "ky": "ЖЕТЕКЧИЛИК"
+ },
+ "Команда": {
+  "en": "Management",
+  "de": "Unser",
+  "ky": "Башкаруу"
+ },
+ "управления": {
+  "en": "team",
+  "de": "Führungsteam",
+  "ky": "командасы"
+ },
+ "Бектаева Ырыс Жамгырчыевна": {
+  "en": "Yrys Zhamgyrchyevna Bektaeva",
+  "de": "Yrys Zhamgyrchyevna Bektaeva",
+  "ky": "Бектаева Ырыс Жамгырчыевна"
+ },
+ "Генеральный директор": {
+  "en": "General Director",
+  "de": "CEO",
+  "ky": "Башкы директор"
+ },
+ "ФИО": {
+  "en": "Full name",
+  "de": "Name",
+  "ky": "Аты-жөнү"
+ },
+ "Должность": {
+  "en": "Position",
+  "de": "Position",
+  "ky": "Кызматы"
+ },
+ "Документы и сертификаты": {
+  "en": "Documents and certificates",
+  "de": "Dokumente und Zertifikate",
+  "ky": "Документтер жана сертификаттар"
+ },
+ "Продукты и услуги": {
+  "en": "Products and services",
+  "de": "Produkte und Leistungen",
+  "ky": "Продукттар жана кызматтар"
+ },
+ "Восемь продуктов SBG: гражданское и промышленное строительство, вода и стоки, гидротехника, энергетика, дороги, проектирование, стройматериалы.": {
+  "en": "Eight SBG products: civil and industrial construction, water and wastewater, hydraulic engineering, energy, roads, design and building materials.",
+  "de": "Acht Leistungen von SBG: Hoch- und Industriebau, Wasser und Abwasser, Wasserbau, Energie, Straßen, Planung, Baustoffe.",
+  "ky": "SBGнин сегиз продуктусу: жарандык жана өнөр жай курулушу, суу жана саркынды суулар, гидротехника, энергетика, жолдор, долбоорлоо, курулуш материалдары."
+ },
+ "и услуги": {
+  "en": "and services",
+  "de": "und Services",
+  "ky": "жана кызматтар"
+ },
+ "Проектируем и строим здания, дороги и инженерные сети. Поставляем камень и нерудные материалы с собственного завода.": {
+  "en": "We design and build buildings, roads and utility networks. We supply stone and aggregates from our own plant.",
+  "de": "Wir planen und bauen Gebäude, Straßen und Versorgungsnetze. Naturstein und mineralische Rohstoffe liefern wir aus dem eigenen Werk.",
+  "ky": "Имараттарды, жолдорду жана инженердик тармактарды долбоорлоп, курабыз. Өз заводубуздан таш жана рудалык эмес материалдарды жеткиребиз."
+ },
+ "Гражданское": {
+  "en": "Civil",
+  "de": "Hochbau",
+  "ky": "Жарандык"
+ },
+ "Промышленное": {
+  "en": "Industrial",
+  "de": "Industriebau",
+  "ky": "Өнөр жай"
+ },
+ "Вода и стоки": {
+  "en": "Water and wastewater",
+  "de": "Wasser und Abwasser",
+  "ky": "Суу жана саркынды суу"
+ },
+ "Дороги": {
+  "en": "Roads",
+  "de": "Straßen",
+  "ky": "Жолдор"
+ },
+ "Гражданское и административное строительство": {
+  "en": "Civil and administrative construction",
+  "de": "Hochbau und Verwaltungsgebäude",
+  "ky": "Жарандык жана административдик курулуш"
+ },
+ "Строительство, перепрофилирование и капремонт общественных зданий.": {
+  "en": "Construction, conversion and major repair of public buildings.",
+  "de": "Neubau, Umnutzung und Generalsanierung öffentlicher Gebäude.",
+  "ky": "Коомдук имараттарды куруу, башка багытка ылайыкташтыруу жана капиталдык оңдоо."
+ },
+ "ПРИМЕРЫ РАБОТ": {
+  "en": "EXAMPLES",
+  "de": "BEISPIELE",
+  "ky": "ИШТЕРДИН ҮЛГҮЛӨРҮ"
+ },
+ "Корпус школы им. М. Ботобекова в селе Кароол и Центр молодёжи в Пахта-Абаде.": {
+  "en": "M. Botobekov school building in Karool village and the Youth Centre in Pakhta-Abad.",
+  "de": "Schulgebäude M. Botobekow im Dorf Karool und Jugendzentrum in Pachta-Abad.",
+  "ky": "Кароол айылындагы М. Ботобеков атындагы мектептин корпусу жана Пахта-Абаддагы Жаштар борбору."
+ },
+ "Смотреть объекты": {
+  "en": "View projects",
+  "de": "Projekte ansehen",
+  "ky": "Объекттерди көрүү"
+ },
+ "Строительство цехов, складов и производственных комплексов.": {
+  "en": "Construction of workshops, warehouses and production facilities.",
+  "de": "Bau von Werkhallen, Lagern und Produktionskomplexen.",
+  "ky": "Цехтерди, кампаларды жана өндүрүш комплекстерин куруу."
+ },
+ "Цех площадью 992 м² в Нарынской области и цех железобетонных опор в Таласе.": {
+  "en": "A 992 m² workshop in Naryn Region and a reinforced concrete pole workshop in Talas.",
+  "de": "Eine Halle mit 992 m² im Gebiet Naryn und eine Werkhalle für Stahlbetonmasten in Talas.",
+  "ky": "Нарын облусундагы 992 м² цех жана Таластагы темир-бетон мамылар цехи."
+ },
+ "Водоснабжение, водоотведение и очистка сточных вод": {
+  "en": "Water supply, sewerage and wastewater treatment",
+  "de": "Wasserversorgung, Kanalisation und Abwasserreinigung",
+  "ky": "Суу менен камсыздоо, саркынды сууну чыгаруу жана тазалоо"
+ },
+ "Водозаборы, канализационные сети и очистные сооружения.": {
+  "en": "Water intakes, sewer networks and treatment plants.",
+  "de": "Wasserfassungen, Kanalnetze und Kläranlagen.",
+  "ky": "Суу алуучу курулмалар, канализация тармактары жана тазалоочу курулмалар."
+ },
+ "Станция в Узгене мощностью 2 400 м³ в сутки и канализационная сеть в селе Тюп.": {
+  "en": "A 2,400 m³ per day plant in Uzgen and a sewer network in Tyup village.",
+  "de": "Kläranlage in Usgen mit 2.400 m³ pro Tag und Kanalnetz im Dorf Tüp.",
+  "ky": "Өзгөндөгү суткасына 2 400 м³ кубаттуулуктагы станция жана Түп айылындагы канализация тармагы."
+ },
+ "Подробнее о продукте": {
+  "en": "More about this product",
+  "de": "Mehr zu dieser Leistung",
+  "ky": "Продукт жөнүндө толугураак"
+ },
+ "Гидротехника и инженерная защита территорий": {
+  "en": "Hydraulic engineering and land protection",
+  "de": "Wasserbau und Schutz von Geländen",
+  "ky": "Гидротехника жана аймактарды инженердик коргоо"
+ },
+ "Водоотвод, ирригация, дренаж и укрепление склонов.": {
+  "en": "Drainage channels, irrigation, land drainage and slope stabilisation.",
+  "de": "Wasserableitung, Bewässerung, Drainage und Hangsicherung.",
+  "ky": "Сууну буруу, ирригация, дренаж жана эңкейиштерди бекемдөө."
+ },
+ "Канал в Узгенском районе и ирригационная система аэропорта Ош.": {
+  "en": "A canal in Uzgen District and the irrigation system at Osh Airport.",
+  "de": "Kanal im Rajon Usgen und Bewässerungssystem am Flughafen Osch.",
+  "ky": "Өзгөн районундагы канал жана Ош аэропортунун ирригация системасы."
+ },
+ "Энергетическая инфраструктура": {
+  "en": "Energy infrastructure",
+  "de": "Energieinfrastruktur",
+  "ky": "Энергетикалык инфраструктура"
+ },
+ "Реконструкция зданий РЭС, ремонт линий электропередачи.": {
+  "en": "Reconstruction of district power grid buildings, repair of power lines.",
+  "de": "Sanierung von Gebäuden der Netzbetriebe, Reparatur von Stromleitungen.",
+  "ky": "РЭС имараттарын реконструкциялоо, электр чубалгыларын оңдоо."
+ },
+ "Административные здания Жумгальского и Чаткальского РЭС.": {
+  "en": "Office buildings of the Zhumgal and Chatkal district power grids.",
+  "de": "Verwaltungsgebäude der Netzbetriebe Dschumgal und Tschatkal.",
+  "ky": "Жумгал жана Чаткал РЭСтеринин административдик имараттары."
+ },
+ "Дороги, бетонирование и благоустройство": {
+  "en": "Roads, concrete works and landscaping",
+  "de": "Straßen, Betonarbeiten und Außenanlagen",
+  "ky": "Жолдор, бетондоо жана абаттандыруу"
+ },
+ "Асфальтирование дорог и бетонирование площадок для грузового транспорта.": {
+  "en": "Road paving and concrete yards for trucks.",
+  "de": "Asphaltierung von Straßen und Betonflächen für Lkw.",
+  "ky": "Жолдорду асфальттоо жана жүк ташуучу унаалар үчүн аянттарды бетондоо."
+ },
+ "Площадка на СВХ «Кант» и дорога в аэропорту Баткена.": {
+  "en": "The yard at the Kant customs warehouse and the road at Batken Airport.",
+  "de": "Stellfläche am Zolllager Kant und Straße am Flughafen Batken.",
+  "ky": "«Кант» убактылуу сактоо кампасындагы аянт жана Баткен аэропортундагы жол."
+ },
+ "Проектирование и инженерные решения": {
+  "en": "Design and engineering solutions",
+  "de": "Planung und technische Lösungen",
+  "ky": "Долбоорлоо жана инженердик чечимдер"
+ },
+ "Проектная и рабочая документация, технический надзор и сопровождение стройки.": {
+  "en": "Design and working documentation, technical supervision and construction support.",
+  "de": "Entwurfs- und Ausführungsplanung, Bauüberwachung und Baubegleitung.",
+  "ky": "Долбоордук жана жумушчу документтер, техникалык көзөмөл жана курулушту коштоо."
+ },
+ "О ПРОДУКТЕ": {
+  "en": "ABOUT THE PRODUCT",
+  "de": "ZUR LEISTUNG",
+  "ky": "ПРОДУКТ ЖӨНҮНДӨ"
+ },
+ "В отделе 14 инженеров. Для сложных объектов привлекаем три проектные организации.": {
+  "en": "The department has 14 engineers. For complex projects we bring in three design firms.",
+  "de": "In der Abteilung arbeiten 14 Ingenieure. Bei komplexen Projekten ziehen wir drei Planungsbüros hinzu.",
+  "ky": "Бөлүмдө 14 инженер бар. Татаал объекттерге үч долбоордук уюмду тартабыз."
+ },
+ "Отправить запрос": {
+  "en": "Send a request",
+  "de": "Anfrage senden",
+  "ky": "Суроо-талап жөнөтүү"
+ },
+ "Производство строительных материалов": {
+  "en": "Production of building materials",
+  "de": "Herstellung von Baustoffen",
+  "ky": "Курулуш материалдарын өндүрүү"
+ },
+ "Добыча и обработка гранита, мрамора, оникса и травертина.": {
+  "en": "Quarrying and processing of granite, marble, onyx and travertine.",
+  "de": "Abbau und Verarbeitung von Granit, Marmor, Onyx und Travertin.",
+  "ky": "Гранит, мрамор, оникс жана травертин казып алуу жана иштетүү."
+ },
+ "Поставляем камень и нерудные материалы с собственного завода.": {
+  "en": "We supply stone and aggregates from our own plant.",
+  "de": "Wir liefern Naturstein und mineralische Rohstoffe aus dem eigenen Werk.",
+  "ky": "Өз заводубуздан таш жана рудалык эмес материалдарды жеткиребиз."
+ },
+ "Обсудим": {
+  "en": "Let's discuss",
+  "de": "Sprechen wir",
+  "ky": "Долбооруңузду"
+ },
+ "ваш проект?": {
+  "en": "your project",
+  "de": "über Ihr Projekt",
+  "ky": "талкуулайлыбы?"
+ },
+ "Проектируем и строим системы подачи воды, канализации и очистки стоков для городов, сёл и предприятий Кыргызстана.": {
+  "en": "We design and build water supply, sewerage and wastewater treatment systems for towns, villages and businesses in Kyrgyzstan.",
+  "de": "Wir planen und bauen Systeme für Wasserversorgung, Kanalisation und Abwasserreinigung für Städte, Dörfer und Betriebe in Kirgisistan.",
+  "ky": "Кыргызстандын шаарлары, айылдары жана ишканалары үчүн суу берүү, канализация жана саркынды сууларды тазалоо системаларын долбоорлоп, курабыз."
+ },
+ "Водоснабжение и очистка стоков": {
+  "en": "Water supply and wastewater treatment",
+  "de": "Wasserversorgung und Abwasserreinigung",
+  "ky": "Суу менен камсыздоо жана саркынды сууларды тазалоо"
+ },
+ "Водоснабжение": {
+  "en": "Water supply",
+  "de": "Wasserversorgung",
+  "ky": "Суу менен камсыздоо"
+ },
+ "и очистка стоков": {
+  "en": "and wastewater treatment",
+  "de": "und Abwasserreinigung",
+  "ky": "жана сууну тазалоо"
+ },
+ "Для городов, сёл и предприятий проектируем и строим системы подачи воды, канализации и очистки стоков.": {
+  "en": "We design and build water supply, sewerage and wastewater treatment systems for towns, villages and businesses.",
+  "de": "Für Städte, Dörfer und Betriebe planen und bauen wir Systeme für Wasserversorgung, Kanalisation und Abwasserreinigung.",
+  "ky": "Шаарлар, айылдар жана ишканалар үчүн суу берүү, канализация жана саркынды сууларды тазалоо системаларын долбоорлоп, курабыз."
+ },
+ "Обсудить систему": {
+  "en": "Discuss a system",
+  "de": "System besprechen",
+  "ky": "Системаны талкуулоо"
+ },
+ "Кейс Узгена": {
+  "en": "Uzgen case",
+  "de": "Projekt Usgen",
+  "ky": "Өзгөн долбоору"
+ },
+ "ЗАДАЧИ ЗАКАЗЧИКОВ": {
+  "en": "CLIENT NEEDS",
+  "de": "AUFGABEN UNSERER KUNDEN",
+  "ky": "КАРДАРЛАРДЫН МАСЕЛЕЛЕРИ"
+ },
+ "Что нужно": {
+  "en": "What needs",
+  "de": "Was ist",
+  "ky": "Эмне"
+ },
+ "сделать?": {
+  "en": "to be done?",
+  "de": "zu tun?",
+  "ky": "кылуу керек?"
+ },
+ "Обеспечить подачу воды": {
+  "en": "Provide a water supply",
+  "de": "Wasserversorgung sichern",
+  "ky": "Суу менен камсыз кылуу"
+ },
+ "Бурим водозаборные скважины и строим сети водоснабжения. Пример — скважина в селе Кок-Жар.": {
+  "en": "We drill water wells and build supply networks. Example: the well in Kok-Zhar village.",
+  "de": "Wir bohren Brunnen und bauen Versorgungsnetze. Beispiel: der Brunnen im Dorf Kök-Dschar.",
+  "ky": "Суу скважиналарын бургулап, суу түтүк тармактарын курабыз. Мисалы, Көк-Жар айылындагы скважина."
+ },
+ "Подключить объект к канализации": {
+  "en": "Connect a site to the sewer",
+  "de": "Objekt an die Kanalisation anschließen",
+  "ky": "Объектти канализацияга кошуу"
+ },
+ "Прокладываем канализационные сети. В селе Тюп построили сеть для отвода сточных вод.": {
+  "en": "We lay sewer networks. In Tyup village we built a network for wastewater collection.",
+  "de": "Wir verlegen Kanalnetze. Im Dorf Tüp haben wir ein Netz zur Abwasserableitung gebaut.",
+  "ky": "Канализация тармактарын тартабыз. Түп айылында саркынды сууларды чыгаруучу тармак курдук."
+ },
+ "Построить или обновить очистную станцию": {
+  "en": "Build or upgrade a treatment plant",
+  "de": "Kläranlage bauen oder modernisieren",
+  "ky": "Тазалоочу станцияны куруу же жаңылоо"
+ },
+ "Подбираем схему очистки под объём и состав стоков, монтируем оборудование.": {
+  "en": "We select a treatment process for the volume and composition of the wastewater and install the equipment.",
+  "de": "Wir wählen das Verfahren passend zu Menge und Zusammensetzung des Abwassers und montieren die Anlagen.",
+  "ky": "Саркынды суунун көлөмүнө жана курамына жараша тазалоо схемасын тандап, жабдууну монтаждайбыз."
+ },
+ "Команда SBG на очистной станции": {
+  "en": "SBG team at a treatment plant",
+  "de": "SBG-Team auf der Kläranlage",
+  "ky": "SBG командасы тазалоочу станцияда"
+ },
+ "Узген, 2024–2025": {
+  "en": "Uzgen, 2024–2025",
+  "de": "Usgen, 2024–2025",
+  "ky": "Өзгөн, 2024–2025"
+ },
+ "Городская канализационно-очистная станция": {
+  "en": "Municipal wastewater treatment plant",
+  "de": "Kommunale Kläranlage",
+  "ky": "Шаардык канализация-тазалоо станциясы"
+ },
+ "РЕАЛИЗОВАННЫЙ ПРОЕКТ": {
+  "en": "COMPLETED PROJECT",
+  "de": "REALISIERTES PROJEKT",
+  "ky": "ИШКЕ АШКАН ДОЛБООР"
+ },
+ "м³ стоков в сутки": {
+  "en": "m³ of wastewater per day",
+  "de": "m³ Abwasser pro Tag",
+  "ky": "м³ саркынды суу суткасына"
+ },
+ "В 2024–2025 годах построили городскую канализационно-очистную станцию. В карточке объекта — параметры проекта и состав работ.": {
+  "en": "We built the municipal wastewater treatment plant in 2024–2025. The project page lists its parameters and scope of work.",
+  "de": "2024–2025 haben wir die kommunale Kläranlage gebaut. Auf der Projektseite finden Sie Kenndaten und Leistungsumfang.",
+  "ky": "2024–2025-жылдары шаардык канализация-тазалоо станциясын курдук. Объекттин барагында долбоордун параметрлери жана иштердин курамы бар."
+ },
+ "Смотреть кейс": {
+  "en": "View the case",
+  "de": "Projekt ansehen",
+  "ky": "Долбоорду көрүү"
+ },
+ "ОБОРУДОВАНИЕ": {
+  "en": "EQUIPMENT",
+  "de": "ANLAGENTECHNIK",
+  "ky": "ЖАБДУУЛАР"
+ },
+ "Какие задачи решает": {
+  "en": "What the equipment",
+  "de": "Was die Technik",
+  "ky": "Жабдуулар кандай"
+ },
+ "оборудование": {
+  "en": "does",
+  "de": "leistet",
+  "ky": "маселелерди чечет"
+ },
+ "Механическая очистка сточных вод и обезвоживание осадка.": {
+  "en": "Mechanical wastewater treatment and sludge dewatering.",
+  "de": "Mechanische Abwasserreinigung und Schlammentwässerung.",
+  "ky": "Саркынды сууларды механикалык тазалоо жана чөкмөнү суусуздандыруу."
+ },
+ "Сбор дождевой воды, резервуары и локальная очистка.": {
+  "en": "Rainwater harvesting, tanks and on-site treatment.",
+  "de": "Regenwassernutzung, Tanks und dezentrale Klärtechnik.",
+  "ky": "Жамгыр суусун чогултуу, резервуарлар жана жергиликтүү тазалоо."
+ },
+ "Насосы для подачи и отвода воды, измерение расхода.": {
+  "en": "Pumps for water supply and drainage, flow measurement.",
+  "de": "Pumpen für Wasserversorgung und Entwässerung, Durchflussmessung.",
+  "ky": "Суу берүүчү жана чыгаруучу насостор, суунун чыгымын өлчөө."
+ },
+ "ПОДГОТОВКА ЗАЯВКИ": {
+  "en": "PREPARING A REQUEST",
+  "de": "ANFRAGE VORBEREITEN",
+  "ky": "АРЫЗДЫ ДАЯРДОО"
+ },
+ "Что сообщить": {
+  "en": "What to tell",
+  "de": "Welche Angaben",
+  "ky": "Инженерге эмнени"
+ },
+ "инженеру": {
+  "en": "the engineer",
+  "de": "wir brauchen",
+  "ky": "билдирүү керек"
+ },
+ "Место и тип объекта": {
+  "en": "Location and type of facility",
+  "de": "Standort und Art des Objekts",
+  "ky": "Объекттин орду жана түрү"
+ },
+ "Укажите населённый пункт и назначение объекта. Отметьте, нужна новая система или реконструкция.": {
+  "en": "Name the town or village and the purpose of the facility. Note whether you need a new system or a reconstruction.",
+  "de": "Nennen Sie Ort und Zweck des Objekts und ob es um einen Neubau oder eine Sanierung geht.",
+  "ky": "Калктуу конушту жана объекттин багытын жазыңыз. Жаңы система же реконструкция керектигин белгилеңиз."
+ },
+ "Расход и состав воды": {
+  "en": "Water flow and composition",
+  "de": "Menge und Zusammensetzung des Wassers",
+  "ky": "Суунун чыгымы жана курамы"
+ },
+ "Если есть данные, укажите объём в м³ за сутки и приложите анализ стоков.": {
+  "en": "If you have the data, state the volume in m³ per day and attach a wastewater analysis.",
+  "de": "Falls vorhanden, nennen Sie die Menge in m³ pro Tag und legen Sie eine Abwasseranalyse bei.",
+  "ky": "Маалымат болсо, көлөмүн суткасына м³ менен жазып, саркынды суунун анализин тиркеңиз."
+ },
+ "Материалы по площадке": {
+  "en": "Site documents",
+  "de": "Unterlagen zum Grundstück",
+  "ky": "Аянт боюнча материалдар"
+ },
+ "План участка, технические условия и схема сетей помогут уточнить объём работ.": {
+  "en": "A site plan, technical conditions and a network layout will help define the scope of work.",
+  "de": "Lageplan, technische Anschlussbedingungen und Netzplan helfen, den Umfang zu bestimmen.",
+  "ky": "Участоктун планы, техникалык шарттар жана тармактардын схемасы иштердин көлөмүн тактоого жардам берет."
+ },
+ "Нет исходных данных?": {
+  "en": "No initial data?",
+  "de": "Keine Ausgangsdaten?",
+  "ky": "Баштапкы маалымат жокпу?"
+ },
+ "Начните с описания объекта — инженер подскажет, какие данные собрать.": {
+  "en": "Start by describing the facility. An engineer will tell you what data to collect.",
+  "de": "Beginnen Sie mit einer Beschreibung des Objekts. Ein Ingenieur sagt Ihnen, welche Daten nötig sind.",
+  "ky": "Объектти сүрөттөөдөн баштаңыз, кандай маалымат чогултуу керектигин инженер айтып берет."
+ },
+ "водоснабжения": {
+  "en": "for water supply",
+  "de": "für die Wasserversorgung",
+  "ky": "суу менен камсыздоо боюнча"
+ },
+ "Объекты SBG: очистные сооружения, производственные здания, дороги, аэродромы и энергетика по всему Кыргызстану.": {
+  "en": "SBG projects: treatment plants, industrial buildings, roads, airfields and energy across Kyrgyzstan.",
+  "de": "SBG-Projekte: Kläranlagen, Industriegebäude, Straßen, Flugplätze und Energie in ganz Kirgisistan.",
+  "ky": "SBG объекттери: бүт Кыргызстан боюнча тазалоочу курулмалар, өндүрүш имараттары, жолдор, аэродромдор жана энергетика."
+ },
+ "Городские сети, производственные здания, дороги и энергетика. Посмотрите, какую задачу решала команда на каждом объекте.": {
+  "en": "City networks, industrial buildings, roads and energy. See what the team solved on each project.",
+  "de": "Städtische Netze, Industriegebäude, Straßen und Energie. Sehen Sie, welche Aufgabe das Team jeweils gelöst hat.",
+  "ky": "Шаардык тармактар, өндүрүш имараттары, жолдор жана энергетика. Ар бир объектте команда кандай маселени чечкенин көрүңүз."
+ },
+ "Фильтр по направлениям": {
+  "en": "Filter by area of work",
+  "de": "Nach Bereich filtern",
+  "ky": "Багыттар боюнча чыпка"
+ },
+ "Все проекты": {
+  "en": "All projects",
+  "de": "Alle Projekte",
+  "ky": "Бардык долбоорлор"
+ },
+ "Промышленность": {
+  "en": "Industry",
+  "de": "Industrie",
+  "ky": "Өнөр жай"
+ },
+ "Узген, Ошская область": {
+  "en": "Uzgen, Osh Region",
+  "de": "Usgen, Gebiet Osch",
+  "ky": "Өзгөн, Ош облусу"
+ },
+ "Станция для городских стоков мощностью 2 400 м³ в сутки.": {
+  "en": "A municipal wastewater plant with a capacity of 2,400 m³ per day.",
+  "de": "Kommunale Kläranlage mit einer Kapazität von 2.400 m³ pro Tag.",
+  "ky": "Суткасына 2 400 м³ кубаттуулуктагы шаардык саркынды суулар станциясы."
+ },
+ "Склад «Кант»": {
+  "en": "Kant warehouse",
+  "de": "Lager Kant",
+  "ky": "«Кант» кампасы"
+ },
+ "Чуйская область, транспорт": {
+  "en": "Chuy Region, transport",
+  "de": "Gebiet Tschüi, Transport",
+  "ky": "Чүй облусу, транспорт"
+ },
+ "Талас, промышленность": {
+  "en": "Talas, industry",
+  "de": "Talas, Industrie",
+  "ky": "Талас, өнөр жай"
+ },
+ "Аэропорт Баткен": {
+  "en": "Batken Airport",
+  "de": "Flughafen Batken",
+  "ky": "Баткен аэропорту"
+ },
+ "Баткен: спецгараж, асфальт, благоустройство": {
+  "en": "Batken: vehicle garage, asphalt, landscaping",
+  "de": "Batken: Fahrzeughalle, Asphalt, Außenanlagen",
+  "ky": "Баткен: атайын гараж, асфальт, абаттандыруу"
+ },
+ "Водоотводный канал": {
+  "en": "Drainage canal",
+  "de": "Entwässerungskanal",
+  "ky": "Суу буруучу канал"
+ },
+ "Узгенский район, оползнеопасный участок": {
+  "en": "Uzgen District, landslide-prone area",
+  "de": "Rajon Usgen, erdrutschgefährdetes Gebiet",
+  "ky": "Өзгөн району, көчкү коркунучу бар участок"
+ },
+ "Линии электропередачи": {
+  "en": "Power lines",
+  "de": "Stromleitungen",
+  "ky": "Электр чубалгылары"
+ },
+ "Кызыл-Кыя и Баткен, проект АБР": {
+  "en": "Kyzyl-Kiya and Batken, ADB project",
+  "de": "Kysyl-Kija und Batken, ADB-Projekt",
+  "ky": "Кызыл-Кыя жана Баткен, АӨБ долбоору"
+ },
+ "По этому направлению объекты скоро появятся. Примеры работ по областям — ниже.": {
+  "en": "Projects in this area will be added soon. See examples by region below.",
+  "de": "Projekte in diesem Bereich folgen in Kürze. Beispiele nach Gebieten finden Sie unten.",
+  "ky": "Бул багыт боюнча объекттер жакында кошулат. Облустар боюнча иштердин үлгүлөрү төмөндө."
+ },
+ "Показать ещё объекты": {
+  "en": "Show more projects",
+  "de": "Weitere Projekte zeigen",
+  "ky": "Дагы объекттерди көрсөтүү"
+ },
+ "ПО РЕГИОНАМ": {
+  "en": "BY REGION",
+  "de": "NACH REGIONEN",
+  "ky": "АЙМАКТАР БОЮНЧА"
+ },
+ "Примеры работ": {
+  "en": "Project examples",
+  "de": "Projektbeispiele",
+  "ky": "Ар бир облустагы"
+ },
+ "ОБЪЕКТ": {
+  "en": "PROJECT",
+  "de": "PROJEKT",
+  "ky": "ОБЪЕКТ"
+ },
+ "ОБЛАСТЬ": {
+  "en": "REGION",
+  "de": "GEBIET",
+  "ky": "ОБЛУС"
+ },
+ "НАПРАВЛЕНИЕ": {
+  "en": "AREA OF WORK",
+  "de": "BEREICH",
+  "ky": "БАГЫТ"
+ },
+ "Корпус школы им. М. Ботобекова в селе Кароол": {
+  "en": "M. Botobekov school building in Karool village",
+  "de": "Schulgebäude M. Botobekow im Dorf Karool",
+  "ky": "Кароол айылындагы М. Ботобеков атындагы мектептин корпусу"
+ },
+ "Производственный цех площадью 992 м²": {
+  "en": "992 m² production workshop",
+  "de": "Produktionshalle mit 992 m²",
+  "ky": "992 м² өндүрүш цехи"
+ },
+ "Водоотведение": {
+  "en": "Sewerage",
+  "de": "Kanalisation",
+  "ky": "Канализация"
+ },
+ "Административное здание Сузакского энергосбыта": {
+  "en": "Suzak electricity supply office building",
+  "de": "Verwaltungsgebäude des Stromversorgers Susak",
+  "ky": "Сузак энергосбытынын административдик имараты"
+ },
+ "Цех железобетонных опор в Таласе": {
+  "en": "Reinforced concrete pole workshop in Talas",
+  "de": "Werkhalle für Stahlbetonmasten in Talas",
+  "ky": "Таластагы темир-бетон мамылар цехи"
+ },
+ "Площадка для большегрузов на СВХ «Кант»": {
+  "en": "Heavy truck yard at the Kant customs warehouse",
+  "de": "Lkw-Stellfläche am Zolllager Kant",
+  "ky": "«Кант» убактылуу сактоо кампасындагы оор жүк унаалар аянты"
+ },
+ "Дорожное строительство": {
+  "en": "Road construction",
+  "de": "Straßenbau",
+  "ky": "Жол курулушу"
+ },
+ "Центральный канал в селе Бужум": {
+  "en": "Central canal in Buzhum village",
+  "de": "Hauptkanal im Dorf Budschum",
+  "ky": "Бужум айылындагы борбордук канал"
+ },
+ "Обсудим ваш проект?": {
+  "en": "Shall we discuss your project?",
+  "de": "Sprechen wir über Ihr Projekt?",
+  "ky": "Долбооруңузду талкуулайлыбы?"
+ },
+ "Пришлите описание объекта или техническое задание. Инженер SBG уточнит, какие данные нужны для расчёта.": {
+  "en": "Send us a project description or technical specification. An SBG engineer will tell you what data is needed for an estimate.",
+  "de": "Senden Sie uns eine Projektbeschreibung oder das Lastenheft. Ein SBG-Ingenieur klärt, welche Daten für die Kalkulation nötig sind.",
+  "ky": "Объекттин сүрөттөмөсүн же техникалык тапшырманы жөнөтүңүз. Эсептөө үчүн кандай маалымат керектигин SBG инженери тактайт."
+ },
+ "Кейс SBG: городская канализационно-очистная станция в Узгене мощностью 2 400 м³ в сутки, 2024–2025.": {
+  "en": "SBG case: the municipal wastewater treatment plant in Uzgen with a capacity of 2,400 m³ per day, 2024–2025.",
+  "de": "SBG-Projekt: kommunale Kläranlage in Usgen mit einer Kapazität von 2.400 m³ pro Tag, 2024–2025.",
+  "ky": "SBG долбоору: Өзгөндөгү суткасына 2 400 м³ кубаттуулуктагы шаардык канализация-тазалоо станциясы, 2024–2025."
+ },
+ "в Узгене": {
+  "en": "in Uzgen",
+  "de": "in Usgen",
+  "ky": "Өзгөндө"
+ },
+ "Для городской канализационной сети SBG построила станцию очистки сточных вод.": {
+  "en": "SBG built a wastewater treatment plant for the city sewer network.",
+  "de": "Für das städtische Kanalnetz hat SBG eine Kläranlage gebaut.",
+  "ky": "Шаардык канализация тармагы үчүн SBG саркынды сууларды тазалоочу станция курду."
+ },
+ "Обсудить похожий объект": {
+  "en": "Discuss a similar project",
+  "de": "Ähnliches Projekt besprechen",
+  "ky": "Ушундай объектти талкуулоо"
+ },
+ "2 400 м³/сутки": {
+  "en": "2,400 m³/day",
+  "de": "2.400 m³/Tag",
+  "ky": "2 400 м³/сутка"
+ },
+ "проектная мощность": {
+  "en": "design capacity",
+  "de": "Auslegungskapazität",
+  "ky": "долбоордук кубаттуулук"
+ },
+ "период строительства": {
+  "en": "construction period",
+  "de": "Bauzeit",
+  "ky": "курулуш мезгили"
+ },
+ "Узген": {
+  "en": "Uzgen",
+  "de": "Usgen",
+  "ky": "Өзгөн"
+ },
+ "ВОДНАЯ ИНФРАСТРУКТУРА": {
+  "en": "WATER INFRASTRUCTURE",
+  "de": "WASSERINFRASTRUKTUR",
+  "ky": "СУУ ИНФРАСТРУКТУРАСЫ"
+ },
+ "Что сделала": {
+  "en": "Delivered by",
+  "de": "Geleistet von",
+  "ky": "Ишти аткарган —"
+ },
+ "Задача города": {
+  "en": "The city's need",
+  "de": "Aufgabe der Stadt",
+  "ky": "Шаардын маселеси"
+ },
+ "Обеспечить очистку стоков, поступающих из городской канализации.": {
+  "en": "Treat the wastewater coming from the city sewer system.",
+  "de": "Reinigung des Abwassers aus der städtischen Kanalisation.",
+  "ky": "Шаардык канализациядан келген саркынды сууларды тазалоону камсыз кылуу."
+ },
+ "Работы": {
+  "en": "Work done",
+  "de": "Leistungen",
+  "ky": "Иштер"
+ },
+ "Построили канализационно-очистную станцию в Узгене.": {
+  "en": "We built a wastewater treatment plant in Uzgen.",
+  "de": "Wir haben in Usgen eine Kläranlage gebaut.",
+  "ky": "Өзгөндө канализация-тазалоо станциясын курдук."
+ },
+ "Результат": {
+  "en": "Result",
+  "de": "Ergebnis",
+  "ky": "Жыйынтык"
+ },
+ "Станция рассчитана на очистку 2,4 миллиона литров сточных вод в сутки.": {
+  "en": "The plant is designed to treat 2.4 million litres of wastewater per day.",
+  "de": "Die Anlage ist für 2,4 Millionen Liter Abwasser pro Tag ausgelegt.",
+  "ky": "Станция суткасына 2,4 миллион литр саркынды сууну тазалоого эсептелген."
+ },
+ "Очистная станция в Узгене с высоты": {
+  "en": "Aerial view of the Uzgen treatment plant",
+  "de": "Kläranlage Usgen aus der Luft",
+  "ky": "Өзгөндөгү тазалоочу станциянын бийиктен көрүнүшү"
+ },
+ "Станция в Узгене": {
+  "en": "The plant in Uzgen",
+  "de": "Die Anlage in Usgen",
+  "ky": "Өзгөндөгү станция"
+ },
+ "Оборудование очистной станции": {
+  "en": "Treatment plant equipment",
+  "de": "Technik der Kläranlage",
+  "ky": "Тазалоочу станциянын жабдуулары"
+ },
+ "Площадка объекта": {
+  "en": "Project site",
+  "de": "Gelände des Objekts",
+  "ky": "Объекттин аянты"
+ },
+ "ВОДОКАНАЛАМ И ПРЕДПРИЯТИЯМ": {
+  "en": "FOR WATER UTILITIES AND BUSINESSES",
+  "de": "FÜR WASSERVERSORGER UND BETRIEBE",
+  "ky": "СУУ КАНАЛДАРЫ ЖАНА ИШКАНАЛАР ҮЧҮН"
+ },
+ "Как подготовить похожий проект": {
+  "en": "How to prepare a similar project",
+  "de": "So bereiten Sie ein ähnliches Projekt vor",
+  "ky": "Ушундай долбоорду кантип даярдоо керек"
+ },
+ "Для подбора технологии понадобятся объём стоков, их состав и сведения о площадке. Собрали список исходных данных для первой консультации.": {
+  "en": "To select a technology we need the wastewater volume, its composition and site information. We have listed the initial data for a first consultation.",
+  "de": "Für die Wahl der Technologie brauchen wir Menge und Zusammensetzung des Abwassers sowie Angaben zum Gelände. Hier finden Sie die Liste der Ausgangsdaten für das erste Gespräch.",
+  "ky": "Технологияны тандоо үчүн саркынды суунун көлөмү, курамы жана аянт тууралуу маалымат керек. Биринчи консультация үчүн баштапкы маалыматтардын тизмесин түздүк."
+ },
+ "Укажите населённый пункт и предполагаемый расход воды, если он известен.": {
+  "en": "Name the town or village and the expected water flow, if known.",
+  "de": "Nennen Sie den Ort und, falls bekannt, die voraussichtliche Wassermenge.",
+  "ky": "Калктуу конушту жана белгилүү болсо, болжолдуу суу чыгымын жазыңыз."
+ },
+ "Партнёры SBG: HUBER SE, GRAF и Xylem — оборудование для очистки стоков, сбора и перекачки воды. Документы для тендеров по запросу.": {
+  "en": "SBG partners: HUBER SE, GRAF and Xylem, equipment for wastewater treatment, water collection and pumping. Tender documents on request.",
+  "de": "SBG-Partner: HUBER SE, GRAF und Xylem. Technik für Abwasserreinigung, Wassersammlung und Pumpen. Unterlagen für Ausschreibungen auf Anfrage.",
+  "ky": "SBG өнөктөштөрү: HUBER SE, GRAF жана Xylem — сууну тазалоо, чогултуу жана айдоо жабдуулары. Тендер документтери суроо боюнча."
+ },
+ "Партнёры и": {
+  "en": "Partners and",
+  "de": "Partner und",
+  "ky": "Өнөктөштөр жана"
+ },
+ "международное": {
+  "en": "international",
+  "de": "internationale",
+  "ky": "эл аралык"
+ },
+ "сотрудничество": {
+  "en": "cooperation",
+  "de": "Zusammenarbeit",
+  "ky": "кызматташтык"
+ },
+ "Работаем в сотрудничестве с топовыми производителями оборудования международного класса.": {
+  "en": "We work with leading international equipment manufacturers.",
+  "de": "Wir arbeiten mit international führenden Anlagenherstellern zusammen.",
+  "ky": "Эл аралык деңгээлдеги алдыңкы жабдуу өндүрүүчүлөр менен кызматташабыз."
+ },
+ "Подобрать оборудование": {
+  "en": "Select equipment",
+  "de": "Anlage auswählen",
+  "ky": "Жабдуу тандоо"
+ },
+ "ПОДБОР ОБОРУДОВАНИЯ": {
+  "en": "EQUIPMENT SELECTION",
+  "de": "AUSWAHL DER TECHNIK",
+  "ky": "ЖАБДУУ ТАНДОО"
+ },
+ "по задачам": {
+  "en": "by application",
+  "de": "nach Aufgabe",
+  "ky": "маселелер боюнча"
+ },
+ "Германия": {
+  "en": "Germany",
+  "de": "Deutschland",
+  "ky": "Германия"
+ },
+ "Очистка сточных вод": {
+  "en": "Wastewater treatment",
+  "de": "Abwasserreinigung",
+  "ky": "Саркынды сууларды тазалоо"
+ },
+ "Решётки и песколовки для механической очистки, установки для флотации и обезвоживания осадка.": {
+  "en": "Screens and grit traps for mechanical treatment, flotation and sludge dewatering units.",
+  "de": "Rechen und Sandfänge für die mechanische Reinigung, Anlagen für Flotation und Schlammentwässerung.",
+  "ky": "Механикалык тазалоо үчүн торлор жана кум кармагычтар, флотация жана чөкмөнү суусуздандыруу жабдуулары."
+ },
+ "Сайт производителя": {
+  "en": "Manufacturer's website",
+  "de": "Website des Herstellers",
+  "ky": "Өндүрүүчүнүн сайты"
+ },
+ "Сбор и хранение воды": {
+  "en": "Water collection and storage",
+  "de": "Wasser sammeln und speichern",
+  "ky": "Сууну чогултуу жана сактоо"
+ },
+ "Резервуары для питьевой и пожарной воды, системы сбора осадков и локальной очистки.": {
+  "en": "Tanks for drinking and firefighting water, rainwater harvesting and on-site treatment systems.",
+  "de": "Tanks für Trink- und Löschwasser, Systeme für Regenwassernutzung und dezentrale Klärtechnik.",
+  "ky": "Ичүүчү жана өрт өчүрүүчү суу резервуарлары, жаан-чачынды чогултуу жана жергиликтүү тазалоо системалары."
+ },
+ "Международная компания": {
+  "en": "International company",
+  "de": "Internationales Unternehmen",
+  "ky": "Эл аралык компания"
+ },
+ "Перекачка и учёт воды": {
+  "en": "Water pumping and metering",
+  "de": "Wasser fördern und messen",
+  "ky": "Сууну айдоо жана эсепке алуу"
+ },
+ "Насосы, приборы учёта и системы управления для водоканалов и промышленных предприятий.": {
+  "en": "Pumps, meters and control systems for water utilities and industrial plants.",
+  "de": "Pumpen, Messgeräte und Steuerungen für Wasserversorger und Industriebetriebe.",
+  "ky": "Суу каналдары жана өнөр жай ишканалары үчүн насостор, эсептегич приборлор жана башкаруу системалары."
+ },
+ "Команда SBG на очистной станции в Германии": {
+  "en": "SBG team at a treatment plant in Germany",
+  "de": "SBG-Team auf einer Kläranlage in Deutschland",
+  "ky": "SBG командасы Германиядагы тазалоочу станцияда"
+ },
+ "ОБМЕН ОПЫТОМ": {
+  "en": "SHARING EXPERIENCE",
+  "de": "ERFAHRUNGSAUSTAUSCH",
+  "ky": "ТАЖРЫЙБА АЛМАШУУ"
+ },
+ "Знакомство с технологиями в Германии": {
+  "en": "Exploring technologies in Germany",
+  "de": "Technologien in Deutschland kennenlernen",
+  "ky": "Германиядагы технологиялар менен таанышуу"
+ },
+ "Команда SBG изучила оборудование HUBER SE и Otto Graf GmbH для очистки стоков и водоснабжения.": {
+  "en": "The SBG team studied HUBER SE and Otto Graf GmbH equipment for wastewater treatment and water supply.",
+  "de": "Das SBG-Team hat Technik von HUBER SE und Otto Graf GmbH für Abwasserreinigung und Wasserversorgung kennengelernt.",
+  "ky": "SBG командасы HUBER SE жана Otto Graf GmbHнын саркынды сууну тазалоо жана суу менен камсыздоо жабдууларын изилдеди."
+ },
+ "Читать новость": {
+  "en": "Read the story",
+  "de": "Meldung lesen",
+  "ky": "Жаңылыкты окуу"
+ },
+ "ДЛЯ ЗАКУПОК И ТЕНДЕРОВ": {
+  "en": "FOR PROCUREMENT AND TENDERS",
+  "de": "FÜR EINKAUF UND AUSSCHREIBUNGEN",
+  "ky": "САТЫП АЛУУЛАР ЖАНА ТЕНДЕРЛЕР ҮЧҮН"
+ },
+ "Документы": {
+  "en": "Documents",
+  "de": "Unterlagen",
+  "ky": "Документтер"
+ },
+ "по запросу": {
+  "en": "on request",
+  "de": "auf Anfrage",
+  "ky": "суроо боюнча"
+ },
+ "Лицензии и разрешения": {
+  "en": "Licences and permits",
+  "de": "Lizenzen und Genehmigungen",
+  "ky": "Лицензиялар жана уруксаттар"
+ },
+ "Укажите вид работ и требования закупки, чтобы мы подготовили подходящий комплект.": {
+  "en": "State the type of work and procurement requirements so that we can prepare the right set.",
+  "de": "Nennen Sie Art der Arbeiten und Vergabeanforderungen, damit wir die passenden Unterlagen zusammenstellen.",
+  "ky": "Ылайыктуу топтомду даярдашыбыз үчүн иштин түрүн жана сатып алуунун талаптарын жазыңыз."
+ },
+ "Запросить": {
+  "en": "Request",
+  "de": "Anfordern",
+  "ky": "Суроо"
+ },
+ "Письма производителей": {
+  "en": "Manufacturer letters",
+  "de": "Herstellerschreiben",
+  "ky": "Өндүрүүчүлөрдүн каттары"
+ },
+ "Уточните, чьё авторизационное письмо нужно для вашего проекта.": {
+  "en": "Tell us whose authorisation letter you need for your project.",
+  "de": "Teilen Sie uns mit, von welchem Hersteller Sie ein Autorisierungsschreiben benötigen.",
+  "ky": "Долбооруңузга кимдин авторизациялык каты керектигин тактаңыз."
+ },
+ "Реквизиты компании": {
+  "en": "Company details",
+  "de": "Firmendaten",
+  "ky": "Компаниянын реквизиттери"
+ },
+ "Для подготовки договора направьте запрос от имени вашей организации.": {
+  "en": "To prepare a contract, send a request on behalf of your organisation.",
+  "de": "Für die Vertragsvorbereitung senden Sie uns eine Anfrage im Namen Ihrer Organisation.",
+  "ky": "Келишимди даярдоо үчүн уюмуңуздун атынан суроо-талап жөнөтүңүз."
+ },
+ "Новости Shirin Business Group: строительство, сдача объектов и международное сотрудничество.": {
+  "en": "Shirin Business Group news: construction, project handovers and international cooperation.",
+  "de": "Neuigkeiten von Shirin Business Group: Bau, Übergaben und internationale Zusammenarbeit.",
+  "ky": "Shirin Business Group жаңылыктары: курулуш, объекттерди тапшыруу жана эл аралык кызматташтык."
+ },
+ "ПРЕСС-ЦЕНТР": {
+  "en": "PRESS CENTRE",
+  "de": "PRESSE",
+  "ky": "ПРЕСС-БОРБОР"
+ },
+ "компании": {
+  "en": "from the company",
+  "de": "aus dem Unternehmen",
+  "ky": "компаниядан"
+ },
+ "Строительство, сдача объектов и международное сотрудничество.": {
+  "en": "Construction, project handovers and international cooperation.",
+  "de": "Bau, Übergaben und internationale Zusammenarbeit.",
+  "ky": "Курулуш, объекттерди тапшыруу жана эл аралык кызматташтык."
+ },
+ "Рубрики": {
+  "en": "Categories",
+  "de": "Rubriken",
+  "ky": "Рубрикалар"
+ },
+ "Все": {
+  "en": "All",
+  "de": "Alle",
+  "ky": "Баары"
+ },
+ "Партнёрство": {
+  "en": "Partnership",
+  "de": "Partnerschaft",
+  "ky": "Өнөктөштүк"
+ },
+ "События на объектах": {
+  "en": "On-site events",
+  "de": "Auf den Baustellen",
+  "ky": "Объекттердеги окуялар"
+ },
+ "Команда SBG изучила технологии очистки воды в Германии": {
+  "en": "SBG team studied water treatment technologies in Germany",
+  "de": "SBG-Team informierte sich in Deutschland über Technologien der Wasseraufbereitung",
+  "ky": "SBG командасы Германияда суу тазалоо технологияларын изилдеди"
+ },
+ "Руководство компании познакомилось с оборудованием HUBER SE и Otto Graf GmbH.": {
+  "en": "Company management explored HUBER SE and Otto Graf GmbH equipment.",
+  "de": "Die Unternehmensleitung lernte die Technik von HUBER SE und Otto Graf GmbH kennen.",
+  "ky": "Компаниянын жетекчилиги HUBER SE жана Otto Graf GmbH жабдуулары менен таанышты."
+ },
+ "СОБЫТИЯ НА ОБЪЕКТАХ": {
+  "en": "ON-SITE EVENTS",
+  "de": "AUF DEN BAUSTELLEN",
+  "ky": "ОБЪЕКТТЕРДЕГИ ОКУЯЛАР"
+ },
+ "о проектах": {
+  "en": "on our projects",
+  "de": "zu unseren Projekten",
+  "ky": "долбоорлор тууралуу"
+ },
+ "Завершены работы на СВХ «Кант»": {
+  "en": "Work completed at the Kant customs warehouse",
+  "de": "Arbeiten am Zolllager Kant abgeschlossen",
+  "ky": "«Кант» убактылуу сактоо кампасындагы иштер аяктады"
+ },
+ "Бригада SBG забетонировала площадку для большегрузов.": {
+  "en": "An SBG crew laid a concrete yard for heavy trucks.",
+  "de": "Ein SBG-Team betonierte die Stellfläche für schwere Lkw.",
+  "ky": "SBG бригадасы оор жүк унаалар үчүн аянтты бетондоду."
+ },
+ "Сдан производственный цех": {
+  "en": "Production workshop handed over",
+  "de": "Produktionshalle übergeben",
+  "ky": "Өндүрүш цехи тапшырылды"
+ },
+ "В новом цехе будут изготавливать железобетонные опоры для энергетической отрасли.": {
+  "en": "The new workshop will produce reinforced concrete poles for the energy industry.",
+  "de": "In der neuen Halle werden Stahlbetonmasten für die Energiewirtschaft hergestellt.",
+  "ky": "Жаңы цехте энергетика тармагы үчүн темир-бетон мамылар чыгарылат."
+ },
+ "Пахта-Абад": {
+  "en": "Pakhta-Abad",
+  "de": "Pachta-Abad",
+  "ky": "Пахта-Абад"
+ },
+ "Капремонт Центра молодёжи": {
+  "en": "Youth Centre renovation",
+  "de": "Sanierung des Jugendzentrums",
+  "ky": "Жаштар борборун капиталдык оңдоо"
+ },
+ "Команда SBG переоборудовала здание бывшего Дома культуры под Центр молодёжи.": {
+  "en": "The SBG team converted a former House of Culture into a Youth Centre.",
+  "de": "Das SBG-Team baute ein ehemaliges Kulturhaus zum Jugendzentrum um.",
+  "ky": "SBG командасы мурунку Маданият үйүнүн имаратын Жаштар борборуна ылайыктап кайра жабдыды."
+ },
+ "В этой рубрике пока нет новостей.": {
+  "en": "No news in this category yet.",
+  "de": "In dieser Rubrik gibt es noch keine Meldungen.",
+  "ky": "Бул рубрикада азырынча жаңылык жок."
+ },
+ "Руководство Shirin Business Group посетило Германию, чтобы изучить решения HUBER SE и Otto Graf GmbH.": {
+  "en": "Shirin Business Group management visited Germany to study HUBER SE and Otto Graf GmbH solutions.",
+  "de": "Die Leitung von Shirin Business Group besuchte Deutschland, um Lösungen von HUBER SE und Otto Graf GmbH kennenzulernen.",
+  "ky": "Shirin Business Group жетекчилиги HUBER SE жана Otto Graf GmbH чечимдерин изилдөө үчүн Германияга барды."
+ },
+ "Международное сотрудничество": {
+  "en": "International cooperation",
+  "de": "Internationale Zusammenarbeit",
+  "ky": "Эл аралык кызматташтык"
+ },
+ "Команда SBG изучила технологии": {
+  "en": "SBG team studied",
+  "de": "SBG-Team informierte sich über",
+  "ky": "SBG командасы Германияда"
+ },
+ "очистки воды в Германии": {
+  "en": "water treatment technologies in Germany",
+  "de": "Wasseraufbereitung in Deutschland",
+  "ky": "суу тазалоо технологияларын изилдеди"
+ },
+ "Руководство SBG на очистной станции в Германии": {
+  "en": "SBG management at a treatment plant in Germany",
+  "de": "SBG-Leitung auf einer Kläranlage in Deutschland",
+  "ky": "SBG жетекчилиги Германиядагы тазалоочу станцияда"
+ },
+ "Руководство Shirin Business Group посетило Германию, чтобы изучить решения HUBER SE и Otto Graf GmbH для водоснабжения и очистки стоков.": {
+  "en": "Shirin Business Group management visited Germany to study HUBER SE and Otto Graf GmbH solutions for water supply and wastewater treatment.",
+  "de": "Die Leitung von Shirin Business Group besuchte Deutschland, um Lösungen von HUBER SE und Otto Graf GmbH für Wasserversorgung und Abwasserreinigung kennenzulernen.",
+  "ky": "Shirin Business Group жетекчилиги суу менен камсыздоо жана саркынды сууларды тазалоо боюнча HUBER SE жана Otto Graf GmbH чечимдерин изилдөө үчүн Германияга барды."
+ },
+ "У производителей разные специализации. HUBER выпускает оборудование для механической очистки стоков и обработки осадка. GRAF разрабатывает системы сбора дождевой воды, резервуары и локальные очистные сооружения.": {
+  "en": "The manufacturers have different specialisations. HUBER makes equipment for mechanical wastewater treatment and sludge processing. GRAF develops rainwater harvesting systems, tanks and on-site treatment units.",
+  "de": "Die Hersteller haben unterschiedliche Schwerpunkte. HUBER fertigt Anlagen für die mechanische Abwasserreinigung und die Schlammbehandlung. GRAF entwickelt Systeme zur Regenwassernutzung, Tanks und dezentrale Kläranlagen.",
+  "ky": "Өндүрүүчүлөрдүн адистешүүсү ар башка. HUBER саркынды сууларды механикалык тазалоо жана чөкмөнү иштетүү жабдууларын чыгарат. GRAF жамгыр суусун чогултуу системаларын, резервуарларды жана жергиликтүү тазалоочу курулмаларды иштеп чыгат."
+ },
+ "Для SBG это часть работы над проектами в Кыргызстане. Инженеры компании подбирают оборудование для коммунальных сетей и промышленных объектов с учётом задачи заказчика.": {
+  "en": "For SBG this is part of its work on projects in Kyrgyzstan. The company's engineers select equipment for municipal networks and industrial sites to suit each client's needs.",
+  "de": "Für SBG gehört das zur Arbeit an Projekten in Kirgisistan. Die Ingenieure wählen Technik für kommunale Netze und Industrieobjekte passend zur Aufgabe des Kunden aus.",
+  "ky": "SBG үчүн бул Кыргызстандагы долбоорлордун үстүндө иштөөнүн бир бөлүгү. Компаниянын инженерлери коммуналдык тармактар жана өнөр жай объекттери үчүн жабдууну кардардын маселесине жараша тандашат."
+ },
+ "Партнёры и оборудование": {
+  "en": "Partners and equipment",
+  "de": "Partner und Technik",
+  "ky": "Өнөктөштөр жана жабдуулар"
+ },
+ "ПРОЕКТ ПО ТЕМЕ": {
+  "en": "RELATED PROJECT",
+  "de": "PASSENDES PROJEKT",
+  "ky": "ТЕМА БОЮНЧА ДОЛБООР"
+ },
+ "Очистная станция в Узгене": {
+  "en": "Treatment plant in Uzgen",
+  "de": "Kläranlage in Usgen",
+  "ky": "Өзгөндөгү тазалоочу станция"
+ },
+ "Мощность станции — 2 400 м³ в сутки. Посмотрите, какую задачу решала команда SBG.": {
+  "en": "The plant's capacity is 2,400 m³ per day. See what the SBG team solved.",
+  "de": "Die Kapazität beträgt 2.400 m³ pro Tag. Sehen Sie, welche Aufgabe das SBG-Team gelöst hat.",
+  "ky": "Станциянын кубаттуулугу суткасына 2 400 м³. SBG командасы кандай маселени чечкенин көрүңүз."
+ },
+ "Смотреть проект": {
+  "en": "View project",
+  "de": "Projekt ansehen",
+  "ky": "Долбоорду көрүү"
+ },
+ "ЧИТАЙТЕ ТАКЖЕ": {
+  "en": "READ ALSO",
+  "de": "LESEN SIE AUCH",
+  "ky": "ДАГЫ ОКУҢУЗ"
+ },
+ "Другие": {
+  "en": "Other",
+  "de": "Weitere",
+  "ky": "Башка"
+ },
+ "новости": {
+  "en": "news",
+  "de": "Meldungen",
+  "ky": "жаңылыктар"
+ },
+ "Контакты Shirin Business Group: +996 880 722 722, shirinbg@mail.ru, г. Ош, ул. Узгенская, 48. Заявка инженеру.": {
+  "en": "Shirin Business Group contacts: +996 880 722 722, shirinbg@mail.ru, 48 Uzgenskaya St., Osh. Send a request to an engineer.",
+  "de": "Kontakt Shirin Business Group: +996 880 722 722, shirinbg@mail.ru, Usgenskaja-Str. 48, Osch. Anfrage an einen Ingenieur.",
+  "ky": "Shirin Business Group байланышы: +996 880 722 722, shirinbg@mail.ru, Ош ш., Өзгөн көч., 48. Инженерге арыз."
+ },
+ "КОНТАКТЫ": {
+  "en": "CONTACTS",
+  "de": "KONTAKT",
+  "ky": "БАЙЛАНЫШ"
+ },
+ "ваш проект": {
+  "en": "your project",
+  "de": "über Ihr Projekt",
+  "ky": "талкуулайлы"
+ },
+ "СВЯЗАТЬСЯ НАПРЯМУЮ": {
+  "en": "CONTACT US DIRECTLY",
+  "de": "DIREKTER KONTAKT",
+  "ky": "ТҮЗ БАЙЛАНЫШУУ"
+ },
+ "WhatsApp и Telegram": {
+  "en": "WhatsApp and Telegram",
+  "de": "WhatsApp und Telegram",
+  "ky": "WhatsApp жана Telegram"
+ },
+ "Почта": {
+  "en": "Email",
+  "de": "E-Mail",
+  "ky": "Почта"
+ },
+ "Адрес": {
+  "en": "Address",
+  "de": "Adresse",
+  "ky": "Дарек"
+ },
+ "Кыргызстан, г. Ош, ул. Узгенская, 48": {
+  "en": "48 Uzgenskaya St., Osh, Kyrgyzstan",
+  "de": "Usgenskaja-Str. 48, Osch, Kirgisistan",
+  "ky": "Кыргызстан, Ош ш., Өзгөн көч., 48"
+ },
+ "ОсОО «Ширин Бизнес Групп»": {
+  "en": "Shirin Business Group LLC",
+  "de": "Shirin Business Group LLC",
+  "ky": "«Ширин Бизнес Групп» ЖЧК"
+ },
+ "Открыть адрес на карте": {
+  "en": "Open address on map",
+  "de": "Adresse auf der Karte öffnen",
+  "ky": "Даректи картадан ачуу"
+ },
+ "ЗАЯВКА ИНЖЕНЕРУ": {
+  "en": "REQUEST TO AN ENGINEER",
+  "de": "ANFRAGE AN EINEN INGENIEUR",
+  "ky": "ИНЖЕНЕРГЕ АРЫЗ"
+ },
+ "Расскажите": {
+  "en": "Tell us",
+  "de": "Erzählen Sie uns",
+  "ky": "Маселеңизди"
+ },
+ "о задаче": {
+  "en": "what you need",
+  "de": "von Ihrem Vorhaben",
+  "ky": "айтып бериңиз"
+ },
+ "Звёздочкой отмечены обязательные поля.": {
+  "en": "Fields marked with an asterisk are required.",
+  "de": "Mit Sternchen markierte Felder sind Pflichtfelder.",
+  "ky": "Жылдызча менен милдеттүү талаалар белгиленген."
+ },
+ "Ваше имя *": {
+  "en": "Your name *",
+  "de": "Ihr Name *",
+  "ky": "Атыңыз *"
+ },
+ "Имя и фамилия": {
+  "en": "First and last name",
+  "de": "Vor- und Nachname",
+  "ky": "Аты жана фамилиясы"
+ },
+ "Телефон *": {
+  "en": "Phone *",
+  "de": "Telefon *",
+  "ky": "Телефон *"
+ },
+ "Организация": {
+  "en": "Organisation",
+  "de": "Organisation",
+  "ky": "Уюм"
+ },
+ "Название компании или учреждения": {
+  "en": "Company or institution name",
+  "de": "Name des Unternehmens oder der Einrichtung",
+  "ky": "Компаниянын же мекеменин аталышы"
+ },
+ "Тип объекта и место строительства": {
+  "en": "Type and location of the facility",
+  "de": "Art des Objekts und Standort",
+  "ky": "Объекттин түрү жана курулуш орду"
+ },
+ "Например, очистная станция в Ошской области": {
+  "en": "For example, a treatment plant in Osh Region",
+  "de": "Zum Beispiel Kläranlage im Gebiet Osch",
+  "ky": "Мисалы, Ош облусундагы тазалоочу станция"
+ },
+ "Что нужно сделать? *": {
+  "en": "What do you need? *",
+  "de": "Was ist zu tun? *",
+  "ky": "Эмне кылуу керек? *"
+ },
+ "Опишите задачу, стадию проекта и примерные объёмы работ.": {
+  "en": "Describe the task, project stage and approximate scope of work.",
+  "de": "Beschreiben Sie Aufgabe, Projektphase und ungefähren Umfang.",
+  "ky": "Маселени, долбоордун этабын жана иштердин болжолдуу көлөмүн жазыңыз."
+ },
+ "Прикрепить файл": {
+  "en": "Attach a file",
+  "de": "Datei anhängen",
+  "ky": "Файл тиркөө"
+ },
+ "Техническое задание, чертёж или фото": {
+  "en": "Technical specification, drawing or photo",
+  "de": "Lastenheft, Zeichnung oder Foto",
+  "ky": "Техникалык тапшырма, чийме же сүрөт"
+ },
+ "Нажимая кнопку, вы соглашаетесь на обработку персональных данных.": {
+  "en": "By clicking the button you agree to the processing of your personal data.",
+  "de": "Mit dem Klick stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.",
+  "ky": "Баскычты басуу менен жеке маалыматтарыңызды иштетүүгө макул болосуз."
+ },
+ "Инженер ответит в течение 1 рабочего дня": {
+  "en": "An engineer will reply within 1 business day",
+  "de": "Ein Ingenieur antwortet innerhalb von 1 Arbeitstag",
+  "ky": "Инженер 1 жумуш күнүнүн ичинде жооп берет"
+ },
+ "ПОСЛЕ ЗАЯВКИ": {
+  "en": "AFTER YOUR REQUEST",
+  "de": "NACH DER ANFRAGE",
+  "ky": "АРЫЗДАН КИЙИН"
+ },
+ "Как пройдёт": {
+  "en": "How the first",
+  "de": "So läuft das",
+  "ky": "Биринчи консультация"
+ },
+ "первая консультация": {
+  "en": "consultation works",
+  "de": "erste Gespräch ab",
+  "ky": "кандай өтөт"
+ },
+ "Инженер свяжется с вами и уточнит задачу.": {
+  "en": "An engineer will contact you to clarify what you need.",
+  "de": "Ein Ingenieur meldet sich und klärt die Aufgabe mit Ihnen.",
+  "ky": "Инженер сиз менен байланышып, маселени тактайт."
+ },
+ "Обсудим, какие документы и данные уже есть.": {
+  "en": "We will discuss which documents and data you already have.",
+  "de": "Wir besprechen, welche Unterlagen und Daten schon vorliegen.",
+  "ky": "Кандай документтер жана маалыматтар бар экенин талкуулайбыз."
+ },
+ "Определим следующий шаг и необходимость выезда на объект.": {
+  "en": "We will agree on the next step and whether a site visit is needed.",
+  "de": "Wir legen den nächsten Schritt fest und klären, ob ein Ortstermin nötig ist.",
+  "ky": "Кийинки кадамды жана объектке баруу зарылдыгын аныктайбыз."
+ },
+ "Заявка принята": {
+  "en": "Request received",
+  "de": "Anfrage eingegangen",
+  "ky": "Арыз кабыл алынды"
+ },
+ "Спасибо, заявка принята — инженер SBG свяжется с вами в ближайшее рабочее время.": {
+  "en": "Thank you, we have received your request. An SBG engineer will contact you during the next business hours.",
+  "de": "Vielen Dank, Ihre Anfrage ist eingegangen. Ein SBG-Ingenieur meldet sich in der nächsten Geschäftszeit.",
+  "ky": "Рахмат, арызыңыз кабыл алынды. SBG инженери жакынкы жумуш убактысында сиз менен байланышат."
+ },
+ "СВЯЗЬ С ИНЖЕНЕРОМ": {
+  "en": "CONTACT WITH AN ENGINEER",
+  "de": "KONTAKT ZUM INGENIEUR",
+  "ky": "ИНЖЕНЕР МЕНЕН БАЙЛАНЫШ"
+ },
+ "Спасибо, заявка принята": {
+  "en": "Thank you, your request has been received",
+  "de": "Vielen Dank, Ihre Anfrage ist eingegangen",
+  "ky": "Рахмат, арыз кабыл алынды"
+ },
+ "Инженер SBG свяжется с вами в ближайшее рабочее время. Если хотите дополнить заявку, отправьте материалы на": {
+  "en": "An SBG engineer will contact you during the next business hours. If you would like to add anything, send your materials to",
+  "de": "Ein SBG-Ingenieur meldet sich in der nächsten Geschäftszeit. Wenn Sie etwas ergänzen möchten, senden Sie Ihre Unterlagen an",
+  "ky": "SBG инженери жакынкы жумуш убактысында сиз менен байланышат. Арызды толуктагыңыз келсе, материалдарды бул дарекке жөнөтүңүз:"
+ },
+ "На главную": {
+  "en": "Back to home",
+  "de": "Zur Startseite",
+  "ky": "Башкы бетке"
+ },
+ "Реквизиты, лицензии, сертификаты, политики и международные проекты Shirin Business Group.": {
+  "en": "Company details, licences, certificates, policies and international projects of Shirin Business Group.",
+  "de": "Firmendaten, Lizenzen, Zertifikate, Richtlinien und internationale Projekte von Shirin Business Group.",
+  "ky": "Shirin Business Group реквизиттери, лицензиялары, сертификаттары, саясаттары жана эл аралык долбоорлору."
+ },
+ "Документы и качество": {
+  "en": "Documents and quality",
+  "de": "Dokumente und Qualität",
+  "ky": "Документтер жана сапат"
+ },
+ "Регистрационные документы, лицензии, сертификаты и партнёрские письма для заказчиков, тендерных комиссий и международных партнёров.": {
+  "en": "Registration documents, licences, certificates and partner letters for clients, tender committees and international partners.",
+  "de": "Registrierungsunterlagen, Lizenzen, Zertifikate und Partnerschreiben für Auftraggeber, Vergabestellen und internationale Partner.",
+  "ky": "Кардарлар, тендердик комиссиялар жана эл аралык өнөктөштөр үчүн каттоо документтери, лицензиялар, сертификаттар жана өнөктөштөрдүн каттары."
+ },
+ "Скачать профиль компании": {
+  "en": "Download company profile",
+  "de": "Firmenprofil herunterladen",
+  "ky": "Компаниянын профилин жүктөө"
+ },
+ "РЕКВИЗИТЫ": {
+  "en": "COMPANY DETAILS",
+  "de": "FIRMENDATEN",
+  "ky": "РЕКВИЗИТТЕР"
+ },
+ "Регистрация": {
+  "en": "Registration",
+  "de": "Registrierung",
+  "ky": "Каттоо"
+ },
+ "и реквизиты": {
+  "en": "and company details",
+  "de": "und Firmendaten",
+  "ky": "жана реквизиттер"
+ },
+ "Полное наименование": {
+  "en": "Full name",
+  "de": "Vollständiger Name",
+  "ky": "Толук аталышы"
+ },
+ "Общество с ограниченной ответственностью «Ширин Бизнес Групп»": {
+  "en": "Shirin Business Group Limited Liability Company",
+  "de": "Shirin Business Group, Gesellschaft mit beschränkter Haftung nach kirgisischem Recht",
+  "ky": "«Ширин Бизнес Групп» жоопкерчилиги чектелген коому"
+ },
+ "Краткое наименование": {
+  "en": "Short name",
+  "de": "Kurzname",
+  "ky": "Кыскача аталышы"
+ },
+ "ОсОО «Ширин Бизнес Групп» (SBG)": {
+  "en": "Shirin Business Group LLC (SBG)",
+  "de": "Shirin Business Group LLC (SBG)",
+  "ky": "«Ширин Бизнес Групп» ЖЧК (SBG)"
+ },
+ "Дата регистрации": {
+  "en": "Registration date",
+  "de": "Datum der Registrierung",
+  "ky": "Катталган күнү"
+ },
+ "4 апреля 2018 года": {
+  "en": "4 April 2018",
+  "de": "4. April 2018",
+  "ky": "2018-жылдын 4-апрели"
+ },
+ "Фактический адрес": {
+  "en": "Office address",
+  "de": "Geschäftsadresse",
+  "ky": "Иш жүзүндөгү дареги"
+ },
+ "Кыргызская Республика, г. Ош, ул. Узгенская, 48, 723510": {
+  "en": "48 Uzgenskaya St., Osh, 723510, Kyrgyz Republic",
+  "de": "Usgenskaja-Str. 48, 723510 Osch, Kirgisische Republik",
+  "ky": "Кыргыз Республикасы, Ош ш., Өзгөн көч., 48, 723510"
+ },
+ "Руководитель": {
+  "en": "Head of company",
+  "de": "Leitung",
+  "ky": "Жетекчи"
+ },
+ "Генеральный директор Бектаева Ырыс Жамгырчыевна": {
+  "en": "General Director Yrys Zhamgyrchyevna Bektaeva",
+  "de": "CEO Yrys Zhamgyrchyevna Bektaeva",
+  "ky": "Башкы директор Бектаева Ырыс Жамгырчыевна"
+ },
+ "ИНН / ОКПО": {
+  "en": "TIN (INN) / OKPO",
+  "de": "Steuernummer (INN) / OKPO",
+  "ky": "ИНН / ОКПО"
+ },
+ "ПРОФИЛЬ КОМПАНИИ": {
+  "en": "COMPANY PROFILE",
+  "de": "FIRMENPROFIL",
+  "ky": "КОМПАНИЯНЫН ПРОФИЛИ"
+ },
+ "Презентация SBG": {
+  "en": "SBG presentation",
+  "de": "SBG-Präsentation",
+  "ky": "SBG презентациясы"
+ },
+ "для заказчиков и партнёров": {
+  "en": "for clients and partners",
+  "de": "für Kunden und Partner",
+  "ky": "кардарлар жана өнөктөштөр үчүн"
+ },
+ "Направления, ресурсы, выполненные объекты и партнёры компании в одном файле.": {
+  "en": "Areas of work, resources, completed projects and partners in one file.",
+  "de": "Bereiche, Ressourcen, abgeschlossene Projekte und Partner in einer Datei.",
+  "ky": "Компаниянын багыттары, ресурстары, аткарылган объекттери жана өнөктөштөрү бир файлда."
+ },
+ "Скачать PDF": {
+  "en": "Download PDF",
+  "de": "PDF herunterladen",
+  "ky": "PDF жүктөө"
+ },
+ "ДЛЯ ТЕНДЕРОВ": {
+  "en": "FOR TENDERS",
+  "de": "FÜR AUSSCHREIBUNGEN",
+  "ky": "ТЕНДЕРЛЕР ҮЧҮН"
+ },
+ "Лицензии": {
+  "en": "Licences",
+  "de": "Lizenzen",
+  "ky": "Лицензиялар"
+ },
+ "и сертификаты": {
+  "en": "and certificates",
+  "de": "und Zertifikate",
+  "ky": "жана сертификаттар"
+ },
+ "Лицензия на строительно-монтажные работы": {
+  "en": "Licence for construction and installation works",
+  "de": "Lizenz für Bau- und Montagearbeiten",
+  "ky": "Курулуш-монтаж иштерине лицензия"
+ },
+ "КРО-2 № 011192 от 14.12.2023, бессрочная": {
+  "en": "KRO-2 No. 011192 of 14 December 2023, no expiry date",
+  "de": "KRO-2 Nr. 011192 vom 14.12.2023, unbefristet",
+  "ky": "КРО-2 № 011192, 14.12.2023, мөөнөтсүз"
+ },
+ "Свидетельство о государственной перерегистрации": {
+  "en": "Certificate of state re-registration",
+  "de": "Bescheinigung über die staatliche Neuregistrierung",
+  "ky": "Мамлекеттик кайра каттоо жөнүндө күбөлүк"
+ },
+ "ГПЮ № 0036347 от 10.03.2020": {
+  "en": "GPYu No. 0036347 of 10 March 2020",
+  "de": "GPJu Nr. 0036347 vom 10.03.2020",
+  "ky": "ГПЮ № 0036347, 10.03.2020"
+ },
+ "Регистрационная карта налогоплательщика": {
+  "en": "Taxpayer registration card",
+  "de": "Steuerliche Registrierungskarte",
+  "ky": "Салык төлөөчүнүн каттоо картасы"
+ },
+ "Форма STI-025 от 23.12.2026": {
+  "en": "Form STI-025 of 23 December 2026",
+  "de": "Formular STI-025 vom 23.12.2026",
+  "ky": "STI-025 формасы, 23.12.2026"
+ },
+ "Регистрационные сведения о налогоплательщике": {
+  "en": "Taxpayer registration details",
+  "de": "Angaben zur Steuerregistrierung",
+  "ky": "Салык төлөөчү жөнүндө каттоо маалыматы"
+ },
+ "Форма STI-024 от 13.02.2023": {
+  "en": "Form STI-024 of 13 February 2023",
+  "de": "Formular STI-024 vom 13.02.2023",
+  "ky": "STI-024 формасы, 13.02.2023"
+ },
+ "Сертификат внутреннего аудитора ISO 9001, 14001, 45001": {
+  "en": "Internal auditor certificate ISO 9001, 14001, 45001",
+  "de": "Zertifikat interner Auditor ISO 9001, 14001, 45001",
+  "ky": "ISO 9001, 14001, 45001 ички аудиторунун сертификаты"
+ },
+ "Нурбек Абдырахманов, до 11.09.2029": {
+  "en": "Nurbek Abdyrakhmanov, valid until 11 September 2029",
+  "de": "Nurbek Abdyrakhmanov, gültig bis 11.09.2029",
+  "ky": "Нурбек Абдырахманов, 11.09.2029 чейин"
+ },
+ "Сертификаты ISO компании": {
+  "en": "Company ISO certificates",
+  "de": "ISO-Zertifikate des Unternehmens",
+  "ky": "Компаниянын ISO сертификаттары"
+ },
+ "В процессе оформления": {
+  "en": "In progress",
+  "de": "In Vorbereitung",
+  "ky": "Таризделүүдө"
+ },
+ "Авторизационные письма HUBER, GRAF, Xylem": {
+  "en": "HUBER, GRAF and Xylem authorisation letters",
+  "de": "Autorisierungsschreiben von HUBER, GRAF, Xylem",
+  "ky": "HUBER, GRAF, Xylem авторизациялык каттары"
+ },
+ "Партнёрские документы": {
+  "en": "Partner documents",
+  "de": "Partnerunterlagen",
+  "ky": "Өнөктөштүк документтери"
+ },
+ "ПОЛИТИКИ": {
+  "en": "POLICIES",
+  "de": "RICHTLINIEN",
+  "ky": "САЯСАТТАР"
+ },
+ "Качество,": {
+  "en": "Quality,",
+  "de": "Qualität,",
+  "ky": "Сапат,"
+ },
+ "охрана труда и экология": {
+  "en": "occupational safety and environment",
+  "de": "Arbeitsschutz und Umwelt",
+  "ky": "эмгекти коргоо жана экология"
+ },
+ "Качество": {
+  "en": "Quality",
+  "de": "Qualität",
+  "ky": "Сапат"
+ },
+ "Сертифицированные материалы и собственная лаборатория контроля качества.": {
+  "en": "Certified materials and our own quality control laboratory.",
+  "de": "Zertifizierte Materialien und eigenes Labor für die Qualitätskontrolle.",
+  "ky": "Сертификатталган материалдар жана сапатты көзөмөлдөөчү өз лабораториябыз."
+ },
+ "Охрана труда": {
+  "en": "Occupational safety",
+  "de": "Arbeitsschutz",
+  "ky": "Эмгекти коргоо"
+ },
+ "Контролируем соблюдение требований безопасности на каждом объекте.": {
+  "en": "We monitor compliance with safety requirements on every site.",
+  "de": "Wir kontrollieren die Einhaltung der Sicherheitsvorschriften auf jeder Baustelle.",
+  "ky": "Ар бир объектте коопсуздук талаптарынын сакталышын көзөмөлдөйбүз."
+ },
+ "Экология": {
+  "en": "Environment",
+  "de": "Umwelt",
+  "ky": "Экология"
+ },
+ "Поддерживаем зелёную экономику, зелёную энергетику и энергоэффективность.": {
+  "en": "We support the green economy, green energy and energy efficiency.",
+  "de": "Wir fördern grüne Wirtschaft, grüne Energie und Energieeffizienz.",
+  "ky": "Жашыл экономиканы, жашыл энергетиканы жана энергияны үнөмдөөнү колдойбуз."
+ },
+ "МЕЖДУНАРОДНОЕ СОТРУДНИЧЕСТВО": {
+  "en": "INTERNATIONAL COOPERATION",
+  "de": "INTERNATIONALE ZUSAMMENARBEIT",
+  "ky": "ЭЛ АРАЛЫК КЫЗМАТТАШТЫК"
+ },
+ "Проекты": {
+  "en": "Projects",
+  "de": "Projekte",
+  "ky": "Эл аралык катышуудагы"
+ },
+ "с международным участием": {
+  "en": "with international participation",
+  "de": "mit internationaler Beteiligung",
+  "ky": "долбоорлор"
+ },
+ "Партнёр / институт": {
+  "en": "Partner / institution",
+  "de": "Partner / Institution",
+  "ky": "Өнөктөш / институт"
+ },
+ "Проект": {
+  "en": "Project",
+  "de": "Projekt",
+  "ky": "Долбоор"
+ },
+ "Год": {
+  "en": "Year",
+  "de": "Jahr",
+  "ky": "Жыл"
+ },
+ "Страна": {
+  "en": "Country",
+  "de": "Land",
+  "ky": "Өлкө"
+ },
+ "Азиатский банк развития (АБР)": {
+  "en": "Asian Development Bank (ADB)",
+  "de": "Asiatische Entwicklungsbank (ADB)",
+  "ky": "Азия өнүктүрүү банкы (АӨБ)"
+ },
+ "Капитальный ремонт ЛЭП Кызыл-Кыя и Баткен": {
+  "en": "Major repair of the Kyzyl-Kiya and Batken power lines",
+  "de": "Generalsanierung der Stromleitungen Kysyl-Kija und Batken",
+  "ky": "Кызыл-Кыя жана Баткен электр чубалгыларын капиталдык оңдоо"
+ },
+ "Кыргызстан": {
+  "en": "Kyrgyzstan",
+  "de": "Kirgisistan",
+  "ky": "Кыргызстан"
+ },
+ "Поставка оборудования, рабочий визит в Германию": {
+  "en": "Equipment supply, working visit to Germany",
+  "de": "Lieferung von Anlagen, Arbeitsbesuch in Deutschland",
+  "ky": "Жабдуу жеткирүү, Германияга иш сапары"
+ },
+ "Поставка насосного и очистного оборудования": {
+  "en": "Supply of pumping and treatment equipment",
+  "de": "Lieferung von Pump- und Klärtechnik",
+  "ky": "Насостук жана тазалоочу жабдууларды жеткирүү"
+ },
+ "США": {
+  "en": "USA",
+  "de": "USA",
+  "ky": "АКШ"
+ },
+ "Нужен пакет документов для тендера?": {
+  "en": "Need a tender document package?",
+  "de": "Brauchen Sie Unterlagen für eine Ausschreibung?",
+  "ky": "Тендер үчүн документтер топтому керекпи?"
+ },
+ "Шаблон страницы объекта SBG: ключевые факты, состав работ и фото.": {
+  "en": "SBG project page template: key facts, scope of work and photos.",
+  "de": "Vorlage einer SBG-Projektseite: Eckdaten, Leistungsumfang und Fotos.",
+  "ky": "SBG объект барагынын шаблону: негизги фактылар, иштердин курамы жана сүрөттөр."
+ },
+ "ПАСПОРТ ОБЪЕКТА": {
+  "en": "PROJECT DATA",
+  "de": "PROJEKTDATEN",
+  "ky": "ОБЪЕКТТИН ПАСПОРТУ"
+ },
+ "Ключевые факты": {
+  "en": "Key facts",
+  "de": "Eckdaten",
+  "ky": "Негизги фактылар"
+ },
+ "Заказчик": {
+  "en": "Client",
+  "de": "Auftraggeber",
+  "ky": "Кардар"
+ },
+ "Финансирование": {
+  "en": "Financing",
+  "de": "Finanzierung",
+  "ky": "Каржылоо"
+ },
+ "Роль SBG": {
+  "en": "SBG's role",
+  "de": "Rolle von SBG",
+  "ky": "SBGнин ролу"
+ },
+ "Мощность": {
+  "en": "Capacity",
+  "de": "Kapazität",
+  "ky": "Кубаттуулугу"
+ },
+ "Сроки": {
+  "en": "Timeline",
+  "de": "Zeitraum",
+  "ky": "Мөөнөтү"
+ },
+ "Местоположение": {
+  "en": "Location",
+  "de": "Standort",
+  "ky": "Жайгашкан жери"
+ },
+ "Оборудование": {
+  "en": "Equipment",
+  "de": "Technik",
+  "ky": "Жабдуулар"
+ },
+ "Брендбук SBG: логотип, цвета, шрифт, соты, фото и носители фирменного стиля Shirin Business Group.": {
+  "en": "SBG brand book: logo, colours, typeface, honeycombs, photos and brand carriers of Shirin Business Group.",
+  "de": "SBG Brandbook: Logo, Farben, Schrift, Waben, Fotos und Anwendungen des Corporate Designs von Shirin Business Group.",
+  "ky": "SBG брендбугу: Shirin Business Group логотиби, түстөрү, шрифти, уячалары, сүрөттөрү жана фирмалык стили."
+ },
+ "Скачать PDF, 11 МБ": {
+  "en": "Download PDF, 11 MB",
+  "de": "PDF herunterladen, 11 MB",
+  "ky": "PDF жүктөө, 11 МБ"
+ },
+ "слайдер": {
+  "en": "carousel",
+  "de": "Karussell",
+  "ky": "слайдер"
+ },
+ "Брендбук по слайдам": {
+  "en": "Brand book slide by slide",
+  "de": "Brandbook als Folien",
+  "ky": "Брендбук слайддар менен"
+ },
+ "Предыдущий слайд": {
+  "en": "Previous slide",
+  "de": "Vorherige Folie",
+  "ky": "Мурунку слайд"
+ },
+ "Следующий слайд": {
+  "en": "Next slide",
+  "de": "Nächste Folie",
+  "ky": "Кийинки слайд"
+ },
+ "Обложка": {
+  "en": "Cover",
+  "de": "Titelseite",
+  "ky": "Мукаба"
+ },
+ "Во весь экран": {
+  "en": "Full screen",
+  "de": "Vollbild",
+  "ky": "Толук экран"
+ },
+ "Содержание брендбука": {
+  "en": "Brand book contents",
+  "de": "Inhalt des Brandbooks",
+  "ky": "Брендбуктун мазмуну"
+ },
+ "Основа": {
+  "en": "Basics",
+  "de": "Grundlagen",
+  "ky": "Негизи"
+ },
+ "О бренде": {
+  "en": "About the brand",
+  "de": "Über die Marke",
+  "ky": "Бренд жөнүндө"
+ },
+ "Логотип": {
+  "en": "Logo",
+  "de": "Logo",
+  "ky": "Логотип"
+ },
+ "Версии логотипа": {
+  "en": "Logo versions",
+  "de": "Logo-Versionen",
+  "ky": "Логотиптин версиялары"
+ },
+ "Охранное поле": {
+  "en": "Clear space",
+  "de": "Schutzraum",
+  "ky": "Коргоо талаасы"
+ },
+ "Минимальный размер": {
+  "en": "Minimum size",
+  "de": "Mindestgröße",
+  "ky": "Минималдуу өлчөм"
+ },
+ "Логотип на фоне": {
+  "en": "Logo on backgrounds",
+  "de": "Logo auf Hintergründen",
+  "ky": "Логотип фондо"
+ },
+ "Плашка логотипа": {
+  "en": "Logo plate",
+  "de": "Logofläche",
+  "ky": "Логотиптин плашкасы"
+ },
+ "Одноцветная версия": {
+  "en": "One-colour version",
+  "de": "Einfarbige Version",
+  "ky": "Бир түстүү версия"
+ },
+ "Чего не делать": {
+  "en": "What not to do",
+  "de": "Was zu vermeiden ist",
+  "ky": "Эмне кылууга болбойт"
+ },
+ "Цвет и шрифт": {
+  "en": "Colour and type",
+  "de": "Farbe und Schrift",
+  "ky": "Түс жана шрифт"
+ },
+ "Цвета": {
+  "en": "Colours",
+  "de": "Farben",
+  "ky": "Түстөр"
+ },
+ "Один цвет на носитель": {
+  "en": "One colour per item",
+  "de": "Eine Farbe pro Medium",
+  "ky": "Бир буюмга бир түс"
+ },
+ "Шрифт": {
+  "en": "Typeface",
+  "de": "Schrift",
+  "ky": "Шрифт"
+ },
+ "Заголовки и текст": {
+  "en": "Headings and text",
+  "de": "Überschriften und Text",
+  "ky": "Аталыштар жана текст"
+ },
+ "Соты и фото": {
+  "en": "Honeycombs and photos",
+  "de": "Waben und Fotos",
+  "ky": "Уячалар жана сүрөт"
+ },
+ "Соты": {
+  "en": "Honeycombs",
+  "de": "Waben",
+  "ky": "Уячалар"
+ },
+ "Размер соты": {
+  "en": "Honeycomb size",
+  "de": "Wabengröße",
+  "ky": "Уячанын өлчөмү"
+ },
+ "Фото": {
+  "en": "Photos",
+  "de": "Fotos",
+  "ky": "Сүрөт"
+ },
+ "Объект и сота": {
+  "en": "Object and honeycomb",
+  "de": "Objekt und Wabe",
+  "ky": "Объект жана уяча"
+ },
+ "Носители": {
+  "en": "Applications",
+  "de": "Anwendungen",
+  "ky": "Колдонулушу"
+ },
+ "Визитка": {
+  "en": "Business card",
+  "de": "Visitenkarte",
+  "ky": "Визитка"
+ },
+ "Бланк": {
+  "en": "Letterhead",
+  "de": "Briefbogen",
+  "ky": "Бланк"
+ },
+ "Сторис": {
+  "en": "Stories",
+  "de": "Storys",
+  "ky": "Сторис"
+ },
+ "Презентация": {
+  "en": "Presentation",
+  "de": "Präsentation",
+  "ky": "Презентация"
+ },
+ "Билборд": {
+  "en": "Billboard",
+  "de": "Billboard",
+  "ky": "Билборд"
+ },
+ "Ограждение": {
+  "en": "Site fence",
+  "de": "Bauzaun",
+  "ky": "Тосмо"
+ },
+ "Транспорт": {
+  "en": "Vehicles",
+  "de": "Fahrzeuge",
+  "ky": "Транспорт"
+ },
+ "Спецодежда": {
+  "en": "Workwear",
+  "de": "Arbeitskleidung",
+  "ky": "Атайын кийим"
+ },
+ "Буклет и бейдж": {
+  "en": "Booklet and badge",
+  "de": "Broschüre und Ausweis",
+  "ky": "Буклет жана бейдж"
+ },
+ "Мокапы": {
+  "en": "Mockups",
+  "de": "Mockups",
+  "ky": "Мокаптар"
+ },
+ "Набор бренда": {
+  "en": "Brand set",
+  "de": "Markenset",
+  "ky": "Бренд топтому"
+ },
+ "Худи, бейдж, брелок": {
+  "en": "Hoodie, badge, key ring",
+  "de": "Hoodie, Ausweis, Schlüsselanhänger",
+  "ky": "Худи, бейдж, брелок"
+ },
+ "Сайт на планшете": {
+  "en": "Website on a tablet",
+  "de": "Website auf dem Tablet",
+  "ky": "Планшеттеги сайт"
+ },
+ "Экран в зале": {
+  "en": "Screen in a hall",
+  "de": "Bildschirm im Saal",
+  "ky": "Залдагы экран"
+ },
+ "Папка и бланк": {
+  "en": "Folder and letterhead",
+  "de": "Mappe und Briefbogen",
+  "ky": "Папка жана бланк"
+ },
+ "Визитки": {
+  "en": "Business cards",
+  "de": "Visitenkarten",
+  "ky": "Визиткалар"
+ },
+ "Набор сверху": {
+  "en": "Set from above",
+  "de": "Set von oben",
+  "ky": "Топтом үстүнөн"
+ },
+ "Плакаты": {
+  "en": "Posters",
+  "de": "Plakate",
+  "ky": "Плакаттар"
+ },
+ "Раскладка плакатов": {
+  "en": "Poster layout",
+  "de": "Plakatlayout",
+  "ky": "Плакаттардын жайгашуусу"
+ },
+ "Световые короба": {
+  "en": "Light boxes",
+  "de": "Leuchtkästen",
+  "ky": "Жарык кутулар"
+ },
+ "Сторис в ленте": {
+  "en": "Stories in the feed",
+  "de": "Storys im Feed",
+  "ky": "Лентадагы сторис"
+ },
+ "Посты": {
+  "en": "Posts",
+  "de": "Posts",
+  "ky": "Посттор"
+ },
+ "Профиль": {
+  "en": "Profile",
+  "de": "Profil",
+  "ky": "Профиль"
+ },
+ "Заполните обязательные поля и отметьте согласие": {
+  "en": "Please fill in the required fields and tick the consent box",
+  "de": "Bitte füllen Sie die Pflichtfelder aus und bestätigen Sie die Einwilligung",
+  "ky": "Милдеттүү талааларды толтуруп, макулдукту белгилеңиз"
+ },
+ "Спасибо! Перезвоним в течение рабочего дня.": {
+  "en": "Thank you! We will call you back within one business day.",
+  "de": "Vielen Dank! Wir rufen innerhalb eines Arbeitstages zurück.",
+  "ky": "Рахмат! Бир жумуш күнүнүн ичинде чалабыз."
+ },
+ "Объект SBG": {
+  "en": "SBG project",
+  "de": "SBG-Projekt",
+  "ky": "SBG объекти"
+ },
+ "Джалал-Абадская область": {
+  "en": "Jalal-Abad Region",
+  "de": "Gebiet Dschalalabat",
+  "ky": "Жалал-Абад облусу"
+ },
+ "Закрыть": {
+  "en": "Close",
+  "de": "Schließen",
+  "ky": "Жабуу"
+ },
+ "Увеличить": {
+  "en": "Enlarge",
+  "de": "Vergrößern",
+  "ky": "Чоңойтуу"
+ }
+}

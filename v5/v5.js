@@ -1,3 +1,5 @@
+/* Перевод строк скрипта: словарь window.SBG_T подставляет сборка tools/build_i18n.mjs */
+function SBG_L(s) { return (window.SBG_T || {})[s] || s; }
 (function () {
   // Стрелки в кнопках: две копии, чтобы при наведении стрелка «проезжала» насквозь
   document.querySelectorAll('.btn__c > svg, .arr > svg, .proj__go > svg').forEach(function (svg) {
@@ -111,9 +113,9 @@
       });
       var agree = form.querySelector('.form__agree input');
       if (agree && !agree.checked) ok = false;
-      if (!ok) { note.textContent = 'Заполните обязательные поля и отметьте согласие'; note.className = 'form__note is-bad'; return; }
+      if (!ok) { note.textContent = SBG_L('Заполните обязательные поля и отметьте согласие'); note.className = 'form__note is-bad'; return; }
       if (form.dataset.thanks) { window.location.href = form.dataset.thanks; return; }
-      note.textContent = 'Спасибо! Перезвоним в течение рабочего дня.'; note.className = 'form__note is-ok'; form.reset();
+      note.textContent = SBG_L('Спасибо! Перезвоним в течение рабочего дня.'); note.className = 'form__note is-ok'; form.reset();
     });
     form.addEventListener('input', function (e) { if (e.target.classList.contains('is-err') && e.target.value.trim()) e.target.classList.remove('is-err'); });
   });
@@ -194,6 +196,7 @@
     var btnIn = box.querySelector('[data-z="1"]'), btnOut = box.querySelector('[data-z="-1"]');
     var DIRS = { '#fd5c01': 'Очистные сооружения и вода', '#21577b': 'Строительство и проектирование', '#326b50': 'Энергетика и дороги' };
     var REG = { 'Бишкек': 'Чуйская область', 'Талас': 'Таласская область', 'Каракол': 'Иссык-Кульская область', 'Нарын': 'Нарынская область', 'Джалал-Абад': 'Джалал-Абадская область', 'Ош': 'Ошская область', 'Баткен': 'Баткенская область' };
+    Object.keys(REG).forEach(function (k) { REG[SBG_L(k)] = SBG_L(REG[k]); });
     var layer = document.createElement('div'); layer.className = 'geo__layer'; box.appendChild(layer);
     var marks = [];
     var cities = [].map.call(map.querySelectorAll('.geo__city'), function (g, i) {
@@ -207,7 +210,7 @@
     map.querySelectorAll('.geo__pts polygon').forEach(function (p, i) {
       var bb = p.getBBox(), x = bb.x + bb.width / 2, y = bb.y + bb.height / 2, col = (p.getAttribute('fill') || '').toLowerCase(), best = cities[0], bd = 1e9;
       cities.forEach(function (c) { var d = Math.hypot(c.x - x, c.y - y); if (d < bd) { bd = d; best = c; } });
-      var reg = REG[best.n] || best.n, dir = DIRS[col] || 'Объект SBG';
+      var reg = REG[best.n] || best.n, dir = SBG_L(DIRS[col] || 'Объект SBG');
       var el = document.createElement('button'); el.type = 'button'; el.className = 'geo__pt';
       el.style.setProperty('--c', col); el.style.setProperty('--i', i);
       el.setAttribute('aria-label', reg + ', ' + dir);
@@ -357,8 +360,8 @@
   /* На телефоне и планшете ссылка открывает слайд отдельно — его можно увеличить пальцами */
   if (main.requestFullscreen && innerWidth > 1100) {
     full.addEventListener('click', function (e) { e.preventDefault(); document.fullscreenElement ? document.exitFullscreen() : main.requestFullscreen(); });
-    document.addEventListener('fullscreenchange', function () { full.textContent = document.fullscreenElement ? 'Закрыть' : 'Во весь экран'; });
-  } else full.textContent = 'Увеличить';
+    document.addEventListener('fullscreenchange', function () { full.textContent = document.fullscreenElement ? SBG_L('Закрыть') : SBG_L('Во весь экран'); });
+  } else full.textContent = SBG_L('Увеличить');
   var m = /^#s(\d+)$/.exec(location.hash);
   go(m ? m[1] - 1 : 0, true); if (!m) history.replaceState(null, '', location.pathname + location.search);
 })();

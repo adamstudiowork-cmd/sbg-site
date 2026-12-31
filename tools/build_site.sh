@@ -8,3 +8,4 @@ mkdir dist
 cp -R v5/. dist/
 cp -R assets dist/assets
 printf '/v5/* /:splat 301\n' > dist/_redirects
+node tools/build_i18n.mjs
