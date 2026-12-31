@@ -44,6 +44,7 @@ NAV = ["about/", "products/", "portfolio/", "partners/", "news/", "contacts/"]
 
 def relink(html, R, A):
     html = html.replace('../assets/', A)
+    html = html.replace('data-thanks="thanks/"', f'data-thanks="{R}thanks/"')
     def f(m):
         h = m.group(1)
         if h.startswith(('#', 'http', 'tel:', 'mailto:')): return m.group(0)
