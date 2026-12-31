@@ -310,3 +310,55 @@
     apply();
   }
 })();
+
+/* Брендбук: слайдер (стрелки, клавиатура, свайп, содержание, весь экран, ссылка на слайд #sN) */
+(function () {
+  var box = document.querySelector('.bb'); if (!box) return;
+  var main = box.querySelector('.bb__main'), track = box.querySelector('.bb__track'), toc = box.querySelector('.bb__toc');
+  var slides = track.children, links = toc.querySelectorAll('[data-bb]'), full = box.querySelector('[data-bb-full]');
+  var prev = box.querySelector('[data-bb-prev]'), next = box.querySelector('[data-bb-next]');
+  var cur = -1, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function mark(i) {
+    if (i === cur || !slides[i]) return;
+    if (links[cur]) { links[cur].classList.remove('is-on'); links[cur].removeAttribute('aria-current'); }
+    cur = i;
+    var a = links[i]; a.classList.add('is-on'); a.setAttribute('aria-current', 'true');
+    box.querySelector('[data-bb-n]').textContent = i + 1;
+    box.querySelector('[data-bb-t]').textContent = a.querySelector('b').textContent;
+    full.href = slides[i].firstElementChild.src;
+    prev.disabled = i === 0; next.disabled = i === slides.length - 1;
+    [i + 1, i - 1].forEach(function (j) { if (slides[j]) slides[j].firstElementChild.loading = 'eager'; });
+    if (toc.scrollHeight > toc.clientHeight + 4) toc.scrollTop = a.getBoundingClientRect().top - toc.getBoundingClientRect().top + toc.scrollTop - toc.clientHeight / 2;
+  }
+  function go(i, jump) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    slides[i].firstElementChild.loading = 'eager';
+    track.scrollTo({ left: i * track.clientWidth, behavior: jump || reduce || Math.abs(i - cur) > 1 ? 'instant' : 'smooth' });
+    mark(i); history.replaceState(null, '', '#s' + (i + 1));
+  }
+  var tm, w = track.clientWidth;
+  track.addEventListener('scroll', function () {
+    clearTimeout(tm);
+    tm = setTimeout(function () { if (track.clientWidth === w) mark(Math.round(track.scrollLeft / w)); }, 120);
+  }, { passive: true });
+  new ResizeObserver(function () { if (track.clientWidth !== w) { w = track.clientWidth; track.scrollTo({ left: cur * w, behavior: 'instant' }); } }).observe(track);
+  prev.addEventListener('click', function () { go(cur - 1); });
+  next.addEventListener('click', function () { go(cur + 1); });
+  toc.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-bb]'); if (!a) return;
+    e.preventDefault(); go(a.dataset.bb - 1);
+    if (innerWidth <= 1100) box.scrollIntoView({ behavior: reduce ? 'instant' : 'smooth' });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, textarea, select')) return;
+    var d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return;
+    e.preventDefault(); go(cur + d);
+  });
+  /* На телефоне и планшете ссылка открывает слайд отдельно — его можно увеличить пальцами */
+  if (main.requestFullscreen && innerWidth > 1100) {
+    full.addEventListener('click', function (e) { e.preventDefault(); document.fullscreenElement ? document.exitFullscreen() : main.requestFullscreen(); });
+    document.addEventListener('fullscreenchange', function () { full.textContent = document.fullscreenElement ? 'Закрыть' : 'Во весь экран'; });
+  } else full.textContent = 'Увеличить';
+  var m = /^#s(\d+)$/.exec(location.hash);
+  go(m ? m[1] - 1 : 0, true); if (!m) history.replaceState(null, '', location.pathname + location.search);
+})();

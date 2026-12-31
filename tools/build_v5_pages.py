@@ -8,7 +8,7 @@ from v5_parts import *
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "v5")
 HOME = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-VER = "20261220-24"
+VER = "20261231-1"
 
 def cut(start, end_marker, incl_end=True):
     i = HOME.index(start); j = HOME.index(end_marker, i)
@@ -540,6 +540,48 @@ def thanks(R, A):
 </section>
 <ol class="thx3">{st}</ol>'''
 
+# =================== Брендбук ===================
+# Слайды: assets/brandbook/NN.webp (1920×1358) и t/NN.webp (миниатюры) — из Figma, секция 1881:5491; PDF — assets/docs/sbg-brandbook.pdf
+BRANDBOOK = [
+ ("Основа", ["Обложка", "О бренде"]),
+ ("Логотип", ["Логотип", "Версии логотипа", "Охранное поле", "Минимальный размер", "Логотип на фоне", "Плашка логотипа", "Одноцветная версия", "Чего не делать"]),
+ ("Цвет и шрифт", ["Цвета", "Один цвет на носитель", "Шрифт", "Заголовки и текст"]),
+ ("Соты и фото", ["Соты", "Размер соты", "Фото", "Объект и сота"]),
+ ("Носители", ["Визитка", "Бланк", "Сторис", "Презентация", "Билборд", "Ограждение", "Транспорт", "Спецодежда", "Буклет и бейдж"]),
+ ("Мокапы", ["Набор бренда", "Худи, бейдж, брелок", "Сайт на планшете", "Экран в зале", "Папка и бланк", "Визитки", "Набор сверху", "Плакаты", "Раскладка плакатов", "Световые короба", "Сторис в ленте", "Посты", "Профиль"]),
+]
+def brandbook(R, A):
+    total = sum(len(l) for _, l in BRANDBOOK)
+    n = 0; slides = []; toc = []
+    for g, items in BRANDBOOK:
+        li = []
+        for t in items:
+            n += 1
+            lazy = "" if n == 1 else ' loading="lazy"'
+            slides.append(f'<li class="bb__slide" id="s{n}"><img src="{A}brandbook/{n:02d}.webp" width="1920" height="1358" alt="{g}: {t}. Слайд {n} из {total}" decoding="async"{lazy}></li>')
+            li.append(f'<li><a href="#s{n}" data-bb="{n}"><img src="{A}brandbook/t/{n:02d}.webp" width="320" height="226" alt="" loading="lazy"><span>{n:02d}</span><b>{t}</b></a></li>')
+        toc.append(f'<p class="bb__g">{g}</p><ul>{"".join(li)}</ul>')
+    pdf = f"{A}docs/sbg-brandbook.pdf"
+    mb = round(os.path.getsize(os.path.join(ROOT, "..", "assets", "docs", "sbg-brandbook.pdf")) / 1048576)
+    return f'''<section class="panel ihead bbhead">
+  {crumbs([("Главная", R), ("Брендбук", None)], R, False)}
+  <div class="bbhead__row"><h1 class="h2 hi">Брендбук <span>SBG</span></h1>
+  <a class="btn btn--orange hi" style="--d:.1s" href="{pdf}" download>Скачать PDF, {mb} МБ<span class="btn__c"><svg><use href="#i-ar"/></svg></span></a></div>
+</section>
+
+<section class="panel bb" aria-roledescription="слайдер" aria-label="Брендбук по слайдам">
+  <div class="bb__main">
+    <ol class="bb__track" tabindex="0">{"".join(slides)}</ol>
+    <div class="bb__bar">
+      <button class="bb__b bb__b--prev" type="button" data-bb-prev aria-label="Предыдущий слайд"><svg><use href="#i-ar"/></svg></button>
+      <button class="bb__b" type="button" data-bb-next aria-label="Следующий слайд"><svg><use href="#i-ar"/></svg></button>
+      <p class="bb__cap" aria-live="polite"><b data-bb-n>1</b> / {total}<span data-bb-t>Обложка</span></p>
+      <a class="bb__full" href="{A}brandbook/01.webp" target="_blank" rel="noopener" data-bb-full>Во весь экран</a>
+    </div>
+  </div>
+  <nav class="bb__toc" aria-label="Содержание брендбука">{"".join(toc)}</nav>
+</section>'''
+
 PAGES = [
  ("about/", "О компании", "Shirin Business Group — строительно-инжиниринговая компания из Оша: принципы, миссия, стратегия, ресурсы и объекты во всех областях Кыргызстана.", "about/", about),
  ("products/", "Продукты и услуги", "Восемь продуктов SBG: гражданское и промышленное строительство, вода и стоки, гидротехника, энергетика, дороги, проектирование, стройматериалы.", "products/", products),
@@ -551,6 +593,7 @@ PAGES = [
  ("news/germany/", "Команда SBG изучила технологии очистки воды в Германии", "Руководство Shirin Business Group посетило Германию, чтобы изучить решения HUBER SE и Otto Graf GmbH.", "news/", post),
  ("contacts/", "Контакты", "Контакты Shirin Business Group: +996 880 722 722, shirinbg@mail.ru, г. Ош, ул. Узгенская, 48. Заявка инженеру.", "contacts/", contacts),
  ("thanks/", "Заявка принята", "Спасибо, заявка принята — инженер SBG свяжется с вами в ближайшее рабочее время.", None, thanks),
+ ("brandbook/", "Брендбук", "Брендбук SBG: логотип, цвета, шрифт, соты, фото и носители фирменного стиля Shirin Business Group.", None, brandbook),
 ]
 if __name__ == "__main__":
     for p in PAGES: page(*p)
