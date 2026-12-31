@@ -8,7 +8,7 @@ import build_v5_pages as B
 from v5_parts import *
 
 HERE = os.path.dirname(__file__)
-CORP_VER = "20261222-1"
+CORP_VER = "20261231-1"
 
 # Иконки из набора Material Design Icons в Figma (1:18546): [x, y, path] в поле 24×24
 _ic = json.load(open(os.path.join(HERE, "corp_icons.json"), encoding="utf-8"))
@@ -70,14 +70,30 @@ def about_corp(R, A):
 def documents(R, A):
     rows = [("Полное наименование", "Общество с ограниченной ответственностью «Ширин Бизнес Групп»"), ("Краткое наименование", "ОсОО «Ширин Бизнес Групп» (SBG)"),
             ("Дата регистрации", "4 апреля 2018 года"), ("Фактический адрес", "Кыргызская Республика, г. Ош, ул. Узгенская, 48, 723510"),
-            ("Руководитель", "Генеральный директор Бектаева Ырыс Жамгырчыевна"), ("ИНН / ОКПО", "—"), ("Контакты", "+996 880 722 722, shirinbg@mail.ru")]
+            ("Руководитель", "Генеральный директор Бектаева Ырыс Жамгырчыевна"), ("ИНН / ОКПО", "00404201810056 / 29997054"), ("Контакты", "+996 880 722 722, shirinbg@mail.ru")]
     rw = "".join(f'<div class="rv" style="--d:{i*.04:.2f}s"><dt>{k}</dt><dd{" class=\"is-tbd\"" if v == "—" else ""}>{v}</dd></div>' for i, (k, v) in enumerate(rows))
-    docs = [("license", "o", "Лицензия на строительную деятельность", "Номер и срок действия"), ("filedoc", "b", "Свидетельство о государственной регистрации", "4 апреля 2018 года"),
-            ("cert", "g", "Сертификаты ISO", "В процессе оформления"), ("handshake", "o", "Авторизационные письма HUBER, GRAF, Xylem", "Партнёрские документы")]
-    dc = "".join(f'''<li class="cdoc rv" style="--d:{i*.08:.2f}s">
-      <span class="cdoc__pv"><span class="cdoc__chip">PDF</span><span class="cdoc__sheet c-{c}">{ic(k)}</span></span>
+    # (иконка, цвет, заголовок, подпись, файл в assets/docs без .pdf или None — тогда карточка ведёт в «Контакты»)
+    docs = [("license", "o", "Лицензия на строительно-монтажные работы", "КРО-2 № 011192 от 14.12.2023, бессрочная", "sbg-license-smr"),
+            ("filedoc", "b", "Свидетельство о государственной перерегистрации", "ГПЮ № 0036347 от 10.03.2020", "sbg-registration"),
+            ("filedoc", "g", "Регистрационная карта налогоплательщика", "Форма STI-025 от 23.12.2026", "sbg-tax-registration-sti-025"),
+            ("cert", "o", "Сертификат внутреннего аудитора ISO 9001, 14001, 45001", "Нурбек Абдырахманов, до 11.09.2029", "sbg-certificate-ims-auditor"),
+            ("cert", "g", "Сертификаты ISO компании", "В процессе оформления", None),
+            ("handshake", "o", "Авторизационные письма HUBER, GRAF, Xylem", "Партнёрские документы", None)]
+    def doc_card(i, k, c, t, m, f):
+        if f:
+            url = f"{A}docs/{f}.pdf"
+            size = os.path.getsize(os.path.join(HERE, "..", "assets", "docs", f + ".pdf")) / 1048576
+            mb = f"{size:.1f}".replace(".", ",")
+            pv = f'<a class="cdoc__pv" href="{url}" target="_blank" rel="noopener" aria-label="Открыть: {t}"><span class="cdoc__chip">PDF</span><span class="cdoc__sheet cdoc__sheet--img"><img src="{A}docs/preview/{f}.jpg" alt="" loading="lazy"></span></a>'
+            act = f'<a class="cdoc__dl" href="{url}" download aria-label="Скачать: {t}">{ic("download")}Скачать, {mb} МБ</a>'
+        else:
+            pv = f'<span class="cdoc__pv"><span class="cdoc__sheet c-{c}">{ic(k)}</span></span>'
+            act = f'<a class="cdoc__dl" href="{R}contacts/">Запросить</a>'
+        return f'''<li class="cdoc rv" style="--d:{(i%3)*.08:.2f}s">
+      {pv}
       <b>{t}</b><span class="cdoc__m">{m}</span>
-      <a class="cdoc__dl" href="{R}contacts/">{ic("download")}Скачать</a></li>''' for i, (k, c, t, m) in enumerate(docs))
+      {act}</li>'''
+    dc = "".join(doc_card(i, *d) for i, d in enumerate(docs))
     pol = [("shield", "o", "Качество", "Сертифицированные материалы и собственная лаборатория контроля качества."),
            ("hardhat", "b", "Охрана труда", "Контролируем соблюдение требований безопасности на каждом объекте."),
            ("leaf", "g", "Экология", "Поддерживаем зелёную экономику, зелёную энергетику и энергоэффективность.")]
