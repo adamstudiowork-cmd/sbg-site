@@ -8,7 +8,7 @@ import build_v5_pages as B
 from v5_parts import *
 
 HERE = os.path.dirname(__file__)
-CORP_VER = "20261231-1"
+CORP_VER = "20261231-2"
 
 # Иконки из набора Material Design Icons в Figma (1:18546): [x, y, path] в поле 24×24
 _ic = json.load(open(os.path.join(HERE, "corp_icons.json"), encoding="utf-8"))
@@ -76,6 +76,7 @@ def documents(R, A):
     docs = [("license", "o", "Лицензия на строительно-монтажные работы", "КРО-2 № 011192 от 14.12.2023, бессрочная", "sbg-license-smr"),
             ("filedoc", "b", "Свидетельство о государственной перерегистрации", "ГПЮ № 0036347 от 10.03.2020", "sbg-registration"),
             ("filedoc", "g", "Регистрационная карта налогоплательщика", "Форма STI-025 от 23.12.2026", "sbg-tax-registration-sti-025"),
+            ("filedoc", "b", "Регистрационные сведения о налогоплательщике", "Форма STI-024 от 13.02.2023", "sbg-tax-registration-sti-024"),
             ("cert", "o", "Сертификат внутреннего аудитора ISO 9001, 14001, 45001", "Нурбек Абдырахманов, до 11.09.2029", "sbg-certificate-ims-auditor"),
             ("cert", "g", "Сертификаты ISO компании", "В процессе оформления", None),
             ("handshake", "o", "Авторизационные письма HUBER, GRAF, Xylem", "Партнёрские документы", None)]
@@ -89,7 +90,7 @@ def documents(R, A):
         else:
             pv = f'<span class="cdoc__pv"><span class="cdoc__sheet c-{c}">{ic(k)}</span></span>'
             act = f'<a class="cdoc__dl" href="{R}contacts/">Запросить</a>'
-        return f'''<li class="cdoc rv" style="--d:{(i%3)*.08:.2f}s">
+        return f'''<li class="cdoc rv" style="--d:{(i%4)*.08:.2f}s">
       {pv}
       <b>{t}</b><span class="cdoc__m">{m}</span>
       {act}</li>'''

@@ -72,7 +72,7 @@ a.cdoc__pv:hover .cdoc__sheet--img { transform: translateY(-4px); }
   .cstats { grid-template-columns: repeat(3, 1fr); }
   .chist { grid-template-columns: 1fr 1fr; gap: 28px 32px; }
   .clead, .cfacts { grid-template-columns: repeat(4, 1fr); }
-  .cdocs { grid-template-columns: repeat(3, 1fr); }
+  .cdocs { grid-template-columns: repeat(4, 1fr); }
   .duo2--req { grid-template-columns: 1fr; }
   .cpdf { padding: 40px; }
   .cintl thead { display: table-header-group; }
@@ -95,7 +95,7 @@ a.cdoc__pv:hover .cdoc__sheet--img { transform: translateY(-4px); }
   .chist li { display: flex; flex-direction: column; position: relative; }
   .chist em { font-size: calc(34 * var(--k)); line-height: 1.2; }
   .chist i { width: calc(17.32 * var(--k)); height: calc(20 * var(--k)); margin-top: calc(20 * var(--k)); position: relative; }
-  .chist b { font-size: max(13px, calc(21 * var(--k))); margin-top: calc(42 * var(--k)); min-height: calc(52 * var(--k)); }
+  .chist b { font-size: max(13px, calc(21 * var(--k))); margin-top: calc(42 * var(--k)); min-height: calc(54 * var(--k)); }
   .chist span { font-size: max(12px, calc(17 * var(--k))); line-height: 1.45; margin-top: calc(8 * var(--k)); }
 
   .clead { grid-template-columns: repeat(4, 1fr); gap: calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
@@ -114,12 +114,12 @@ a.cdoc__pv:hover .cdoc__sheet--img { transform: translateY(-4px); }
   .cpdf__s { font-size: max(14px, calc(19 * var(--k))); line-height: 1.5; max-width: calc(560 * var(--k)); margin: calc(40 * var(--k)) 0 0; }
   .cpdf .btn { margin-top: auto; }
 
-  .cdocs { grid-template-columns: repeat(3, 1fr); gap: calc(48 * var(--k)) calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
+  .cdocs { grid-template-columns: repeat(4, 1fr); gap: calc(48 * var(--k)) calc(16 * var(--k)); margin-top: calc(56 * var(--k)); }
   .cdoc__pv { border-radius: calc(28 * var(--k)); }
   .cdoc__chip { left: calc(16 * var(--k)); top: calc(16 * var(--k)); height: calc(26 * var(--k)); padding: 0 calc(13 * var(--k)); border-radius: calc(13 * var(--k)); font-size: calc(13 * var(--k)); }
   .cdoc__sheet { border-radius: calc(8 * var(--k)); }
   .cdoc__sheet svg { width: calc(72 * var(--k)); height: calc(72 * var(--k)); }
-  .cdoc > b { font-size: calc(21 * var(--k)); margin-top: calc(28 * var(--k)); min-height: calc(52 * var(--k)); }
+  .cdoc > b { font-size: calc(21 * var(--k)); margin-top: calc(28 * var(--k)); min-height: calc(54 * var(--k)); }
   .cdoc__m { font-size: max(12px, calc(17 * var(--k))); margin-top: calc(6 * var(--k)); }
   .cdoc__dl { font-size: max(12px, calc(17 * var(--k))); gap: calc(8 * var(--k)); margin-top: calc(24 * var(--k)); }
   .cdoc__dl svg { width: calc(24 * var(--k)); height: calc(24 * var(--k)); }
